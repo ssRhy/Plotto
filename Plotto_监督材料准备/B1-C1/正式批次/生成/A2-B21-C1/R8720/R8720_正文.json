@@ -1,0 +1,425 @@
+{
+  "row_number": 8720,
+  "title": "去痕",
+  "chain": [
+    "383",
+    "761b",
+    "385a"
+  ],
+  "masterplot": {
+    "A": {
+      "clause": 2,
+      "label": "已婚的人",
+      "summary": "陈砚舟与苏婉宁成婚两年，妻子左颊一块青黑胎记有损容貌；他听多了邻里的闲话，越看越觉刺眼，言语间冷落渐生，夫妻情意一日淡似一日。"
+    },
+    "B": {
+      "clause": 21,
+      "label": "因判断错误而陷入厄运",
+      "summary": "陈砚舟与苏婉宁成婚两年，妻子左颊一块青黑胎记有损容貌；他听多了邻里的闲话，越看越觉刺眼，言语间冷落渐生，夫妻情意一日淡似一日。\n\n陈砚舟依据自己在药房小样瓶与兔皮上试过几次、并无溃烂的线索，误判自己配的除斑药水用在人脸也安全，便趁夜执意为妻子涂敷，想以此挽回她的笑颜与自己的体面；不料药性失控，反成祸端。\n\n药水烧灼使苏婉宁颊上留下更深的疤，夫妻从此频频激烈争吵；一日她被人发现死于寓所，清白的陈砚舟因毁容之争嫌疑最大而被拘押，药房查封、执照吊销，前程与名声尽毁。",
+      "stages": [
+        {
+          "P": "383",
+          "role": "前置情节"
+        },
+        {
+          "P": "761b",
+          "role": "核心情节"
+        },
+        {
+          "P": "385a",
+          "role": "后续情节"
+        }
+      ]
+    },
+    "C": {
+      "clause": 1,
+      "label": "在一项不幸的事业中付出惨重代价",
+      "summary": "药水烧灼使苏婉宁颊上留下更深的疤，夫妻从此频频激烈争吵；一日她被人发现死于寓所，清白的陈砚舟因毁容之争嫌疑最大而被拘押，药房查封、执照吊销，前程与名声尽毁。"
+    }
+  },
+  "characters": [
+    {
+      "symbols": [
+        "A"
+      ],
+      "name": "陈砚舟",
+      "role": "主人公，民国上海一间西药房的化验师，苏婉宁的丈夫，因嫌弃妻子容貌而生嫌隙"
+    },
+    {
+      "symbols": [
+        "B"
+      ],
+      "name": "苏婉宁",
+      "role": "陈砚舟的妻子，左颊有一块青色胎记，性情刚烈，与丈夫日渐失和"
+    }
+  ],
+  "paragraphs": [
+    {
+      "outline_paragraph_id": "R8720-D01",
+      "text": "我叫陈砚舟，在四马路一家西药房做化验师。民国二十一年同苏婉宁成婚，到本年整两年。她左颊靠耳根有一块青黑胎记，铜钱大小，说是娘胎里带出来的。",
+      "abc_evidence": [
+        {
+          "label": "A2",
+          "quote": "同苏婉宁成婚，到本年整两年",
+          "evidence_type": "direct"
+        }
+      ],
+      "mentions": [
+        {
+          "symbol": "A",
+          "text": "我"
+        },
+        {
+          "symbol": "B",
+          "text": "苏婉宁"
+        }
+      ],
+      "paragraph_id": "R8720-D01a",
+      "P": "383",
+      "abc": [
+        "A2"
+      ],
+      "function": "交代婚姻状况与嫌隙起因",
+      "basis": [
+        "情节落实"
+      ]
+    },
+    {
+      "outline_paragraph_id": "R8720-D01",
+      "text": "起初我不大在意。后来弄堂里几个女人见了她总要回头，隔壁裁缝家的阿嫂有回当着我的面说，陈先生一表人才，太太倒是……话没说完，自己先笑了。我脸上过不去，此后不大愿意同她一道出门。",
+      "abc_evidence": [
+        {
+          "label": "A2",
+          "quote": "此后不大愿意同她一道出门",
+          "evidence_type": "contextual"
+        }
+      ],
+      "mentions": [
+        {
+          "symbol": "A",
+          "text": "我"
+        },
+        {
+          "symbol": "B",
+          "text": "她"
+        }
+      ],
+      "paragraph_id": "R8720-D01b",
+      "P": "383",
+      "abc": [],
+      "function": "交代婚姻状况与嫌隙起因",
+      "basis": [
+        "情节落实"
+      ]
+    },
+    {
+      "outline_paragraph_id": "R8720-D01",
+      "text": "她看得出来。饭桌上我问她药房的事，她只应一声；我在灯下抄方子，她端茶进来，放下就走。第二年冬天，我们分了被褥。",
+      "abc_evidence": [
+        {
+          "label": "A2",
+          "quote": "第二年冬天，我们分了被褥",
+          "evidence_type": "contextual"
+        }
+      ],
+      "mentions": [
+        {
+          "symbol": "A",
+          "text": "我"
+        },
+        {
+          "symbol": "B",
+          "text": "她"
+        }
+      ],
+      "paragraph_id": "R8720-D01c",
+      "P": "383",
+      "abc": [],
+      "function": "交代婚姻状况与嫌隙起因",
+      "basis": [
+        "情节落实"
+      ]
+    },
+    {
+      "outline_paragraph_id": "R8720-D02",
+      "text": "除斑的药水是我自己配的。柜上一瓶石炭酸，我兑了三成酒精，又加甘油。先装在小样瓶里搁了七天，玻璃没发毛；又剥了块兔皮，拿药水涂过三回，皮上没烂。我就认定这方子可用。",
+      "abc_evidence": [
+        {
+          "label": "B21",
+          "quote": "我就认定这方子可用",
+          "evidence_type": "direct"
+        }
+      ],
+      "mentions": [
+        {
+          "symbol": "A",
+          "text": "我"
+        }
+      ],
+      "paragraph_id": "R8720-D02a",
+      "P": "761b",
+      "abc": [
+        "B21"
+      ],
+      "function": "误判配方并付诸行动",
+      "basis": [
+        "情节落实",
+        "衔接补写"
+      ]
+    },
+    {
+      "outline_paragraph_id": "R8720-D02",
+      "text": "那阵子她照镜子总背着我。我想，若把这块斑去了，她脸上干净，我领她出去也不用躲人。这念头盘了几天，我没跟她提，也没去问坐堂的陆医生。",
+      "abc_evidence": [
+        {
+          "label": "B21",
+          "quote": "这念头盘了几天",
+          "evidence_type": "contextual"
+        }
+      ],
+      "mentions": [
+        {
+          "symbol": "A",
+          "text": "我"
+        },
+        {
+          "symbol": "B",
+          "text": "她"
+        }
+      ],
+      "paragraph_id": "R8720-D02b",
+      "P": "761b",
+      "abc": [],
+      "function": "误判配方并付诸行动",
+      "basis": [
+        "情节落实",
+        "衔接补写"
+      ]
+    },
+    {
+      "outline_paragraph_id": "R8720-D02",
+      "text": "那天吃过夜饭，我把药水连棉花端进房里。她坐在床沿，看见我手里的东西，问是什么。我说除斑的，涂几回就好。她往后缩，说脸上的东西不敢乱动。我说兔皮上都试过，没事。她还要开口，我已经拿棉花蘸了药水，按到她颊上。",
+      "abc_evidence": [
+        {
+          "label": "B21",
+          "quote": "我已经拿棉花蘸了药水，按到她颊上",
+          "evidence_type": "direct"
+        }
+      ],
+      "mentions": [
+        {
+          "symbol": "A",
+          "text": "我"
+        },
+        {
+          "symbol": "B",
+          "text": "她"
+        }
+      ],
+      "paragraph_id": "R8720-D02c",
+      "P": "761b",
+      "abc": [
+        "B21"
+      ],
+      "function": "误判配方并付诸行动",
+      "basis": [
+        "情节落实",
+        "衔接补写"
+      ]
+    },
+    {
+      "outline_paragraph_id": "R8720-D02",
+      "text": "她当时只说凉。过了一刻钟说疼。夜里她翻来覆去，我点了灯看，那块皮红了一片，摸上去烫手。天亮时起了水泡，水泡破了，黄水淌到下巴。我嘴上说药性在走，过两天结痂就好，手心里全是汗。",
+      "abc_evidence": [
+        {
+          "label": "B21",
+          "quote": "天亮时起了水泡",
+          "evidence_type": "contextual"
+        }
+      ],
+      "mentions": [
+        {
+          "symbol": "A",
+          "text": "我"
+        },
+        {
+          "symbol": "B",
+          "text": "她"
+        }
+      ],
+      "paragraph_id": "R8720-D02d",
+      "P": "761b",
+      "abc": [],
+      "function": "误判配方并付诸行动",
+      "basis": [
+        "情节落实",
+        "衔接补写"
+      ]
+    },
+    {
+      "outline_paragraph_id": "R8720-D03",
+      "text": "痂掉了以后，那块地方比先前更大，颜色也深，边上皱起来。陆医生来看过，说石炭酸兑到三成，用在脸上太重；兔皮上没有血，试不出来。我这才明白那几回试验做错了。她照了很久镜子，把镜子扣在桌上，问我是不是故意的。我说不是。她说，不是故意的也做出来了。",
+      "abc_evidence": [
+        {
+          "label": "C1",
+          "quote": "那块地方比先前更大，颜色也深",
+          "evidence_type": "contextual"
+        }
+      ],
+      "mentions": [
+        {
+          "symbol": "A",
+          "text": "我"
+        },
+        {
+          "symbol": "B",
+          "text": "她"
+        }
+      ],
+      "paragraph_id": "R8720-D03a",
+      "P": "385a",
+      "abc": [],
+      "function": "冲突激化与代价落定",
+      "basis": [
+        "情节落实",
+        "C1代价补写"
+      ]
+    },
+    {
+      "outline_paragraph_id": "R8720-D03",
+      "text": "从此家里没有安生日子。她摔过两只碗，把药水瓶从我手里夺过去砸在墙上。有一回她指着脸说要去巡捕房告我，我说你去。她走到门口又回来，坐在门槛上哭。我站在天井里，抽完一支烟，没进屋。",
+      "abc_evidence": [
+        {
+          "label": "C1",
+          "quote": "从此家里没有安生日子",
+          "evidence_type": "contextual"
+        }
+      ],
+      "mentions": [
+        {
+          "symbol": "A",
+          "text": "我"
+        },
+        {
+          "symbol": "B",
+          "text": "她"
+        }
+      ],
+      "paragraph_id": "R8720-D03b",
+      "P": "385a",
+      "abc": [],
+      "function": "冲突激化与代价落定",
+      "basis": [
+        "情节落实",
+        "C1代价补写"
+      ]
+    },
+    {
+      "outline_paragraph_id": "R8720-D03",
+      "text": "那天我下工回家，弄堂口停着巡捕房的车。我们那幢楼门口围了人，我挤进去，后门的巡捕拦住我。房东太太在楼梯口抹眼泪，说苏太太一天没出门，撞开门看见人倒在床前。我进去的时候，她已经硬了，脸上那块疤青紫得吓人。",
+      "abc_evidence": [
+        {
+          "label": "C1",
+          "quote": "撞开门看见人倒在床前",
+          "evidence_type": "direct"
+        }
+      ],
+      "mentions": [
+        {
+          "symbol": "A",
+          "text": "我"
+        },
+        {
+          "symbol": "B",
+          "text": "苏太太"
+        }
+      ],
+      "paragraph_id": "R8720-D03c",
+      "P": "385a",
+      "abc": [
+        "C1"
+      ],
+      "function": "冲突激化与代价落定",
+      "basis": [
+        "情节落实",
+        "C1代价补写"
+      ]
+    },
+    {
+      "outline_paragraph_id": "R8720-D03",
+      "text": "巡捕问我昨夜在哪里，问我们吵不吵架，问那块疤怎么来的。我照实说了药水的事。我说人不是我杀的。带头的巡捕看了我一眼，说，跟我们走一趟。邻居在门口看着，有人小声说，早就听见他们打。",
+      "abc_evidence": [
+        {
+          "label": "C1",
+          "quote": "跟我们走一趟",
+          "evidence_type": "contextual"
+        }
+      ],
+      "mentions": [
+        {
+          "symbol": "A",
+          "text": "我"
+        },
+        {
+          "symbol": "B",
+          "text": "我们"
+        }
+      ],
+      "paragraph_id": "R8720-D03d",
+      "P": "385a",
+      "abc": [],
+      "function": "冲突激化与代价落定",
+      "basis": [
+        "情节落实",
+        "C1代价补写"
+      ]
+    },
+    {
+      "outline_paragraph_id": "R8720-D03",
+      "text": "我在巡捕房的拘留所里蹲了三天。药房的伙计送换洗衣裳来，说门口贴了封条，账房的钱取不出来。第四天律师来了，说验尸报告上没写中毒，可我配药毁了她容貌的事街坊都知道，巡捕房认定我嫌疑最重；药房查封，我的化验师执照也吊销了，报上登了一小段，说西药房化验师配药毁妻容貌，妻死寓所。我坐在号子里，想起那天夜里她往后缩的样子。",
+      "abc_evidence": [
+        {
+          "label": "C1",
+          "quote": "药房查封，我的化验师执照也吊销了",
+          "evidence_type": "direct"
+        }
+      ],
+      "mentions": [
+        {
+          "symbol": "A",
+          "text": "我"
+        },
+        {
+          "symbol": "B",
+          "text": "她"
+        }
+      ],
+      "paragraph_id": "R8720-D03e",
+      "P": "385a",
+      "abc": [
+        "C1"
+      ],
+      "function": "冲突激化与代价落定",
+      "basis": [
+        "情节落实",
+        "C1代价补写"
+      ]
+    }
+  ],
+  "generation": {
+    "model": "deepseek-flash",
+    "response_id": "bfed6bed-562f-4c20-9127-f48ce341306a",
+    "status": "completed",
+    "usage": {
+      "input_tokens": 2782,
+      "input_tokens_details": {
+        "cached_tokens": 2560
+      },
+      "output_tokens": 10764,
+      "output_tokens_details": {
+        "reasoning_tokens": 9174
+      },
+      "total_tokens": 13546
+    }
+  }
+}

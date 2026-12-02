@@ -1,0 +1,173 @@
+{
+  "chain": [
+    "562",
+    "396",
+    "506b"
+  ],
+  "records": [
+    {
+      "row_number": 4522,
+      "B": 21,
+      "C": [
+        2
+      ],
+      "stages": [
+        {
+          "P": "562",
+          "source": 6615,
+          "ref": "562",
+          "ref_group": "562",
+          "ref_line": 5057,
+          "en": "A, husband of B, receives each morning a mysterious communication regarding B · A finds an anonymous communication regarding his wife, B, on a sheet of paper in his typewriter · A receives through the mails, “poison pen” letters regarding his wife, B",
+          "zh": "A， B 的丈夫，每天早上都会收到一封关于 B 的神秘通讯 · A 在打字机的一张纸上发现了一封关于他妻子 B 的匿名通讯 · A 接连收到匿名恶意来信，内容都涉及妻子 B。",
+          "reviewed": true
+        },
+        {
+          "P": "396",
+          "source": 5057,
+          "en": "A learns that his wife, B, has been true to him · A-3, the man with whom A thought B had eloped, A discovers, was married several days before the date of the supposed elopement",
+          "zh": "A 得知妻子 B 一直对自己忠诚 · A-3 是 A 当初以为带 B 私奔的男人。A 查明，A-3 早在传闻中的私奔日期前几天就已经结婚。",
+          "reviewed": true
+        },
+        {
+          "P": "506b",
+          "source": 6090,
+          "ref": "506b tr A & B",
+          "ref_group": "506b tr A & B",
+          "ref_line": 5061,
+          "operations": [
+            {
+              "type": "transpose",
+              "from": "A",
+              "to": "B"
+            }
+          ],
+          "en": "A, through false suspicion, is estranged from her husband, B · A becomes reconciled with her husband, B, when a suspicion is proved to be false",
+          "zh": "A 因无端的怀疑与丈夫 B 闹得疏远 · A 在怀疑被证明是虚假后与丈夫 B 和解。",
+          "reviewed": true
+        }
+      ],
+      "outline": {
+        "title": "晨信疑云",
+        "target_C": 2,
+        "adaptation_constraints": [
+          "在前置或核心情节交代原书证据中的已婚人物、其配偶及婚姻状态。原书证据：A, husband of；A learns that his wife",
+          "写清谁基于什么线索误判了什么，及这个判断怎样推动了造成厄运的行动。",
+          "结尾写清严重纠葛怎样实际化解，及当事人最后得到的结果。",
+          "采用原书选段和换角关系；如需补足前因后果，以简短、明确的事件承接，注明依据。"
+        ],
+        "masterplot": {
+          "A": {
+            "clause": 2,
+            "label": "已婚的人",
+            "summary": "沈砚舟与顾婉宁婚后两年，婚姻原本安稳；每天清晨，沈砚舟都会在打字机上发现一封关于妻子顾婉宁的匿名信，随后又接连收到邮寄而来的恶意来信。"
+          },
+          "B": {
+            "clause": 21,
+            "label": "因判断错误而陷入厄运",
+            "summary": "沈砚舟与顾婉宁婚后两年，婚姻原本安稳；每天清晨，沈砚舟都会在打字机上发现一封关于妻子顾婉宁的匿名信，随后又接连收到邮寄而来的恶意来信。\n\n沈砚舟凭匿名信中的暗示，误判妻子顾婉宁已与陆嘉树私奔，痛苦中对她冷淡疏远；他追查后却得知顾婉宁始终忠诚，而陆嘉树早在所谓私奔日前数日就已经结婚。\n\n怀疑被证明虚假后，沈砚舟向顾婉宁坦白并道歉，二人和解，夫妻恢复信任；这场由匿名信引起的严重纠葛以团圆收束。",
+            "stages": [
+              {
+                "P": "562",
+                "role": "前置情节"
+              },
+              {
+                "P": "396",
+                "role": "核心情节"
+              },
+              {
+                "P": "506b",
+                "role": "后续情节"
+              }
+            ]
+          },
+          "C": {
+            "clause": 2,
+            "label": "从一场严重纠葛中取得圆满结果",
+            "summary": "怀疑被证明虚假后，沈砚舟向顾婉宁坦白并道歉，二人和解，夫妻恢复信任；这场由匿名信引起的严重纠葛以团圆收束。"
+          }
+        },
+        "characters": [
+          {
+            "symbols": [
+              "A"
+            ],
+            "name": "沈砚舟",
+            "role": "顾婉宁的丈夫，因匿名信误判妻子不忠并陷入猜疑的男主人公"
+          },
+          {
+            "symbols": [
+              "B"
+            ],
+            "name": "顾婉宁",
+            "role": "沈砚舟的妻子，被匿名恶意信诬指与人私奔的已婚女子"
+          },
+          {
+            "symbols": [
+              "A-3"
+            ],
+            "name": "陆嘉树",
+            "role": "沈砚舟误以为与顾婉宁私奔的男人，实际在传闻私奔日前数日已经结婚"
+          }
+        ],
+        "paragraphs": [
+          {
+            "function": "交代婚姻处境与匿名信来源",
+            "text": "沈砚舟与顾婉宁婚后两年，婚姻原本安稳；每天清晨，沈砚舟都会在打字机上发现一封关于妻子顾婉宁的匿名信，随后又接连收到邮寄而来的恶意来信。",
+            "basis": [
+              "情节落实",
+              "衔接补写"
+            ],
+            "abc": [
+              "A2"
+            ],
+            "P": "562",
+            "paragraph_id": "R4522-D01"
+          },
+          {
+            "function": "误判、追查与真相发现",
+            "text": "沈砚舟凭匿名信中的暗示，误判妻子顾婉宁已与陆嘉树私奔，痛苦中对她冷淡疏远；他追查后却得知顾婉宁始终忠诚，而陆嘉树早在所谓私奔日前数日就已经结婚。",
+            "basis": [
+              "情节落实",
+              "衔接补写"
+            ],
+            "abc": [
+              "B21"
+            ],
+            "P": "396",
+            "paragraph_id": "R4522-D02"
+          },
+          {
+            "function": "误会澄清与夫妻和解",
+            "text": "怀疑被证明虚假后，沈砚舟向顾婉宁坦白并道歉，二人和解，夫妻恢复信任；这场由匿名信引起的严重纠葛以团圆收束。",
+            "basis": [
+              "情节落实",
+              "C2结局补写"
+            ],
+            "abc": [
+              "C2"
+            ],
+            "P": "506b",
+            "paragraph_id": "R4522-D03"
+          }
+        ]
+      }
+    }
+  ],
+  "generation": {
+    "model": "deepseek-flash",
+    "response_id": "1e946af9-b2b5-49c3-883e-210e614134a3",
+    "status": "completed",
+    "usage": {
+      "input_tokens": 2366,
+      "input_tokens_details": {
+        "cached_tokens": 384
+      },
+      "output_tokens": 7063,
+      "output_tokens_details": {
+        "reasoning_tokens": 6700
+      },
+      "total_tokens": 9429
+    }
+  }
+}

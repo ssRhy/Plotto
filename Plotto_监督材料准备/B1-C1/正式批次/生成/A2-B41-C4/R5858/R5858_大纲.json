@@ -1,0 +1,158 @@
+{
+  "chain": [
+    "574a",
+    "522",
+    "628"
+  ],
+  "records": [
+    {
+      "row_number": 5858,
+      "B": 41,
+      "C": [
+        1,
+        4
+      ],
+      "stages": [
+        {
+          "P": "574a",
+          "source": 6764,
+          "ref": "574a",
+          "ref_group": "574a",
+          "ref_line": 6232,
+          "en": "A, a toiler, seeks to support his wife, B, and family by honest enterprise; but he is out of work, his wife is ill and his family in need",
+          "zh": "劳动者 A 想靠正当工作养活妻子 B 和全家，却失去了工作。妻子病了，一家人也陷入困顿。",
+          "reviewed": true
+        },
+        {
+          "P": "522",
+          "source": 6232,
+          "en": "A is unable to find a job and support his wife, B · A and his wife, B, find themselves face to face with starvation",
+          "zh": "A 无法找到工作并养活他的妻子 B · A 和他的妻子 B 发现自己面临着饥饿。",
+          "reviewed": true
+        },
+        {
+          "P": "628",
+          "source": 7279,
+          "ref": "628",
+          "ref_group": "628",
+          "ref_line": 6235,
+          "en": "A, in need of money to finance an enterprise, holds up a stage · A, robbing a stage, discovers that B, who knows and recognizes him, is one of the passengers",
+          "zh": "A 为一项计划筹钱，拦路抢劫一辆驿车 · A 在抢劫驿车时发现，乘客中有认识并认出了他的 B。",
+          "reviewed": true
+        }
+      ],
+      "outline": {
+        "title": "驿车上的妻子",
+        "target_C": 4,
+        "adaptation_constraints": [
+          "在前置或核心情节交代原书证据中的已婚人物、其配偶及婚姻状态。原书证据：A, a toiler, seeks to support his wife；A is unable to find a job and support his wife",
+          "写清谁负有什么义务，又有什么意愿或急迫需要，以及二者如何迫使其采取行动。",
+          "结尾写清源于该行动的灾难怎样实际发生，以及它落在谁身上。",
+          "采用原书选段和换角关系；如需补足前因后果，以简短、明确的事件承接，注明依据。"
+        ],
+        "masterplot": {
+          "A": {
+            "clause": 2,
+            "label": "已婚的人",
+            "summary": "陈立山是码头上的短工，与妻子何秀兰成婚三年，一心靠一双手的正经活计养活妻子和岳家老小。入冬后他被工头辞退，偏偏秀兰又添了咳血的病，家里连药钱都凑不出。"
+          },
+          "B": {
+            "clause": 41,
+            "label": "发现所负义务与抱负、意愿或现实需要冲突",
+            "summary": "陈立山是码头上的短工，与妻子何秀兰成婚三年，一心靠一双手的正经活计养活妻子和岳家老小。入冬后他被工头辞退，偏偏秀兰又添了咳血的病，家里连药钱都凑不出。\n\n陈立山跑遍全城也找不到活干，工钱、药钱、房租一样样压下来，夫妻俩守着空米缸，头一回面对面想到饿死这一层。养家的义务与眼前断了生计的现实顶在一起，他心里只剩一句：不能让媳妇跟着自己饿死。\n\n为筹一笔活命钱，陈立山蒙面去拦劫过路的驿车，撬开车门才发现车厢里坐的正是认得他、也一眼认出他的何秀兰——她正乘车去邻镇投亲借钱。秀兰脱口喊出他的小名，赶车的护兵闻声扑上，陈立山当场被擒；他因持械抢劫被判重刑入狱，秀兰惊惧交加又无钱医治，不久病死在借住的破庙里。",
+            "stages": [
+              {
+                "P": "574a",
+                "role": "前置情节"
+              },
+              {
+                "P": "522",
+                "role": "核心情节"
+              },
+              {
+                "P": "628",
+                "role": "后续情节"
+              }
+            ]
+          },
+          "C": {
+            "clause": 4,
+            "label": "采取使自己或相关人物走向灾难的行动",
+            "summary": "为筹一笔活命钱，陈立山蒙面去拦劫过路的驿车，撬开车门才发现车厢里坐的正是认得他、也一眼认出他的何秀兰——她正乘车去邻镇投亲借钱。秀兰脱口喊出他的小名，赶车的护兵闻声扑上，陈立山当场被擒；他因持械抢劫被判重刑入狱，秀兰惊惧交加又无钱医治，不久病死在借住的破庙里。"
+          }
+        },
+        "characters": [
+          {
+            "symbols": [
+              "A"
+            ],
+            "name": "陈立山",
+            "role": "码头短工，何秀兰的丈夫；一家生计的承担者，失业后被逼去拦劫驿车"
+          },
+          {
+            "symbols": [
+              "B"
+            ],
+            "name": "何秀兰",
+            "role": "陈立山的妻子，患咳血症，为借钱去邻镇投亲，恰好坐在被劫的驿车上并认出丈夫"
+          }
+        ],
+        "paragraphs": [
+          {
+            "function": "交代初始处境与婚姻状态",
+            "text": "陈立山是码头上的短工，与妻子何秀兰成婚三年，一心靠一双手的正经活计养活妻子和岳家老小。入冬后他被工头辞退，偏偏秀兰又添了咳血的病，家里连药钱都凑不出。",
+            "basis": [
+              "情节落实"
+            ],
+            "abc": [
+              "A2"
+            ],
+            "P": "574a",
+            "paragraph_id": "R5858-D01"
+          },
+          {
+            "function": "冲突逼紧，逼出铤而走险的念头",
+            "text": "陈立山跑遍全城也找不到活干，工钱、药钱、房租一样样压下来，夫妻俩守着空米缸，头一回面对面想到饿死这一层。养家的义务与眼前断了生计的现实顶在一起，他心里只剩一句：不能让媳妇跟着自己饿死。",
+            "basis": [
+              "情节落实"
+            ],
+            "abc": [
+              "B41"
+            ],
+            "P": "522",
+            "paragraph_id": "R5858-D02"
+          },
+          {
+            "function": "行动落定与灾难收束",
+            "text": "为筹一笔活命钱，陈立山蒙面去拦劫过路的驿车，撬开车门才发现车厢里坐的正是认得他、也一眼认出他的何秀兰——她正乘车去邻镇投亲借钱。秀兰脱口喊出他的小名，赶车的护兵闻声扑上，陈立山当场被擒；他因持械抢劫被判重刑入狱，秀兰惊惧交加又无钱医治，不久病死在借住的破庙里。",
+            "basis": [
+              "情节落实",
+              "C4结局补写"
+            ],
+            "abc": [
+              "C4"
+            ],
+            "P": "628",
+            "paragraph_id": "R5858-D03"
+          }
+        ]
+      }
+    }
+  ],
+  "generation": {
+    "model": "deepseek-flash",
+    "response_id": "0516910f-1c08-477c-95b0-4989b233e534",
+    "status": "completed",
+    "usage": {
+      "input_tokens": 2244,
+      "input_tokens_details": {
+        "cached_tokens": 384
+      },
+      "output_tokens": 1367,
+      "output_tokens_details": {
+        "reasoning_tokens": 840
+      },
+      "total_tokens": 3611
+    }
+  }
+}

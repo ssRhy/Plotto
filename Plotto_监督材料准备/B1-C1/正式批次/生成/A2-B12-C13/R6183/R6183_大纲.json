@@ -1,0 +1,183 @@
+{
+  "chain": [
+    "397",
+    "551",
+    "585a"
+  ],
+  "records": [
+    {
+      "row_number": 6183,
+      "B": 12,
+      "C": [
+        13
+      ],
+      "stages": [
+        {
+          "P": "397",
+          "source": 5065,
+          "ref": "397 ch A-3 to A-2",
+          "ref_group": "397 ch A-3 to A-2",
+          "ref_line": 6509,
+          "operations": [
+            {
+              "type": "change",
+              "changes": [
+                {
+                  "from": "A-3",
+                  "to": "A-2",
+                  "last": false
+                }
+              ]
+            }
+          ],
+          "en": "B, married to A, has a flirtation with A-2, unmarried · Married B is away with unmarried A-2 when A-2 suddenly dies",
+          "zh": "B，与 A 结婚，与 A-2 调情，未婚 · 已婚的 B 和未婚的 A-2 一起外出时，A-2 突然死去。",
+          "reviewed": true
+        },
+        {
+          "P": "551",
+          "source": 6509,
+          "en": "A discovers that his wife, B, is the mother of A-2’s son, CH",
+          "zh": "A 发现他的妻子 B 是 A-2 儿子 CH 的母亲。",
+          "reviewed": true
+        },
+        {
+          "P": "585a",
+          "source": 6879,
+          "ref": "585a",
+          "ref_group": "585a",
+          "ref_line": 6511,
+          "en": "B, wife of A, leaves home suddenly on important business while A is absent · B, leaving home suddenly during the absence of her husband, A, writes a line to A explaining her departure, but the wind whisks the note out of an open window and away. B’s absence is accounted a mysterious disappearance",
+          "zh": "A 的妻子 B 在丈夫外出时因重要事务突然离家 · B 留便条给 A 说明离开的原因，风却把便条从敞开的窗户吹走了。B 因而被认为是神秘失踪。",
+          "reviewed": true
+        }
+      ],
+      "outline": {
+        "title": "风吹散的便条",
+        "target_C": 13,
+        "adaptation_constraints": [
+          "在前置或核心情节交代原书证据中的已婚人物、其配偶及婚姻状态。原书证据：A discovers that his wife",
+          "写清谁违背了什么感情承诺、这一事实如何被发现或造成厄运。",
+          "结尾写清已经知道了什么，以及哪一件关键事实到最后仍无法证实或解释。",
+          "采用原书选段和换角关系；如需补足前因后果，以简短、明确的事件承接，注明依据。"
+        ],
+        "masterplot": {
+          "A": {
+            "clause": 2,
+            "label": "已婚的人",
+            "summary": "洋行会计顾明澄与沈素琴成婚六年，素琴却与未婚的青年琴师林仲瑜暗中往来。初夏她借口回娘家，与仲瑜同去木渎，第三日仲瑜在客栈猝死，素琴独自扶柩归来。"
+          },
+          "B": {
+            "clause": 12,
+            "label": "因感情中的不忠而陷入厄运",
+            "summary": "洋行会计顾明澄与沈素琴成婚六年，素琴却与未婚的青年琴师林仲瑜暗中往来。初夏她借口回娘家，与仲瑜同去木渎，第三日仲瑜在客栈猝死，素琴独自扶柩归来。\n\n顾明澄整理仲瑜遗物时，从一沓按月寄往乡下的汇款单和一张寄养文书追到乳母家，才知妻子素琴正是仲瑜之子阿润的生母。他当面质问，素琴承认了婚内这段不忠。\n\n数月后明澄去外地收账，素琴因一封乡下急信匆促离家；她写了便条压在桌上说明缘由，窗子没关，便条被风卷出窗外，邻人只见她拎箱出门。明澄回来时，素琴已成街头议论的神秘失踪者：他已知妻子不忠、阿润的身世，却始终无法证实那张便条上写的是什么，也无从解释她是弃他而去，还是在途中出了事。",
+            "stages": [
+              {
+                "P": "397",
+                "role": "前置情节"
+              },
+              {
+                "P": "551",
+                "role": "核心情节"
+              },
+              {
+                "P": "585a",
+                "role": "后续情节"
+              }
+            ]
+          },
+          "C": {
+            "clause": 13,
+            "label": "最终面对无法解释的谜团",
+            "summary": "数月后明澄去外地收账，素琴因一封乡下急信匆促离家；她写了便条压在桌上说明缘由，窗子没关，便条被风卷出窗外，邻人只见她拎箱出门。明澄回来时，素琴已成街头议论的神秘失踪者：他已知妻子不忠、阿润的身世，却始终无法证实那张便条上写的是什么，也无从解释她是弃他而去，还是在途中出了事。"
+          }
+        },
+        "characters": [
+          {
+            "symbols": [
+              "A"
+            ],
+            "name": "顾明澄",
+            "role": "洋行会计，沈素琴的丈夫，结婚六年的已婚男人；妻子出走后独守空宅，抚养阿润"
+          },
+          {
+            "symbols": [
+              "B"
+            ],
+            "name": "沈素琴",
+            "role": "顾明澄的妻子，与未婚琴师林仲瑜暗中往来，阿润的生母，最后神秘失踪"
+          },
+          {
+            "symbols": [
+              "A-2"
+            ],
+            "name": "林仲瑜",
+            "role": "未婚的青年琴师，沈素琴的情人，阿润的父亲，与素琴外出途中猝死"
+          },
+          {
+            "symbols": [
+              "CH"
+            ],
+            "name": "阿润",
+            "role": "林仲瑜名下的儿子，寄养在乡下乳母家，实为沈素琴所生"
+          }
+        ],
+        "paragraphs": [
+          {
+            "function": "交代已婚处境与私情的开端",
+            "text": "洋行会计顾明澄与沈素琴成婚六年，素琴却与未婚的青年琴师林仲瑜暗中往来。初夏她借口回娘家，与仲瑜同去木渎，第三日仲瑜在客栈猝死，素琴独自扶柩归来。",
+            "basis": [
+              "情节落实"
+            ],
+            "abc": [
+              "A2"
+            ],
+            "P": "397",
+            "paragraph_id": "R6183-D01"
+          },
+          {
+            "function": "揭开私情与孩子的真相",
+            "text": "顾明澄整理仲瑜遗物时，从一沓按月寄往乡下的汇款单和一张寄养文书追到乳母家，才知妻子素琴正是仲瑜之子阿润的生母。他当面质问，素琴承认了婚内这段不忠。",
+            "basis": [
+              "情节落实"
+            ],
+            "abc": [
+              "B12"
+            ],
+            "P": "551",
+            "paragraph_id": "R6183-D02"
+          },
+          {
+            "function": "以失踪收束，留下谜团",
+            "text": "数月后明澄去外地收账，素琴因一封乡下急信匆促离家；她写了便条压在桌上说明缘由，窗子没关，便条被风卷出窗外，邻人只见她拎箱出门。明澄回来时，素琴已成街头议论的神秘失踪者：他已知妻子不忠、阿润的身世，却始终无法证实那张便条上写的是什么，也无从解释她是弃他而去，还是在途中出了事。",
+            "basis": [
+              "情节落实",
+              "C13结局补写"
+            ],
+            "abc": [
+              "C13"
+            ],
+            "P": "585a",
+            "paragraph_id": "R6183-D03"
+          }
+        ]
+      }
+    }
+  ],
+  "generation": {
+    "model": "deepseek-flash",
+    "response_id": "64e47896-fdd9-44c4-82ca-44cfd93e00c6",
+    "status": "completed",
+    "usage": {
+      "input_tokens": 2382,
+      "input_tokens_details": {
+        "cached_tokens": 384
+      },
+      "output_tokens": 2058,
+      "output_tokens_details": {
+        "reasoning_tokens": 1452
+      },
+      "total_tokens": 4440
+    }
+  }
+}

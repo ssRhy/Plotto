@@ -1,0 +1,288 @@
+{
+  "paragraphs": [
+    {
+      "outline_paragraph_id": "R4444-D01",
+      "text": "我在苏州城西开了一间钟表铺，与顾曼卿成婚三年。铺子生意清淡，日子倒还安稳。曼卿心软，见不得人受苦。她的旧识陆子昂落魄来投，她替他赁了住处，垫了药钱，两人以姐弟相称。我也没多问。",
+      "abc_evidence": [
+        {
+          "label": "A2",
+          "quote": "与顾曼卿成婚三年",
+          "evidence_type": "direct"
+        }
+      ],
+      "mentions": [
+        {
+          "symbol": "A",
+          "text": "我"
+        },
+        {
+          "symbol": "B",
+          "text": "顾曼卿"
+        },
+        {
+          "symbol": "B-2",
+          "text": "陆子昂"
+        }
+      ]
+    },
+    {
+      "outline_paragraph_id": "R4444-D02",
+      "text": "那天我找东西，在妆奁底下摸出一捆信。红绳扎着，纸边泛黄。拆开看了几封，话写得很热络——‘每日都想见你’，‘等这边的事理清爽，就带你走’。信上没有抬头，也没有落款。",
+      "abc_evidence": [
+        {
+          "label": "B21",
+          "quote": "在妆奁底下摸出一捆信",
+          "evidence_type": "direct"
+        },
+        {
+          "label": "B21",
+          "quote": "话写得很热络——‘每日都想见你’，‘等这边的事理清爽，就带你走’",
+          "evidence_type": "direct"
+        }
+      ],
+      "mentions": [
+        {
+          "symbol": "A",
+          "text": "我"
+        }
+      ]
+    },
+    {
+      "outline_paragraph_id": "R4444-D02",
+      "text": "我拿着信问她。她脸一下白了，说这是替人收着的，让我别问了。我问替谁收的，她不肯说，只说答应了人家，不能讲。",
+      "abc_evidence": [
+        {
+          "label": "B21",
+          "quote": "她说这是替人收着的",
+          "evidence_type": "direct"
+        },
+        {
+          "label": "B21",
+          "quote": "答应了人家，不能讲",
+          "evidence_type": "direct"
+        }
+      ],
+      "mentions": [
+        {
+          "symbol": "A",
+          "text": "我"
+        },
+        {
+          "symbol": "B",
+          "text": "她"
+        }
+      ]
+    },
+    {
+      "outline_paragraph_id": "R4444-D02",
+      "text": "那天晚上下着大雨。我把她拽到巷子里，左邻右舍都探出头来看。我把那捆信摔在她身上，问她还有何话说。她站在雨里，只说了一句‘我没有’。我让她滚。",
+      "abc_evidence": [
+        {
+          "label": "B21",
+          "quote": "我把她拽到巷子里，左邻右舍都探出头来看",
+          "evidence_type": "direct"
+        },
+        {
+          "label": "B21",
+          "quote": "我让她滚",
+          "evidence_type": "direct"
+        }
+      ],
+      "mentions": [
+        {
+          "symbol": "A",
+          "text": "我"
+        },
+        {
+          "symbol": "B",
+          "text": "她"
+        }
+      ]
+    },
+    {
+      "outline_paragraph_id": "R4444-D02",
+      "text": "她没吭声，转身顺着巷子走了，伞也没拿。第二天清早，隔壁老王跑来拍门，说下游的石埠头捞上来个人，是曼卿。昨夜雨大路滑，她一脚踩空，落进了河里。",
+      "abc_evidence": [
+        {
+          "label": "B21",
+          "quote": "下游的石埠头捞上来个人，是曼卿",
+          "evidence_type": "direct"
+        },
+        {
+          "label": "B21",
+          "quote": "她一脚踩空，落进了河里",
+          "evidence_type": "direct"
+        }
+      ],
+      "mentions": [
+        {
+          "symbol": "B",
+          "text": "曼卿"
+        }
+      ]
+    },
+    {
+      "outline_paragraph_id": "R4444-D02",
+      "text": "过了些日子，陆子昂上门来，说要讨回那捆信。我一把揪住他领子，问他跟曼卿是什么时候的事。我把信摔在他面前，告诉他曼卿死了——就因为这些信，我在雨夜把她赶出家门，她失足落了河。他脸白了，说这信是他写给城外一个寡妇的，托曼卿收着，是因为寡妇的家里人查得紧。他求曼卿别往外说，曼卿答应了。",
+      "abc_evidence": [
+        {
+          "label": "B21",
+          "quote": "就因为这些信，我在雨夜把她赶出家门，她失足落了河",
+          "evidence_type": "direct"
+        },
+        {
+          "label": "B21",
+          "quote": "这信是他写给城外一个寡妇的，托曼卿收着",
+          "evidence_type": "direct"
+        },
+        {
+          "label": "B21",
+          "quote": "他求曼卿别往外说，曼卿答应了",
+          "evidence_type": "direct"
+        }
+      ],
+      "mentions": [
+        {
+          "symbol": "A",
+          "text": "我"
+        },
+        {
+          "symbol": "B-2",
+          "text": "陆子昂"
+        },
+        {
+          "symbol": "B",
+          "text": "曼卿"
+        }
+      ]
+    },
+    {
+      "outline_paragraph_id": "R4444-D02",
+      "text": "我松开手，退了一步，撞在柜台上。那些信上的话一句句在脑子里翻——‘每日都想见你’，‘等那边的事理清爽，就带你走’——原来都是写给别人的。曼卿从头到尾，不过是替人收着一捆信，守了一句承诺。",
+      "abc_evidence": [
+        {
+          "label": "B21",
+          "quote": "原来都是写给别人的",
+          "evidence_type": "direct"
+        },
+        {
+          "label": "B21",
+          "quote": "曼卿从头到尾，不过是替人收着一捆信，守了一句承诺",
+          "evidence_type": "direct"
+        }
+      ],
+      "mentions": [
+        {
+          "symbol": "A",
+          "text": "我"
+        },
+        {
+          "symbol": "B",
+          "text": "曼卿"
+        }
+      ]
+    },
+    {
+      "outline_paragraph_id": "R4444-D03",
+      "text": "曼卿死后，我把铺子关了几天，又开了。那捆信我没扔，搁在柜台底下。每天夜里睡不着，就拿出来看几遍，想着信上那些话，想着她在雨里说的那句‘我没有’。",
+      "abc_evidence": [
+        {
+          "label": "C1",
+          "quote": "曼卿死后",
+          "evidence_type": "direct"
+        },
+        {
+          "label": "C1",
+          "quote": "想着她在雨里说的那句‘我没有’",
+          "evidence_type": "contextual"
+        }
+      ],
+      "mentions": [
+        {
+          "symbol": "A",
+          "text": "我"
+        },
+        {
+          "symbol": "B",
+          "text": "曼卿"
+        }
+      ]
+    },
+    {
+      "outline_paragraph_id": "R4444-D03",
+      "text": "那天下午，天阴着。我趴在柜台上打盹，听见门上的铜铃响了一声。抬头看，曼卿推门进来，穿着她常穿的那件青布衫，说：‘你这口钟，发条上错了。’",
+      "abc_evidence": [
+        {
+          "label": "C1",
+          "quote": "曼卿推门进来",
+          "evidence_type": "direct"
+        }
+      ],
+      "mentions": [
+        {
+          "symbol": "A",
+          "text": "我"
+        },
+        {
+          "symbol": "B",
+          "text": "曼卿"
+        }
+      ]
+    },
+    {
+      "outline_paragraph_id": "R4444-D03",
+      "text": "我把钟递过去。她接在手里，低头拨弄发条，手指头还是从前那样。我看着她，觉得铺子里比刚才亮了些。她说了句什么，我没听清。",
+      "abc_evidence": [
+        {
+          "label": "C1",
+          "quote": "我把钟递过去。她接在手里，低头拨弄发条",
+          "evidence_type": "contextual"
+        }
+      ],
+      "mentions": [
+        {
+          "symbol": "A",
+          "text": "我"
+        },
+        {
+          "symbol": "B",
+          "text": "她"
+        }
+      ]
+    },
+    {
+      "outline_paragraph_id": "R4444-D03",
+      "text": "隔壁老王在门口喊我，问要不要送碗馄饨来。我应了一声，再转回来，柜台前面空着。那口钟搁在台面上，发条上得齐齐整整的。",
+      "abc_evidence": [
+        {
+          "label": "C1",
+          "quote": "柜台前面空着",
+          "evidence_type": "direct"
+        }
+      ],
+      "mentions": [
+        {
+          "symbol": "A",
+          "text": "我"
+        }
+      ]
+    },
+    {
+      "outline_paragraph_id": "R4444-D03",
+      "text": "后来老王把我推醒，说喊了好几声。我看了看铺子里头，只有我一个人。柜台上的钟走得稳稳当当。我把它拿起来，搁到耳朵旁边听。齿轮咬得挺好。我放下钟，盯着柜台前面那块空地看了半天，然后跟老王说，来碗馄饨。",
+      "abc_evidence": [
+        {
+          "label": "C1",
+          "quote": "我看了看铺子里头，只有我一个人",
+          "evidence_type": "direct"
+        }
+      ],
+      "mentions": [
+        {
+          "symbol": "A",
+          "text": "我"
+        }
+      ]
+    }
+  ]
+}

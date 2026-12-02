@@ -1,0 +1,168 @@
+{
+  "chain": [
+    "125b",
+    "114",
+    "662"
+  ],
+  "records": [
+    {
+      "row_number": 1564,
+      "B": 1,
+      "C": [
+        1
+      ],
+      "stages": [
+        {
+          "P": "125b",
+          "source": 2490,
+          "ref": "125",
+          "ref_group": "125",
+          "ref_line": 2389,
+          "en": "B, in love with A who is forgetful and absent-minded, is asked by A to marry him. B tells A to call on her for his answer on a certain day at a certain hour. If he can remember to come, B is resolved to accept him",
+          "zh": "B 爱着健忘而心不在焉的 A。A 向 B 求婚，B 请他在指定的日子和时刻上门听答复。B 决定，A 只要能记得来，她就答应。",
+          "reviewed": true
+        },
+        {
+          "P": "114",
+          "source": 2389,
+          "en": "B informs A, the man she loves, that he will lose her love unless he overcomes his lack of enterprise and makes the determination to win his dominant trait",
+          "zh": "B 告诉自己所爱的 A，除非 A 克服不够进取的毛病，把争取成功的决心变成自己最鲜明的特质，否则他会失去她的爱。",
+          "reviewed": true
+        },
+        {
+          "P": "662",
+          "source": 7576,
+          "ref": "662",
+          "ref_group": "662",
+          "ref_line": 2392,
+          "en": "A helps A-2 secure treasure in a secret place · A, helping A-2 secure treasure in a secret place, is abandoned to die in a deep pit by A-2 who makes off alone with the treasure",
+          "zh": "A 帮助 A-2 秘藏宝藏 · A 帮 A-2 在秘密地点放置宝藏，A-2 却独自带走财宝，把 A 丢在深坑里等死。",
+          "reviewed": true
+        }
+      ],
+      "outline": {
+        "title": "深坑里的答复",
+        "target_C": 1,
+        "adaptation_constraints": [
+          "P125b 交代求婚、约定答复时点和对 A 记性的一次考验。P114 由 B 把主动争取设为感情条件，A 为此承接一项具体困难行动。",
+          "P662 保留协助熟人把宝藏安置在秘密地点、对方独占财宝并把 A 丢下深坑的事件。A 为 P114 采取的主动行动引到这次合作，结尾兑现确凿而难以挽回的代价。",
+          "独立选取人名、职业与场景。关键角色和情节按有效原文。A1、B1、C1 各在最能提供直接证据的大纲条目中标一次。"
+        ],
+        "masterplot": {
+          "A": {
+            "clause": 1,
+            "label": "恋爱中的人",
+            "origin": "A1-B1-C1 原书链清单的写作设定",
+            "summary": "沈知远向苏婉清求婚。苏婉清不即答，只让他本月十五申时上门听回话——只要他记得来，她便应下这门亲事。"
+          },
+          "B": {
+            "clause": 1,
+            "label": "为获得许诺的奖赏而着手一项艰难的行动",
+            "origin": "对照页核心 B",
+            "summary": "沈知远向苏婉清求婚。苏婉清不即答，只让他本月十五申时上门听回话——只要他记得来，她便应下这门亲事。\n\n苏婉清当面告诉沈知远，他若再不下决心把争气变成自己最鲜明的性子，便会失去她的爱。沈知远由此接下陆文彬的邀约，答应同去城外废矿井安置一批财宝，当作证明自己的第一件大事。\n\n沈知远随陆文彬把财宝吊进废矿井下的暗窖，又下坑清点。陆文彬抽回绳索，独吞财宝。他认出自己被独占财宝的陆文彬丢在深坑里等死，误了十五之约；沈知远因这桩为争取苏婉清而揽下的差事，被坑底断绳、无人知晓的深坑困住，性命垂危，也永远错过了苏婉清的答复。",
+            "stages": [
+              {
+                "P": "125b",
+                "role": "前置情节"
+              },
+              {
+                "P": "114",
+                "role": "核心情节"
+              },
+              {
+                "P": "662",
+                "role": "后续情节"
+              }
+            ]
+          },
+          "C": {
+            "clause": 1,
+            "label": "在一项不幸的事业中付出惨重代价",
+            "origin": "从对照页结局索引选定",
+            "summary": "沈知远随陆文彬把财宝吊进废矿井下的暗窖，又下坑清点。陆文彬抽回绳索，独吞财宝。他认出自己被独占财宝的陆文彬丢在深坑里等死，误了十五之约；沈知远因这桩为争取苏婉清而揽下的差事，被坑底断绳、无人知晓的深坑困住，性命垂危，也永远错过了苏婉清的答复。"
+          }
+        },
+        "characters": [
+          {
+            "symbols": [
+              "A"
+            ],
+            "name": "沈知远",
+            "role": "镇上药材铺的少东家，健忘而心不在焉，深爱苏婉清"
+          },
+          {
+            "symbols": [
+              "B"
+            ],
+            "name": "苏婉清",
+            "role": "绣坊的女掌事，沈知远所爱的人，以能否记得赴约来考验他"
+          },
+          {
+            "symbols": [
+              "A-2"
+            ],
+            "name": "陆文彬",
+            "role": "沈知远的旧日同窗，邀他一同秘藏财宝的熟人，后独吞财宝并将他弃于深坑"
+          }
+        ],
+        "paragraphs": [
+          {
+            "function": "求婚与约定考验",
+            "text": "沈知远向苏婉清求婚。苏婉清不即答，只让他本月十五申时上门听回话——只要他记得来，她便应下这门亲事。",
+            "basis": [
+              "情节落实"
+            ],
+            "abc": [
+              "A1"
+            ],
+            "P": "125b",
+            "paragraph_id": "R1564-D01"
+          },
+          {
+            "function": "立下条件、承接难事",
+            "text": "苏婉清当面告诉沈知远，他若再不下决心把争气变成自己最鲜明的性子，便会失去她的爱。沈知远由此接下陆文彬的邀约，答应同去城外废矿井安置一批财宝，当作证明自己的第一件大事。",
+            "basis": [
+              "情节落实",
+              "衔接补写"
+            ],
+            "abc": [
+              "B1"
+            ],
+            "P": "114",
+            "paragraph_id": "R1564-D02"
+          },
+          {
+            "function": "遭弃深坑、代价兑现",
+            "text": "沈知远随陆文彬把财宝吊进废矿井下的暗窖，又下坑清点。陆文彬抽回绳索，独吞财宝。他认出自己被独占财宝的陆文彬丢在深坑里等死，误了十五之约；沈知远因这桩为争取苏婉清而揽下的差事，被坑底断绳、无人知晓的深坑困住，性命垂危，也永远错过了苏婉清的答复。",
+            "basis": [
+              "情节落实",
+              "衔接补写",
+              "C1代价补写"
+            ],
+            "abc": [
+              "C1"
+            ],
+            "P": "662",
+            "paragraph_id": "R1564-D03"
+          }
+        ]
+      }
+    }
+  ],
+  "generation": {
+    "model": "deepseek-flash",
+    "response_id": "35cf3ecf-f61b-450c-882a-8248c66bb208",
+    "status": "completed",
+    "usage": {
+      "input_tokens": 2375,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 1236,
+      "output_tokens_details": {
+        "reasoning_tokens": 766
+      },
+      "total_tokens": 3611
+    }
+  }
+}

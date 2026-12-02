@@ -1,0 +1,165 @@
+{
+  "chain": [
+    "413",
+    "412",
+    "557a"
+  ],
+  "records": [
+    {
+      "row_number": 4685,
+      "B": 21,
+      "C": [
+        1,
+        4
+      ],
+      "stages": [
+        {
+          "P": "413",
+          "source": 5197,
+          "ref": "413",
+          "ref_group": "413",
+          "ref_line": 5188,
+          "en": "B marries A, a man much older than herself · B does not love A but thought when she married him that he would help her realize her consuming ambition · B’s great desire is to become an actress · A, husband of B, proves a brutal tyrant and gives B nothing but harsh and inconsiderate treatment",
+          "zh": "B 嫁给了比自己大很多的男人 A · B 并不爱 A，但认为嫁给他后他会帮助她实现她的野心 · B 的伟大愿望是成为一名演员 · B 的丈夫 A 原来十分粗暴专横，对 B 又苛刻又不体贴。",
+          "reviewed": true
+        },
+        {
+          "P": "412",
+          "source": 5188,
+          "en": "B, wife of A, is annoyed by the little mannerisms of A: The crook of his elbow as he lifts a cup or glass, his endless repetition of what he considers humorous stories, his old carpet slippers, his habit of snoring when he takes his afternoon nap, etc. These trifling banalities so work on B’s nerves that bitter quarrels result",
+          "zh": "A 的妻子 B 被丈夫的小习惯弄得烦躁。他端杯子时胳膊肘总是弯着，反复讲自以为好笑的故事，穿旧的布面拖鞋，午睡时打鼾。B 被这些琐事搅得心烦意乱，两人于是激烈争吵。",
+          "reviewed": true
+        },
+        {
+          "P": "557a",
+          "source": 6563,
+          "ref": "557a",
+          "ref_group": "557a",
+          "ref_line": 5193,
+          "en": "B’s husband, A, has a weak heart, and is lured into over-exertion by A-3, B permitting · A dies as the result of a conspiracy between B and A-3, and B suffers remorse",
+          "zh": "B 的丈夫 A 心脏不好，A-3 引诱 A 过度耗费体力，B 任由此事发生 · A 因 B 和 A-3 的合谋而死，B 因此深感悔恨。",
+          "reviewed": true
+        }
+      ],
+      "outline": {
+        "title": "《旧拖鞋与戏台》",
+        "target_C": 1,
+        "adaptation_constraints": [
+          "在前置或核心情节交代原书证据中的已婚人物、其配偶及婚姻状态。原书证据：A, husband of",
+          "写清谁基于什么线索误判了什么，及这个判断怎样推动了造成厄运的行动。",
+          "结尾写清因该行动而已经付出的具体、严重代价。",
+          "采用原书选段和换角关系；如需补足前因后果，以简短、明确的事件承接，注明依据。"
+        ],
+        "masterplot": {
+          "A": {
+            "clause": 2,
+            "label": "已婚的人",
+            "summary": "十九岁的柳素秋嫁给年长二十余岁的茶行东家沈守拙，她并不爱他，只凭“他会出钱送我进剧团”这一点判断便应了婚事。婚后沈守拙却粗暴专横，不许她登台，也不给她任何体贴，她做演员的愿望被死死压住。"
+          },
+          "B": {
+            "clause": 21,
+            "label": "因判断错误而陷入厄运",
+            "summary": "十九岁的柳素秋嫁给年长二十余岁的茶行东家沈守拙，她并不爱他，只凭“他会出钱送我进剧团”这一点判断便应了婚事。婚后沈守拙却粗暴专横，不许她登台，也不给她任何体贴，她做演员的愿望被死死压住。\n\n沈守拙端茶杯时总把胳膊肘弯成一个古怪的弧度，翻来覆去讲自认为好笑的老笑话，穿着旧布拖鞋在屋里啪嗒走动，午睡时鼾声穿墙。柳素秋被这些琐碎日复一日地磨着神经，终于在一场责骂中与他激烈争吵，把“你毁了我一辈子”喊出口。\n\n沈守拙心脏不好，旧友贺云山当着他的面夸口新开的戏园子要请名角，怂恿他连日陪自己登山、长谈、试戏，柳素秋明知危险却默许不拦，沈守拙果然在一次登楼后倒地暴亡。事后药瓶与贺云山的证词露出破绽，两人合谋之事被查问，柳素秋再没能进剧团一步，终身背着“为登台杀夫”的恶名，在悔恨中过完余生。",
+            "stages": [
+              {
+                "P": "413",
+                "role": "前置情节"
+              },
+              {
+                "P": "412",
+                "role": "核心情节"
+              },
+              {
+                "P": "557a",
+                "role": "后续情节"
+              }
+            ]
+          },
+          "C": {
+            "clause": 1,
+            "label": "在一项不幸的事业中付出惨重代价",
+            "summary": "沈守拙心脏不好，旧友贺云山当着他的面夸口新开的戏园子要请名角，怂恿他连日陪自己登山、长谈、试戏，柳素秋明知危险却默许不拦，沈守拙果然在一次登楼后倒地暴亡。事后药瓶与贺云山的证词露出破绽，两人合谋之事被查问，柳素秋再没能进剧团一步，终身背着“为登台杀夫”的恶名，在悔恨中过完余生。"
+          }
+        },
+        "characters": [
+          {
+            "symbols": [
+              "A"
+            ],
+            "name": "沈守拙",
+            "role": "柳素秋的丈夫，年长她二十余岁的茶行东家，专制苛刻，患有心脏病"
+          },
+          {
+            "symbols": [
+              "B"
+            ],
+            "name": "柳素秋",
+            "role": "沈守拙的年轻妻子，一心要做话剧演员"
+          },
+          {
+            "symbols": [
+              "A-3"
+            ],
+            "name": "贺云山",
+            "role": "沈守拙的旧友兼牌友，熟悉其病情，诱他过度耗费体力"
+          }
+        ],
+        "paragraphs": [
+          {
+            "function": "交代婚姻与误判动因",
+            "text": "十九岁的柳素秋嫁给年长二十余岁的茶行东家沈守拙，她并不爱他，只凭“他会出钱送我进剧团”这一点判断便应了婚事。婚后沈守拙却粗暴专横，不许她登台，也不给她任何体贴，她做演员的愿望被死死压住。",
+            "basis": [
+              "情节落实"
+            ],
+            "abc": [
+              "A2"
+            ],
+            "P": "413",
+            "paragraph_id": "R4685-D01"
+          },
+          {
+            "function": "琐事积怨、引发正面冲突",
+            "text": "沈守拙端茶杯时总把胳膊肘弯成一个古怪的弧度，翻来覆去讲自认为好笑的老笑话，穿着旧布拖鞋在屋里啪嗒走动，午睡时鼾声穿墙。柳素秋被这些琐碎日复一日地磨着神经，终于在一场责骂中与他激烈争吵，把“你毁了我一辈子”喊出口。",
+            "basis": [
+              "情节落实"
+            ],
+            "abc": [
+              "B21"
+            ],
+            "P": "412",
+            "paragraph_id": "R4685-D02"
+          },
+          {
+            "function": "合谋致人死亡与悔恨代价",
+            "text": "沈守拙心脏不好，旧友贺云山当着他的面夸口新开的戏园子要请名角，怂恿他连日陪自己登山、长谈、试戏，柳素秋明知危险却默许不拦，沈守拙果然在一次登楼后倒地暴亡。事后药瓶与贺云山的证词露出破绽，两人合谋之事被查问，柳素秋再没能进剧团一步，终身背着“为登台杀夫”的恶名，在悔恨中过完余生。",
+            "basis": [
+              "情节落实",
+              "C1代价补写"
+            ],
+            "abc": [
+              "C1"
+            ],
+            "P": "557a",
+            "paragraph_id": "R4685-D03"
+          }
+        ]
+      }
+    }
+  ],
+  "generation": {
+    "model": "deepseek-flash",
+    "response_id": "d3807e1f-2fe5-492f-bb58-bec0b5fbb013",
+    "status": "completed",
+    "usage": {
+      "input_tokens": 2418,
+      "input_tokens_details": {
+        "cached_tokens": 384
+      },
+      "output_tokens": 930,
+      "output_tokens_details": {
+        "reasoning_tokens": 362
+      },
+      "total_tokens": 3348
+    }
+  }
+}

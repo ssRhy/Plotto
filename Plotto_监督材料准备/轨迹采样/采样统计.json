@@ -1,0 +1,36 @@
+{
+  "strict_sequences": 9369,
+  "strict_source_records": 9385,
+  "embargo_records": 400,
+  "strict_hard_failure_records": 0,
+  "new_strict_hard_failure_records": 14,
+  "audited_hard_failure_sequences": {
+    "确认直读冲突": 13,
+    "角色代号与正文称谓不一致": 15
+  },
+  "needs_review_records": 1267,
+  "needs_review_sequences": 1266,
+  "needs_review_continuity": {
+    "规则与模型筛查未发现明显冲突": 1006,
+    "需补足关系、桥段或真假线索": 181,
+    "需要重排或合并事件": 31,
+    "模型提示，需对照原文": 49
+  },
+  "needs_review_realism": {
+    "依赖原文明确给出的超常设定": 27,
+    "涉及灵异表述，需辨认是否实有": 426,
+    "现有短纲内未筛出明确的现实障碍": 243,
+    "关键条件依赖时代、法域或医学背景": 548,
+    "医学因果需有现实依据": 23
+  },
+  "fast_pool_records": 7704,
+  "fast_pool_sequences": 7691,
+  "fast_pool_source_B_coverage": 60,
+  "index_and_filter_seconds": 1.462,
+  "draw_count": 12,
+  "draw_seed": 20261130,
+  "draw_rounds": 1000,
+  "mean_draw_ms": 0.005723,
+  "selected_groups": 13,
+  "selected_distinct_sequences": 19
+}

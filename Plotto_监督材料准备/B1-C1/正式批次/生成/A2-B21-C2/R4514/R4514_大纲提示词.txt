@@ -1,0 +1,120 @@
+把下方的 Plotto 情节链实例化为中文小说大纲，给出具名人物和按 P 排列的情节概要。
+
+## 输入
+
+- 全篇主纲和情节链
+
+```json
+{
+  "row_number": 4514,
+  "masterplot": {
+    "A": {
+      "clause": 2,
+      "label": "已婚的人",
+      "tag": "A2",
+      "role": "主人公属性与初始处境"
+    },
+    "B": {
+      "clause": 21,
+      "label": "因判断错误而陷入厄运",
+      "tag": "B21",
+      "role": "全局主冲突及其具体发展",
+      "stages": [
+        {
+          "P": "380",
+          "source": 4909,
+          "ref": "380 -**",
+          "ref_group": "380 -**",
+          "ref_line": 5057,
+          "section": [
+            0,
+            2
+          ],
+          "en": "A is jealous of his wife, B · A embarks upon an ill-considered enterprise of gambling and loses money that is not his to lose",
+          "zh": "A 对妻子 B 吃醋 · A 开始了一项考虑不周的赌博事业，并输掉了不属于他的钱。",
+          "reviewed": true,
+          "role": "前置情节",
+          "outline_key": "D01"
+        },
+        {
+          "P": "396",
+          "source": 5057,
+          "en": "A learns that his wife, B, has been true to him · A-3, the man with whom A thought B had eloped, A discovers, was married several days before the date of the supposed elopement",
+          "zh": "A 得知妻子 B 一直对自己忠诚 · A-3 是 A 当初以为带 B 私奔的男人。A 查明，A-3 早在传闻中的私奔日期前几天就已经结婚。",
+          "reviewed": true,
+          "role": "核心情节",
+          "outline_key": "D02"
+        },
+        {
+          "P": "506b",
+          "source": 6090,
+          "ref": "506b tr A & B",
+          "ref_group": "506b tr A & B",
+          "ref_line": 5061,
+          "operations": [
+            {
+              "type": "transpose",
+              "from": "A",
+              "to": "B"
+            }
+          ],
+          "en": "A, through false suspicion, is estranged from her husband, B · A becomes reconciled with her husband, B, when a suspicion is proved to be false",
+          "zh": "A 因无端的怀疑与丈夫 B 闹得疏远 · A 在怀疑被证明是虚假后与丈夫 B 和解。",
+          "reviewed": true,
+          "role": "后续情节",
+          "outline_key": "D03"
+        }
+      ]
+    },
+    "C": {
+      "clause": 2,
+      "label": "从一场严重纠葛中取得圆满结果",
+      "tag": "C2",
+      "role": "最终结果及代价"
+    }
+  }
+}
+```
+
+- 改编约束与角色绑定
+  {"requirements": ["在前置或核心情节交代原书证据中的已婚人物、其配偶及婚姻状态。原书证据：A is jealous of his wife；A learns that his wife", "写清谁基于什么线索误判了什么，及这个判断怎样推动了造成厄运的行动。", "结尾写清严重纠葛怎样实际化解，及当事人最后得到的结果。", "采用原书选段和换角关系；如需补足前因后果，以简短、明确的事件承接，注明依据。"], "role_bindings": [{"symbol": "A", "role": "按P380、P396、P506b的有效选段确定身份和与其他角色的关系"}, {"symbol": "B", "role": "按P380、P396、P506b的有效选段确定身份和与其他角色的关系"}, {"symbol": "A-3", "role": "按P396的有效选段确定身份和与其他角色的关系"}]}
+- 可用的依据标签
+  ["情节落实", "衔接补写", "C2结局补写"]
+
+## 标注规范说明
+
+**理解 ABC 和 P 的关系**：
+- **ABC（全局框架）**：A 是主人公属性与初始处境，B 是全局主冲突，C 是最终结果及代价
+- **P（情节单元）**：具体的情节模板（如 P112、P1a、P228），是故事的微观事件
+- **平行关系**：ABC 和 P 是两个独立的标注维度，不存在包含关系
+  - 每个 P 都是推动故事发展的情节单元
+  - ABC 是从全局视角对整个故事的属性、冲突、结局的概括
+  - 同一段落可以同时属于某个 P（微观）和体现某个 ABC 标签（宏观）
+
+**标注原则**：
+- 每个 P 必须在大纲中各出现一次，按输入顺序排列
+- 每个 ABC 标签只标注一次，标在提供该标签最直接、最集中证据的段落上
+- A 通常在前置情节中体现，B 通常在核心情节中体现，C 通常在后续情节中体现
+- B 标签应标注在最能体现主冲突核心行动的段落上，让证据集中在相邻段落，不要分散全文
+- 标注位置由"哪段最能集中证明这个标签"决定
+
+## 大纲要求
+
+- 各 P 按输入顺序各写一条。每条 `text` 通常用一两句短句，交代关键动因、行动与结果。核心情节也用简短条目，多步行动按原有因果保留。
+- 依据有效选段、换角和指定选项保留行动主体、角色关系、冲突性质和事件顺序。遵守输入指定的时代、职业、地点等改编约束。
+- 人物表给出姓名，在 `role` 写明影响情节的身份和人物关系，例如「女方的姨母」「主角信任的雇主」。正文负责设计未指定的场景、对白、道具和动作细节。
+- 每个 P 写明正文必写的事件。关键发现保留来源和发现结果。衔接或补写的内容在 `basis` 标明依据。
+- 最后一条留一句写清主角最终发生了什么。若为 C1，这一句必须写出主角已经付出的具体、严重代价及其与前面行动的因果。若选段收在发现线索或识破骗局，保留这一转折，再交代该行动造成的实际损失。
+- A、B、C 各标一次，标在最直接体现该标签的条目上。其余条目用 `[]`。
+
+## 输出 JSON
+
+返回一个 JSON 对象，包含以下字段。
+
+- `title` 是故事标题
+- `characters` 是人物列表，每项含 `symbol`、`name`、`role`。输入中的每个角色代号各出现一次
+- `paragraphs` 是以各段输入的 `outline_key` 为键的对象（例如 `D01`、`D02`、`D03`）。每个键只写对应选段的大纲，情节编号由脚本附上。
+  - `function` 用短语写本条的叙事作用，例如「接受挑战」
+  - `text` 按上述要求写一两句情节概要。比如「父亲许诺，阿成若能解开失踪案，就同意他与阿宁成婚。阿成为此接下调查。」
+  - `basis` 是从输入中选取的非空依据标签数组，可多选（如 `["情节落实", "衔接补写"]`）
+  - `abc` 是本条提供直接证据的主纲标签数组。每个标签由类别字母和本篇输入中的 `clause` 编号连写。比如 A 的 `clause` 为 4、B 的 `clause` 为 1、C 的 `clause` 为 1 时，完整标签是 `["A4"]`、`["B1"]`、`["C1"]`。只填写本条提供直接证据的标签，大多数条目会是 `[]`

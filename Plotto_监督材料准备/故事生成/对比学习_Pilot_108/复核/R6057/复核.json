@@ -1,0 +1,248 @@
+{
+  "reviews": [
+    {
+      "id": "R6057_古代",
+      "checks": [
+        {
+          "name": "A",
+          "verdict": "pass",
+          "paragraph_id": "D01",
+          "quote": "沈文渊是苏州府有名的画师，工山水人物，笔法精妙，在阊门一带小有声名。然而他总觉得自己不该只困在这三尺画案前",
+          "reason": "主人公为已婚画师，开场即因想象性不满而躁动，符合A2“A Married Person”及954的“erring imagination”起点。"
+        },
+        {
+          "name": "B",
+          "verdict": "pass",
+          "paragraph_id": "D03",
+          "quote": "他坚信自己是被妻子的嫉妒耽误了——婉娘不愿他成名，因为女人家心眼小，怕丈夫飞高了，自己够不着。",
+          "reason": "全篇主冲突为丈夫自负误判、认定妻子嫉妒阻其成名，与539a核心条件一致；D02亦已铺垫此误判。"
+        },
+        {
+          "name": "C",
+          "verdict": "pass",
+          "paragraph_id": "D07",
+          "quote": "此后他再未离开苏州，只替人画些扇面、灯片糊口",
+          "reason": "最终事业失败、声名受损、回归平庸，属C1“grim penalty”；归因于听信柳如烟及自身误判，闭合完整。"
+        },
+        {
+          "name": "P:954",
+          "verdict": "pass",
+          "paragraph_id": "D01",
+          "quote": "他掷笔长叹：“我不能再这样下去了，我要去扬州，那里盐商云集，识画的人多。”",
+          "reason": "A因想象性不满而反抗现状、寻求改变，关键行动与主体正确。"
+        },
+        {
+          "name": "P:539a",
+          "verdict": "pass",
+          "paragraph_id": "D03",
+          "quote": "他坚信自己是被妻子的嫉妒耽误了",
+          "reason": "丈夫自欺、自认大才、误信妻子嫉妒阻其成名，机制与后果均保真。"
+        },
+        {
+          "name": "P:386",
+          "verdict": "pass",
+          "paragraph_id": "D05",
+          "quote": "于是他照着柳如烟的建议，画了一套《汉宫春晓》册页，用色浓艳，笔触甜腻。",
+          "reason": "A离开忠妻投向奉承者B-3，并依其建议行事；D06显示事业惨败，符合386。"
+        },
+        {
+          "name": "因果",
+          "verdict": "pass",
+          "paragraph_id": "D06",
+          "quote": "柳如烟一听风声，立刻撇清干系，说沈文渊只是她家请的临时画工，所作所为与主家无涉。",
+          "reason": "不满→离妻→投柳→听劝改画→被查→被弃→失业归家，事件顺序与连接清楚，结局闭合。"
+        },
+        {
+          "name": "题材",
+          "verdict": "pass",
+          "paragraph_id": "D01",
+          "quote": "沈文渊是苏州府有名的画师，工山水人物，笔法精妙，在阊门一带小有声名。",
+          "reason": "古代背景（苏州、扬州、画行、盐商）实际参与情节，非仅装饰。"
+        },
+        {
+          "name": "人物",
+          "verdict": "pass",
+          "paragraph_id": "D07",
+          "quote": "王掌柜当面辞了他寄卖的画",
+          "reason": "A、B、B-3、C角色身份连贯，王掌柜作为雇主起作用，无角色错置。"
+        },
+        {
+          "name": "标注",
+          "verdict": "pass",
+          "paragraph_id": "D01",
+          "quote": "他越来越觉得这间租来的小院逼仄，灶头的油烟熏黄了墙上挂的仿古山水，连院角那株老石榴都碍眼。",
+          "reason": "A2引文体现已婚者对生活环境的想象性不满；B23引文体现误判盘算；人物指代A=沈文渊、B=陆婉娘正确。"
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "R6057_现代",
+      "checks": [
+        {
+          "name": "A",
+          "verdict": "pass",
+          "paragraph_id": "D01",
+          "quote": "他觉得自己本该是拍电影的人，而不是在广告圈里消耗才华。",
+          "reason": "主人公为已婚广告创意总监，开场因想象性不满而躁动，符合A2与954。"
+        },
+        {
+          "name": "B",
+          "verdict": "pass",
+          "paragraph_id": "D02",
+          "quote": "他认定妻子嫉妒他",
+          "reason": "主冲突为丈夫自负误判、认定妻子嫉妒阻其成功，与539a一致。"
+        },
+        {
+          "name": "C",
+          "verdict": "pass",
+          "paragraph_id": "D06",
+          "quote": "他蹲在路边，把脸埋进手里，终于明白自己毁掉的是什么。",
+          "reason": "事业失败、负债、离婚，属C1 grim penalty，归因于听信苏曼及自身误判。"
+        },
+        {
+          "name": "P:954",
+          "verdict": "pass",
+          "paragraph_id": "D01",
+          "quote": "他觉得自己本该是拍电影的人，而不是在广告圈里消耗才华。",
+          "reason": "A因想象性不满而寻求改变，主体与机制正确。"
+        },
+        {
+          "name": "P:539a",
+          "verdict": "pass",
+          "paragraph_id": "D02",
+          "quote": "他认定妻子嫉妒他，因为她的编辑工作安稳体面，而他的电影梦一旦成真，就会把她远远甩在身后。",
+          "reason": "丈夫自欺、自认怀才不遇、误信妻子嫉妒，机制保真。"
+        },
+        {
+          "name": "P:386",
+          "verdict": "pass",
+          "paragraph_id": "D04",
+          "quote": "周明远几乎没有犹豫就递了辞呈。",
+          "reason": "A离开忠妻投向奉承者B-3并依其建议行动；D05-D06显示事业惨败，符合386。"
+        },
+        {
+          "name": "因果",
+          "verdict": "pass",
+          "paragraph_id": "D06",
+          "quote": "影片最终只在一个小众平台上线，点击量惨淡，评分2.8。",
+          "reason": "不满→误判→投苏曼→辞职拍片→被改剧本→失败→离婚，顺序与连接清楚，结局闭合。"
+        },
+        {
+          "name": "题材",
+          "verdict": "pass",
+          "paragraph_id": "D01",
+          "quote": "周明远站在公司落地窗前，望着楼下川流不息的车灯",
+          "reason": "现代都市背景（广告公司、画廊、网络电影）实际参与情节。"
+        },
+        {
+          "name": "人物",
+          "verdict": "pass",
+          "paragraph_id": "D06",
+          "quote": "催债的电话打到林慧那里，林慧沉默了很久，最后替他还了十万，条件是离婚。",
+          "reason": "A、B、B-3身份连贯，林慧作为妻子起作用，无角色错置。"
+        },
+        {
+          "name": "标注",
+          "verdict": "pass",
+          "paragraph_id": "D01",
+          "quote": "正是这个女人的务实和安分，把他困在了平庸里。",
+          "reason": "A2引文体现已婚者想象性不满；B23引文体现误判归因；人物指代A=周明远、B=林慧正确。"
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "R6057_科幻",
+      "checks": [
+        {
+          "name": "A",
+          "verdict": "pass",
+          "paragraph_id": "D01",
+          "quote": "他是星系测绘局的高级测绘师，负责绘制新殖民行星的引力图谱，工作稳定，妻子林静温柔体贴，可他觉得这一切都太乏味了。",
+          "reason": "主人公为已婚测绘师，开场因想象性不满而躁动，符合A2与954。"
+        },
+        {
+          "name": "B",
+          "verdict": "pass",
+          "paragraph_id": "D04",
+          "quote": "他坚信林静多年来一直在暗中阻挠他的事业",
+          "reason": "主冲突为丈夫自负误判、认定妻子嫉妒阻其成名，与539a一致。"
+        },
+        {
+          "name": "C",
+          "verdict": "pass",
+          "paragraph_id": "D07",
+          "quote": "测绘局以“学术不端”为由将他除名，苏菲当天就切断了所有联系",
+          "reason": "事业与声誉彻底失败，属C1 grim penalty，归因于听信苏菲及自身误判。"
+        },
+        {
+          "name": "P:954",
+          "verdict": "pass",
+          "paragraph_id": "D02",
+          "quote": "他开始在深夜反复调出自己早年发表的论文，对比同行被引用的次数，越看越觉得是体制埋没了自己。",
+          "reason": "A因想象性不满而反抗现状、寻求改变，主体与机制正确。"
+        },
+        {
+          "name": "P:539a",
+          "verdict": "pass",
+          "paragraph_id": "D04",
+          "quote": "“她嫉妒我，怕我出名后离开她。”陈远对苏菲这样解释妻子的冷淡。",
+          "reason": "丈夫自欺、自认大才、误信妻子嫉妒，机制保真。"
+        },
+        {
+          "name": "P:386",
+          "verdict": "pass",
+          "paragraph_id": "D06",
+          "quote": "陈远按照苏菲的建议，抛弃了测绘局严谨的验证流程，用一套华丽的机器学习模型直接生成图谱。",
+          "reason": "A离开忠妻投向奉承者B-3并依其建议行动；D07显示事业惨败，符合386。"
+        },
+        {
+          "name": "因果",
+          "verdict": "pass",
+          "paragraph_id": "D07",
+          "quote": "丑闻迅速传开，测绘局以“学术不端”为由将他除名",
+          "reason": "不满→误判→投苏菲→弃验证→演示失败→除名→被弃，顺序与连接清楚，结局闭合。"
+        },
+        {
+          "name": "题材",
+          "verdict": "pass",
+          "paragraph_id": "D06",
+          "quote": "评审前夜，陈远才发现模型在极端引力场下会输出荒谬数据",
+          "reason": "科幻背景（星系测绘、联合会评审、量子终端）实际参与情节。"
+        },
+        {
+          "name": "人物",
+          "verdict": "pass",
+          "paragraph_id": "D07",
+          "quote": "星际广播正播报林静团队在冰卫星发现新生态系统的新闻",
+          "reason": "A、B、B-3身份连贯，林静作为妻子起作用，无角色错置。"
+        },
+        {
+          "name": "标注",
+          "verdict": "pass",
+          "paragraph_id": "D01",
+          "quote": "他是星系测绘局的高级测绘师，负责绘制新殖民行星的引力图谱，工作稳定，妻子林静温柔体贴，可他觉得这一切都太乏味了。",
+          "reason": "A2引文体现已婚者想象性不满；B23引文体现误判归因；人物指代A=陈远、B=林静正确。"
+        }
+      ],
+      "pass": true
+    }
+  ],
+  "latest_generation": {
+    "model": "deepseek-flash",
+    "response_id": "7fe39831-3326-4c33-95ca-00fc41b1ecd2",
+    "status": "completed",
+    "usage": {
+      "input_tokens": 6541,
+      "input_tokens_details": {
+        "cached_tokens": 256
+      },
+      "output_tokens": 2088,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 8629
+    }
+  }
+}

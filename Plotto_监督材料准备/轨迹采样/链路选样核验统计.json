@@ -1,0 +1,44 @@
+{
+  "standard": "情节链监督驱动筛选.md",
+  "strict_source_records": 9385,
+  "eligible_effective_records_checked": 7704,
+  "selected_in_existing_engine_listing": 7704,
+  "engine_exact_text_records": 7702,
+  "engine_text_exception_rows": [
+    2034,
+    2036
+  ],
+  "candidate_records_checked": 3567847,
+  "T1_T8": {
+    "T1": {
+      "checked": 7704,
+      "engine_text_exception_pair": 2
+    },
+    "T2": {
+      "checked": 46
+    },
+    "T3": {
+      "checked": 262
+    },
+    "T4": {
+      "checked": 4634,
+      "shared_C_index_pairs": 679
+    },
+    "T5": {
+      "checked": 620209,
+      "same_effective_core_pairs": 14271,
+      "engine_text_exception_pair": 355
+    },
+    "T6": {
+      "checked": 2743476,
+      "engine_text_exception_pair": 866
+    },
+    "T7": {
+      "checked": 191476,
+      "engine_text_exception_pair": 19
+    },
+    "T8": {
+      "checked": 40
+    }
+  }
+}

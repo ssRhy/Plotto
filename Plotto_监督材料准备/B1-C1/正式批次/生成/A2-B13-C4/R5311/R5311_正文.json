@@ -1,0 +1,496 @@
+{
+  "row_number": 5311,
+  "title": "不救",
+  "chain": [
+    "503b",
+    "466b",
+    "524b"
+  ],
+  "masterplot": {
+    "A": {
+      "clause": 2,
+      "label": "已婚的人",
+      "summary": "苏婉是绸缎庄东家沈鹤年的续弦妻子，入门三年。她从账房老仆口中得知，卧病的沈鹤年已暗中许下重金，要取年轻仆役陆青的性命；她连夜要陆青辞工远走，替他筹措盘缠并烧掉账房里可供追查的字据。"
+    },
+    "B": {
+      "clause": 13,
+      "label": "试图用计谋摆脱厄运",
+      "summary": "苏婉是绸缎庄东家沈鹤年的续弦妻子，入门三年。她从账房老仆口中得知，卧病的沈鹤年已暗中许下重金，要取年轻仆役陆青的性命；她连夜要陆青辞工远走，替他筹措盘缠并烧掉账房里可供追查的字据。\n\n年迈的沈鹤年娶了年轻的苏婉，苏婉却与他的仆人陆青有了私情。沈鹤年腿疮入骨、病重将死，本可由苏婉照方煎药、延医相救，她却故意撤了药、挡了医生，一心等他自然病死——丈夫一死，既解了她的婚姻，也再无人追究陆青。\n\n医生断言须截去烂腿方能保命，沈鹤年宁愿“保全身体而死”，苏婉当众附和，替他挡下族人劝说，只盼他早死。三日后沈鹤年咽气，临终前已将苏婉与陆青的私情连同证物交给族老：陆青被送官问成死罪，苏婉被休逐出门，家产尽归族中。",
+      "stages": [
+        {
+          "P": "503b",
+          "role": "前置情节"
+        },
+        {
+          "P": "466b",
+          "role": "核心情节"
+        },
+        {
+          "P": "524b",
+          "role": "后续情节"
+        }
+      ]
+    },
+    "C": {
+      "clause": 4,
+      "label": "采取使自己或相关人物走向灾难的行动",
+      "summary": "医生断言须截去烂腿方能保命，沈鹤年宁愿“保全身体而死”，苏婉当众附和，替他挡下族人劝说，只盼他早死。三日后沈鹤年咽气，临终前已将苏婉与陆青的私情连同证物交给族老：陆青被送官问成死罪，苏婉被休逐出门，家产尽归族中。"
+    }
+  },
+  "characters": [
+    {
+      "symbols": [
+        "A"
+      ],
+      "name": "沈鹤年",
+      "role": "年过六旬的绸缎庄东家，苏婉的丈夫，腿疮溃烂、病重将死，已察觉妻子与仆人的私情"
+    },
+    {
+      "symbols": [
+        "B"
+      ],
+      "name": "苏婉",
+      "role": "沈鹤年的续弦少妻，与仆人陆青私通，为保住情人而设计让丈夫自然病死"
+    },
+    {
+      "symbols": [
+        "A-7"
+      ],
+      "name": "陆青",
+      "role": "沈家年轻仆役，苏婉的情人，被东家视为要除掉的人"
+    }
+  ],
+  "paragraphs": [
+    {
+      "outline_paragraph_id": "R5311-D01",
+      "text": "我是沈家的填房苏婉，进门三年。老爷沈鹤年是我的丈夫，六十有二，前头那位夫人没留下儿子，族里才做主续了我。绸缎庄的生意早交给管事打理，老爷只管喝茶翻账，入冬以后腿疮发了，才彻底躺下。",
+      "abc_evidence": [
+        {
+          "label": "A2",
+          "quote": "老爷沈鹤年是我的丈夫",
+          "evidence_type": "direct"
+        },
+        {
+          "label": "A2",
+          "quote": "我是沈家的填房苏婉",
+          "evidence_type": "contextual"
+        }
+      ],
+      "mentions": [
+        {
+          "symbol": "B",
+          "text": "我"
+        },
+        {
+          "symbol": "A",
+          "text": "老爷沈鹤年"
+        }
+      ],
+      "paragraph_id": "R5311-D01a",
+      "P": "503b",
+      "abc": [
+        "A2"
+      ],
+      "function": "发现危机，引出求生之计",
+      "basis": [
+        "情节落实",
+        "衔接补写"
+      ]
+    },
+    {
+      "outline_paragraph_id": "R5311-D01",
+      "text": "那天傍晚，账房的胡伯在后院拦住我。他说老爷把管事叫到床前，许了二十两银子，要取陆青的性命，管事已经应下了。我问胡伯怎么知道的，他说老爷吩咐的时候他就在旁边拨算盘，听得一清二楚。",
+      "abc_evidence": [],
+      "mentions": [
+        {
+          "symbol": "B",
+          "text": "我"
+        },
+        {
+          "symbol": "A",
+          "text": "老爷"
+        },
+        {
+          "symbol": "A-7",
+          "text": "陆青"
+        }
+      ],
+      "paragraph_id": "R5311-D01b",
+      "P": "503b",
+      "abc": [],
+      "function": "发现危机，引出求生之计",
+      "basis": [
+        "情节落实",
+        "衔接补写"
+      ]
+    },
+    {
+      "outline_paragraph_id": "R5311-D01",
+      "text": "我回屋坐了半晌，去敲陆青的屋门。他开门，手里还攥着半块饼。我说老爷要杀你，今晚就走，盘缠我出。他愣了一下，问听谁说的。我说你别管听谁说的，走就是了。",
+      "abc_evidence": [],
+      "mentions": [
+        {
+          "symbol": "B",
+          "text": "我"
+        },
+        {
+          "symbol": "A-7",
+          "text": "陆青"
+        },
+        {
+          "symbol": "A",
+          "text": "老爷"
+        }
+      ],
+      "paragraph_id": "R5311-D01c",
+      "P": "503b",
+      "abc": [],
+      "function": "发现危机，引出求生之计",
+      "basis": [
+        "情节落实",
+        "衔接补写"
+      ]
+    },
+    {
+      "outline_paragraph_id": "R5311-D01",
+      "text": "他把饼搁下，却站着不动。我说你倒是收拾啊。他说跑了反倒坐实了私情，不如不走。我说那你等着挨刀。他说他在前院干活，老爷病着见不着他，未必就动手。",
+      "abc_evidence": [],
+      "mentions": [
+        {
+          "symbol": "A-7",
+          "text": "他"
+        },
+        {
+          "symbol": "B",
+          "text": "我"
+        },
+        {
+          "symbol": "A",
+          "text": "老爷"
+        }
+      ],
+      "paragraph_id": "R5311-D01d",
+      "P": "503b",
+      "abc": [],
+      "function": "发现危机，引出求生之计",
+      "basis": [
+        "情节落实",
+        "衔接补写"
+      ]
+    },
+    {
+      "outline_paragraph_id": "R5311-D01",
+      "text": "我拿他没法子。夜里进账房，把陆青支过银子、画过押的条子一张张翻出来，塞进灶膛里烧了。火苗蹿起来的时候我想，光烧条子有什么用，人还在。",
+      "abc_evidence": [],
+      "mentions": [
+        {
+          "symbol": "B",
+          "text": "我"
+        },
+        {
+          "symbol": "A-7",
+          "text": "他"
+        }
+      ],
+      "paragraph_id": "R5311-D01e",
+      "P": "503b",
+      "abc": [],
+      "function": "发现危机，引出求生之计",
+      "basis": [
+        "情节落实",
+        "衔接补写"
+      ]
+    },
+    {
+      "outline_paragraph_id": "R5311-D02",
+      "text": "我和陆青的事有一年多了。老爷娶我那会儿我已经二十，他六十多，头一年还来我屋里，后来腿脚不行了就不来了。陆青管采买，常替我跑腿，一来二去就到了一处。老爷在床上躺着，什么都不知道。",
+      "abc_evidence": [
+        {
+          "label": "B13",
+          "quote": "我和陆青的事有一年多了",
+          "evidence_type": "contextual"
+        }
+      ],
+      "mentions": [
+        {
+          "symbol": "B",
+          "text": "我"
+        },
+        {
+          "symbol": "A-7",
+          "text": "陆青"
+        },
+        {
+          "symbol": "A",
+          "text": "老爷"
+        }
+      ],
+      "paragraph_id": "R5311-D02a",
+      "P": "466b",
+      "abc": [],
+      "function": "交代私情与不救之计",
+      "basis": [
+        "情节落实"
+      ]
+    },
+    {
+      "outline_paragraph_id": "R5311-D02",
+      "text": "第二天我跟陆青说，我有法子了。他问什么法子。我说老爷没了，这档子事就没了。他看了我半晌，说你想好了？我说想好了。",
+      "abc_evidence": [
+        {
+          "label": "B13",
+          "quote": "老爷没了，这档子事就没了",
+          "evidence_type": "contextual"
+        }
+      ],
+      "mentions": [
+        {
+          "symbol": "B",
+          "text": "我"
+        },
+        {
+          "symbol": "A-7",
+          "text": "陆青"
+        },
+        {
+          "symbol": "A",
+          "text": "老爷"
+        }
+      ],
+      "paragraph_id": "R5311-D02b",
+      "P": "466b",
+      "abc": [],
+      "function": "交代私情与不救之计",
+      "basis": [
+        "情节落实"
+      ]
+    },
+    {
+      "outline_paragraph_id": "R5311-D02",
+      "text": "大夫开的方子一天三煎。头两天我还照煎，后来把药渣子倒进沟里，只舀一碗红糖水端进去，说药色深，趁热喝。大夫来看诊，我挡在门口，说老爷怕疼，不让瞧。大夫叹口气走了，留了一包止疼的散剂。",
+      "abc_evidence": [
+        {
+          "label": "B13",
+          "quote": "把药渣子倒进沟里，只舀一碗红糖水端进去",
+          "evidence_type": "direct"
+        },
+        {
+          "label": "B13",
+          "quote": "大夫来看诊，我挡在门口",
+          "evidence_type": "direct"
+        }
+      ],
+      "mentions": [
+        {
+          "symbol": "B",
+          "text": "我"
+        },
+        {
+          "symbol": "A",
+          "text": "老爷"
+        }
+      ],
+      "paragraph_id": "R5311-D02c",
+      "P": "466b",
+      "abc": [
+        "B13"
+      ],
+      "function": "交代私情与不救之计",
+      "basis": [
+        "情节落实"
+      ]
+    },
+    {
+      "outline_paragraph_id": "R5311-D02",
+      "text": "老爷问过两回大夫怎么不来。我说出城了，过几天就回。他哦了一声，翻过身又睡了。",
+      "abc_evidence": [
+        {
+          "label": "B13",
+          "quote": "我说出城了，过几天就回",
+          "evidence_type": "contextual"
+        }
+      ],
+      "mentions": [
+        {
+          "symbol": "A",
+          "text": "老爷"
+        },
+        {
+          "symbol": "B",
+          "text": "我"
+        }
+      ],
+      "paragraph_id": "R5311-D02d",
+      "P": "466b",
+      "abc": [],
+      "function": "交代私情与不救之计",
+      "basis": [
+        "情节落实"
+      ]
+    },
+    {
+      "outline_paragraph_id": "R5311-D03",
+      "text": "半个月后，老爷腿上的疮臭得满屋子都是。管事从城里请了个外科老陈来，我拦不住。老陈掀开被子看了一眼，说烂到骨头了，要保命只有截腿。",
+      "abc_evidence": [
+        {
+          "label": "C4",
+          "quote": "说烂到骨头了，要保命只有截腿",
+          "evidence_type": "contextual"
+        }
+      ],
+      "mentions": [
+        {
+          "symbol": "A",
+          "text": "老爷"
+        },
+        {
+          "symbol": "B",
+          "text": "我"
+        }
+      ],
+      "paragraph_id": "R5311-D03a",
+      "P": "524b",
+      "abc": [],
+      "function": "结局：计谋成而灾难临头",
+      "basis": [
+        "情节落实",
+        "衔接补写",
+        "C4结局补写"
+      ]
+    },
+    {
+      "outline_paragraph_id": "R5311-D03",
+      "text": "老爷躺在床上听见了，说截了腿还成什么样子，宁可留着身子死。三叔公从族里赶来劝，说先保命要紧。老爷把脸扭向墙里不吭声。我顺着他说，老爷一辈子体面，到老了缺条腿，往后怎么见人。三叔公看了我一眼，没再说话。",
+      "abc_evidence": [
+        {
+          "label": "C4",
+          "quote": "我顺着他说，老爷一辈子体面，到老了缺条腿，往后怎么见人",
+          "evidence_type": "contextual"
+        }
+      ],
+      "mentions": [
+        {
+          "symbol": "A",
+          "text": "老爷"
+        },
+        {
+          "symbol": "B",
+          "text": "我"
+        }
+      ],
+      "paragraph_id": "R5311-D03b",
+      "P": "524b",
+      "abc": [],
+      "function": "结局：计谋成而灾难临头",
+      "basis": [
+        "情节落实",
+        "衔接补写",
+        "C4结局补写"
+      ]
+    },
+    {
+      "outline_paragraph_id": "R5311-D03",
+      "text": "三天后，老爷咽了气。",
+      "abc_evidence": [],
+      "mentions": [
+        {
+          "symbol": "A",
+          "text": "老爷"
+        }
+      ],
+      "paragraph_id": "R5311-D03c",
+      "P": "524b",
+      "abc": [],
+      "function": "结局：计谋成而灾难临头",
+      "basis": [
+        "情节落实",
+        "衔接补写",
+        "C4结局补写"
+      ]
+    },
+    {
+      "outline_paragraph_id": "R5311-D03",
+      "text": "出殡那天，三叔公把我叫到祠堂。他从袖子里摸出一个匣子，里头是陆青画了押的口供，还有我从灶膛里没烧尽的两张字据。他说老爷咽气之前亲手交到他手里，交代等办完了事再发落。三叔公又说，老爷早就查清楚了，拖着没动手，等的就是自己闭眼——他死了，族里自然替他办。",
+      "abc_evidence": [
+        {
+          "label": "C4",
+          "quote": "老爷早就查清楚了，拖着没动手，等的就是自己闭眼",
+          "evidence_type": "direct"
+        }
+      ],
+      "mentions": [
+        {
+          "symbol": "B",
+          "text": "我"
+        },
+        {
+          "symbol": "A-7",
+          "text": "陆青"
+        },
+        {
+          "symbol": "A",
+          "text": "老爷"
+        }
+      ],
+      "paragraph_id": "R5311-D03d",
+      "P": "524b",
+      "abc": [
+        "C4"
+      ],
+      "function": "结局：计谋成而灾难临头",
+      "basis": [
+        "情节落实",
+        "衔接补写",
+        "C4结局补写"
+      ]
+    },
+    {
+      "outline_paragraph_id": "R5311-D03",
+      "text": "陆青当天就被捆着送进了衙门，问成死罪。我被休了，一只箱子也没让带。绸缎庄和宅子都归了族中公账。",
+      "abc_evidence": [
+        {
+          "label": "C4",
+          "quote": "陆青当天就被捆着送进了衙门，问成死罪。我被休了，一只箱子也没让带。",
+          "evidence_type": "direct"
+        }
+      ],
+      "mentions": [
+        {
+          "symbol": "A-7",
+          "text": "陆青"
+        },
+        {
+          "symbol": "B",
+          "text": "我"
+        }
+      ],
+      "paragraph_id": "R5311-D03e",
+      "P": "524b",
+      "abc": [
+        "C4"
+      ],
+      "function": "结局：计谋成而灾难临头",
+      "basis": [
+        "情节落实",
+        "衔接补写",
+        "C4结局补写"
+      ]
+    }
+  ],
+  "generation": {
+    "model": "deepseek-flash",
+    "response_id": "7d51e343-c0ca-4df8-8dee-4505b9655630",
+    "status": "completed",
+    "usage": {
+      "input_tokens": 2901,
+      "input_tokens_details": {
+        "cached_tokens": 2688
+      },
+      "output_tokens": 27533,
+      "output_tokens_details": {
+        "reasoning_tokens": 25152
+      },
+      "total_tokens": 30434
+    }
+  }
+}

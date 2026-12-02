@@ -1,0 +1,170 @@
+{
+  "chain": [
+    "549",
+    "551",
+    "585a"
+  ],
+  "records": [
+    {
+      "row_number": 6186,
+      "B": 12,
+      "C": [
+        13
+      ],
+      "stages": [
+        {
+          "P": "549",
+          "source": 6496,
+          "ref": "549",
+          "ref_group": "549",
+          "ref_line": 6509,
+          "en": "A is married to B, and his ideal is faithfulness · A’s wife, B, elopes with his friend, A-2, a man more successful in business than A",
+          "zh": "A 与 B 结婚，他的理想是忠诚 · A 的妻子 B 与他的朋友 A-2 私奔， A-2 是一个比 A 生意更成功的男人。",
+          "reviewed": true
+        },
+        {
+          "P": "551",
+          "source": 6509,
+          "en": "A discovers that his wife, B, is the mother of A-2’s son, CH",
+          "zh": "A 发现他的妻子 B 是 A-2 儿子 CH 的母亲。",
+          "reviewed": true
+        },
+        {
+          "P": "585a",
+          "source": 6879,
+          "ref": "585a",
+          "ref_group": "585a",
+          "ref_line": 6511,
+          "en": "B, wife of A, leaves home suddenly on important business while A is absent · B, leaving home suddenly during the absence of her husband, A, writes a line to A explaining her departure, but the wind whisks the note out of an open window and away. B’s absence is accounted a mysterious disappearance",
+          "zh": "A 的妻子 B 在丈夫外出时因重要事务突然离家 · B 留便条给 A 说明离开的原因，风却把便条从敞开的窗户吹走了。B 因而被认为是神秘失踪。",
+          "reviewed": true
+        }
+      ],
+      "outline": {
+        "title": "被风吹走的便条",
+        "target_C": 13,
+        "adaptation_constraints": [
+          "在前置或核心情节交代原书证据中的已婚人物、其配偶及婚姻状态。原书证据：A is married to；A discovers that his wife",
+          "写清谁违背了什么感情承诺、这一事实如何被发现或造成厄运。",
+          "结尾写清已经知道了什么，以及哪一件关键事实到最后仍无法证实或解释。",
+          "采用原书选段和换角关系；如需补足前因后果，以简短、明确的事件承接，注明依据。"
+        ],
+        "masterplot": {
+          "A": {
+            "clause": 2,
+            "label": "已婚的人",
+            "summary": "绸缎庄东家沈砚清与苏婉成婚，他把忠诚当作婚姻里不可让步的底线。婚后不到两年，苏婉却与沈砚清的朋友、生意上比他更风光的洋行买办陆嘉棠一同私奔，沈砚清自此家宅空落、铺面也被人当作笑谈。"
+          },
+          "B": {
+            "clause": 12,
+            "label": "因感情中的不忠而陷入厄运",
+            "summary": "绸缎庄东家沈砚清与苏婉成婚，他把忠诚当作婚姻里不可让步的底线。婚后不到两年，苏婉却与沈砚清的朋友、生意上比他更风光的洋行买办陆嘉棠一同私奔，沈砚清自此家宅空落、铺面也被人当作笑谈。\n\n沈砚清替陆家核账时，看到陆嘉棠为儿子陆小满大办生辰的账目，其中一方印记正是苏婉的私印，并翻出一张苏婉抱着婴孩的旧照。他由此确认：妻子苏婉竟是陆小满的生母。\n\n沈砚清外出收货时，苏婉因一件要紧事务突然离家，临走写下便条说明缘由；风却把便条从敞开的窗户吹走，他回来只见空屋，四邻都道她神秘失踪。沈砚清最终确知的是苏婉为陆小满生母这一事实，而便条上究竟写了什么、她为何非走不可、此后身在何处，始终无法证实，只余一桩说不清的谜。",
+            "stages": [
+              {
+                "P": "549",
+                "role": "前置情节"
+              },
+              {
+                "P": "551",
+                "role": "核心情节"
+              },
+              {
+                "P": "585a",
+                "role": "后续情节"
+              }
+            ]
+          },
+          "C": {
+            "clause": 13,
+            "label": "最终面对无法解释的谜团",
+            "summary": "沈砚清外出收货时，苏婉因一件要紧事务突然离家，临走写下便条说明缘由；风却把便条从敞开的窗户吹走，他回来只见空屋，四邻都道她神秘失踪。沈砚清最终确知的是苏婉为陆小满生母这一事实，而便条上究竟写了什么、她为何非走不可、此后身在何处，始终无法证实，只余一桩说不清的谜。"
+          }
+        },
+        "characters": [
+          {
+            "symbols": [
+              "A"
+            ],
+            "name": "沈砚清",
+            "role": "绸缎庄东家，苏婉的丈夫，把忠诚视为婚姻底线的已婚男人"
+          },
+          {
+            "symbols": [
+              "B"
+            ],
+            "name": "苏婉",
+            "role": "沈砚清之妻，与陆嘉棠私奔、后突然神秘离家的女人"
+          },
+          {
+            "symbols": [
+              "A-2"
+            ],
+            "name": "陆嘉棠",
+            "role": "沈砚清的朋友，沪上洋行买办，生意比沈砚清更成功，与苏婉私奔"
+          },
+          {
+            "symbols": [
+              "CH"
+            ],
+            "name": "陆小满",
+            "role": "陆嘉棠之子，实为苏婉所生"
+          }
+        ],
+        "paragraphs": [
+          {
+            "function": "交代婚姻处境与主冲突起点",
+            "text": "绸缎庄东家沈砚清与苏婉成婚，他把忠诚当作婚姻里不可让步的底线。婚后不到两年，苏婉却与沈砚清的朋友、生意上比他更风光的洋行买办陆嘉棠一同私奔，沈砚清自此家宅空落、铺面也被人当作笑谈。",
+            "basis": [
+              "情节落实"
+            ],
+            "abc": [
+              "A2",
+              "B12"
+            ],
+            "P": "549",
+            "paragraph_id": "R6186-D01"
+          },
+          {
+            "function": "核心发现",
+            "text": "沈砚清替陆家核账时，看到陆嘉棠为儿子陆小满大办生辰的账目，其中一方印记正是苏婉的私印，并翻出一张苏婉抱着婴孩的旧照。他由此确认：妻子苏婉竟是陆小满的生母。",
+            "basis": [
+              "情节落实"
+            ],
+            "abc": [],
+            "P": "551",
+            "paragraph_id": "R6186-D02"
+          },
+          {
+            "function": "失踪与未解之谜",
+            "text": "沈砚清外出收货时，苏婉因一件要紧事务突然离家，临走写下便条说明缘由；风却把便条从敞开的窗户吹走，他回来只见空屋，四邻都道她神秘失踪。沈砚清最终确知的是苏婉为陆小满生母这一事实，而便条上究竟写了什么、她为何非走不可、此后身在何处，始终无法证实，只余一桩说不清的谜。",
+            "basis": [
+              "情节落实",
+              "C13结局补写"
+            ],
+            "abc": [
+              "C13"
+            ],
+            "P": "585a",
+            "paragraph_id": "R6186-D03"
+          }
+        ]
+      }
+    }
+  ],
+  "generation": {
+    "model": "deepseek-flash",
+    "response_id": "2ca468db-b8c3-4801-aa87-98572bcfdb3c",
+    "status": "completed",
+    "usage": {
+      "input_tokens": 2323,
+      "input_tokens_details": {
+        "cached_tokens": 384
+      },
+      "output_tokens": 2311,
+      "output_tokens_details": {
+        "reasoning_tokens": 1799
+      },
+      "total_tokens": 4634
+    }
+  }
+}

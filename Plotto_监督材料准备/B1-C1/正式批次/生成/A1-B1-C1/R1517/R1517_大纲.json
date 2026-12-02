@@ -1,0 +1,175 @@
+{
+  "chain": [
+    "1g",
+    "110",
+    "1352"
+  ],
+  "records": [
+    {
+      "row_number": 1517,
+      "B": 1,
+      "C": [
+        1,
+        10
+      ],
+      "stages": [
+        {
+          "P": "1g",
+          "source": 1152,
+          "ref": "1a, g",
+          "ref_group": "1a, g",
+          "ref_line": 2357,
+          "en": "A falls in love with romantic B · A, in love with romantic B, pretends to be a hero",
+          "zh": "A 爱上了富有浪漫情怀的 B · 出于对 B 的爱，A 假装自己是个英雄。",
+          "reviewed": true
+        },
+        {
+          "P": "110",
+          "source": 2357,
+          "en": "A, in love with B, is promised her hand in marriage if he will: Option 1: successfully accomplish a work of great difficulty Option 2: demonstrate his ability by securing a position at a salary which the parents of B think necessary for her comfort and happiness; or, Option 3: solve a puzzling mystery",
+          "zh": "A 爱着 B，并得到许诺，只要满足以下任一条件，就能和 B 结婚。第一，完成一项艰巨的任务。第二，找到一份薪资达到 B 父母要求的工作，证明他有能力保障 B 舒适幸福的生活。第三，解开一个令人困惑的谜团。",
+          "reviewed": true
+        },
+        {
+          "P": "1352",
+          "source": 14000,
+          "ref": "1352",
+          "ref_group": "1352",
+          "ref_line": 2363,
+          "en": "A is given a small object of mystery, X, by a stranger, A-4, and assured that its possession will bring misfortune · A, carrying in his pocket a small object of mystery, X, is harried by ill-luck and comes to believe in the malefic powers of X · A, meeting A-4, a man who gave him a small object of mystery, X, which has brought A ill luck, is informed by A-4 that only A’s belief in the misfortunes inspired them, and that he was merely the victim of suggestion",
+          "zh": "陌生人 A-4 送给 A 一件神秘的小物品 X，并断言谁拥有它就会倒霉 · A 把神秘物品 X 放在口袋里，接连遭遇厄运，渐渐相信 X 有招致灾祸的力量 · A 再遇见当初把神秘物品 X 给自己的 A-4。A-4 告诉 A，那些厄运是 A 自己深信会倒霉才招来的，A 只是受了暗示的影响。",
+          "reviewed": true
+        }
+      ],
+      "outline": {
+        "title": "铁犀与乌木印",
+        "target_C": 1,
+        "adaptation_constraints": [
+          "P110 采用第一项完成艰难任务。明确公开的任务条件与婚约，把冒充英雄和接受挑战接起来。",
+          "P1352 写清陌生人如何宣称持有物件就会倒霉、A 如何在反复不顺后相信它、这种信念怎样左右他的判断，以及陌生人再次出现时如何解释自我暗示。把实际损失接回 P110 的行动。",
+          "独立选取人名、职业与场景。关键角色和情节按有效原文。A1、B1、C1 各在最能提供直接证据的大纲条目中标一次。"
+        ],
+        "masterplot": {
+          "A": {
+            "clause": 1,
+            "label": "恋爱中的人",
+            "origin": "A1-B1-C1 原书链清单的写作设定",
+            "summary": "钟表铺学徒陆行舟爱上了爱听侠义唱本的苏婉宁。为讨她欢心，他把在外修钟、跑腿的几桩小事说成闯荡江湖的壮举，自称识得古物、能辨真伪，在婉宁眼里成了半个英雄。"
+          },
+          "B": {
+            "clause": 1,
+            "label": "为获得许诺的奖赏而着手一项艰难的行动",
+            "origin": "对照页核心 B",
+            "summary": "钟表铺学徒陆行舟爱上了爱听侠义唱本的苏婉宁。为讨她欢心，他把在外修钟、跑腿的几桩小事说成闯荡江湖的壮举，自称识得古物、能辨真伪，在婉宁眼里成了半个英雄。\n\n苏婉宁的姨母柳玉琴当众立下字据：陆行舟若能在三个月内寻回十年前失窃的镇祠铁犀，并把它安回祠前，就把婉宁许配给他。为圆自己先前说下的英雄话，陆行舟当场按下手印接下这桩差事。\n\n旧货贩子葛仲山把一枚刻着篆字的乌木小印塞给陆行舟，说谁带着它谁就走背字；此后他寻访线索接连碰壁，便信了这凶兆。为破煞，他把典当师傅怀表换来的盘缠送给算命摊，还因认定“今天不宜谈事”错过了肯指路的知情人。渡口再遇葛仲山时，对方笑说那些灾祸全是他自己信出来的；可期限已过、钱已花空，师傅的铺面抵了债，铁犀未能寻回，婚约作废，陆行舟空着手被逐出师门。",
+            "stages": [
+              {
+                "P": "1g",
+                "role": "前置情节"
+              },
+              {
+                "P": "110",
+                "role": "核心情节"
+              },
+              {
+                "P": "1352",
+                "role": "后续情节"
+              }
+            ]
+          },
+          "C": {
+            "clause": 1,
+            "label": "在一项不幸的事业中付出惨重代价",
+            "origin": "从对照页结局索引选定",
+            "summary": "旧货贩子葛仲山把一枚刻着篆字的乌木小印塞给陆行舟，说谁带着它谁就走背字；此后他寻访线索接连碰壁，便信了这凶兆。为破煞，他把典当师傅怀表换来的盘缠送给算命摊，还因认定“今天不宜谈事”错过了肯指路的知情人。渡口再遇葛仲山时，对方笑说那些灾祸全是他自己信出来的；可期限已过、钱已花空，师傅的铺面抵了债，铁犀未能寻回，婚约作废，陆行舟空着手被逐出师门。"
+          }
+        },
+        "characters": [
+          {
+            "symbols": [
+              "A"
+            ],
+            "name": "陆行舟",
+            "role": "临溪镇钟表铺学徒，为赢得恋人而把自己吹成闯过江湖的英雄，并为此接下寻回镇祠铁犀的差事"
+          },
+          {
+            "symbols": [
+              "B"
+            ],
+            "name": "苏婉宁",
+            "role": "爱听侠义唱本、崇尚英雄事迹的姑娘，陆行舟的恋人，婚事由姨母代为主持"
+          },
+          {
+            "symbols": [
+              "AU-B"
+            ],
+            "name": "柳玉琴",
+            "role": "苏婉宁的姨母，代其家人提出议婚条件并当众立下字据"
+          },
+          {
+            "symbols": [
+              "A-4"
+            ],
+            "name": "葛仲山",
+            "role": "走街串巷的旧货贩子，把乌木小印交给陆行舟，后来揭穿凶兆只是自我暗示"
+          }
+        ],
+        "paragraphs": [
+          {
+            "function": "立人设与恋情",
+            "text": "钟表铺学徒陆行舟爱上了爱听侠义唱本的苏婉宁。为讨她欢心，他把在外修钟、跑腿的几桩小事说成闯荡江湖的壮举，自称识得古物、能辨真伪，在婉宁眼里成了半个英雄。",
+            "basis": [
+              "情节落实"
+            ],
+            "abc": [
+              "A1"
+            ],
+            "P": "1g",
+            "paragraph_id": "R1517-D01"
+          },
+          {
+            "function": "接受挑战",
+            "text": "苏婉宁的姨母柳玉琴当众立下字据：陆行舟若能在三个月内寻回十年前失窃的镇祠铁犀，并把它安回祠前，就把婉宁许配给他。为圆自己先前说下的英雄话，陆行舟当场按下手印接下这桩差事。",
+            "basis": [
+              "情节落实",
+              "衔接补写"
+            ],
+            "abc": [
+              "B1"
+            ],
+            "P": "110",
+            "paragraph_id": "R1517-D02"
+          },
+          {
+            "function": "凶兆信念与代价",
+            "text": "旧货贩子葛仲山把一枚刻着篆字的乌木小印塞给陆行舟，说谁带着它谁就走背字；此后他寻访线索接连碰壁，便信了这凶兆。为破煞，他把典当师傅怀表换来的盘缠送给算命摊，还因认定“今天不宜谈事”错过了肯指路的知情人。渡口再遇葛仲山时，对方笑说那些灾祸全是他自己信出来的；可期限已过、钱已花空，师傅的铺面抵了债，铁犀未能寻回，婚约作废，陆行舟空着手被逐出师门。",
+            "basis": [
+              "情节落实",
+              "C1代价补写"
+            ],
+            "abc": [
+              "C1"
+            ],
+            "P": "1352",
+            "paragraph_id": "R1517-D03"
+          }
+        ]
+      }
+    }
+  ],
+  "generation": {
+    "model": "deepseek-flash",
+    "response_id": "fe2b9c58-32da-4e80-bf6f-19ff9bfd7f71",
+    "status": "completed",
+    "usage": {
+      "input_tokens": 2527,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 2169,
+      "output_tokens_details": {
+        "reasoning_tokens": 1574
+      },
+      "total_tokens": 4696
+    }
+  }
+}

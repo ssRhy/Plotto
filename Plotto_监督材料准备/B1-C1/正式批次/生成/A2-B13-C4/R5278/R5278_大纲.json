@@ -1,0 +1,157 @@
+{
+  "chain": [
+    "420",
+    "463",
+    "429a"
+  ],
+  "records": [
+    {
+      "row_number": 5278,
+      "B": 13,
+      "C": [
+        4
+      ],
+      "stages": [
+        {
+          "P": "420",
+          "source": 5254,
+          "ref": "420",
+          "ref_group": "420",
+          "ref_line": 5662,
+          "en": "A lives unhappily with his wife, B · A’s marital discontent prompts him to reckless and questionable adventures",
+          "zh": "A 和妻子 B 的婚姻生活并不愉快 · A 对婚姻的不满驱使他从事鲁莽而可疑的冒险。",
+          "reviewed": true
+        },
+        {
+          "P": "463",
+          "source": 5662,
+          "en": "A revolts against the injustice he is compelled to suffer at the hands of his beloved wife, B",
+          "zh": "A 深爱着妻子 B，却不得不忍受她的不公对待，终于起来反抗。",
+          "reviewed": true
+        },
+        {
+          "P": "429a",
+          "source": 5342,
+          "ref": "429a",
+          "ref_group": "429a",
+          "ref_line": 5665,
+          "en": "A, married to B, is impelled by an unusual motive to drop out of sight, lose his personality and go adventuring in the under-world",
+          "zh": "A 和 B 已婚。出于不寻常的动机，A 打算避开众人视线，隐去原来的身份，到黑社会中冒险。",
+          "reviewed": true
+        }
+      ],
+      "outline": {
+        "title": "死后之名",
+        "target_C": 4,
+        "adaptation_constraints": [
+          "在前置或核心情节交代原书证据中的已婚人物、其配偶及婚姻状态。原书证据：A’s marital discontent",
+          "写清谁在用什么计谋摆脱哪种厄运，并交代计谋如何改变局势。",
+          "结尾写清源于该行动的灾难怎样实际发生，以及它落在谁身上。",
+          "采用原书选段和换角关系；如需补足前因后果，以简短、明确的事件承接，注明依据。"
+        ],
+        "masterplot": {
+          "A": {
+            "clause": 2,
+            "label": "已婚的人",
+            "summary": "陈砚舟与妻子苏曼卿婚后形同陌路：她夜夜迟归、挥霍家用，还当着佣人的面讥他“只会拨算盘”。苦闷之下，他随同事进跑马厅押注，又向袁九门下的私赌局借钱，做起了自己都说不清的冒险。"
+          },
+          "B": {
+            "clause": 13,
+            "label": "试图用计谋摆脱厄运",
+            "summary": "陈砚舟与妻子苏曼卿婚后形同陌路：她夜夜迟归、挥霍家用，还当着佣人的面讥他“只会拨算盘”。苦闷之下，他随同事进跑马厅押注，又向袁九门下的私赌局借钱，做起了自己都说不清的冒险。\n\n他仍深爱曼卿，直到她把家中房契偷去替旧相好袁九抵债，还对债主说“他不过是我雇的账房”。陈砚舟不再忍受，定下计谋：先伪造自己溺死，再隐去身份混进袁九的私运网络，取回房契、握住把柄，逼她回头。\n\n他留下一封遗书、辞去洋行差事，改名“老陆”到十六铺码头替黑帮记账，很快摸到私运底细。可正因账目太清，他被袁九当作知情人，假死因此败露；袁九把他沉入黄浦江，又把替他藏遗书底稿的曼卿带走，此后无人知其下落。",
+            "stages": [
+              {
+                "P": "420",
+                "role": "前置情节"
+              },
+              {
+                "P": "463",
+                "role": "核心情节"
+              },
+              {
+                "P": "429a",
+                "role": "后续情节"
+              }
+            ]
+          },
+          "C": {
+            "clause": 4,
+            "label": "采取使自己或相关人物走向灾难的行动",
+            "summary": "他留下一封遗书、辞去洋行差事，改名“老陆”到十六铺码头替黑帮记账，很快摸到私运底细。可正因账目太清，他被袁九当作知情人，假死因此败露；袁九把他沉入黄浦江，又把替他藏遗书底稿的曼卿带走，此后无人知其下落。"
+          }
+        },
+        "characters": [
+          {
+            "symbols": [
+              "A"
+            ],
+            "name": "陈砚舟",
+            "role": "洋行账房先生，苏曼卿的丈夫；因婚姻不幸而伪造死亡、隐姓混入黑帮"
+          },
+          {
+            "symbols": [
+              "B"
+            ],
+            "name": "苏曼卿",
+            "role": "陈砚舟的妻子，昔日舞厅歌女，挥霍家用并与帮会人物袁九往来"
+          }
+        ],
+        "paragraphs": [
+          {
+            "function": "交代婚姻不幸与冒险开端",
+            "text": "陈砚舟与妻子苏曼卿婚后形同陌路：她夜夜迟归、挥霍家用，还当着佣人的面讥他“只会拨算盘”。苦闷之下，他随同事进跑马厅押注，又向袁九门下的私赌局借钱，做起了自己都说不清的冒险。",
+            "basis": [
+              "情节落实"
+            ],
+            "abc": [
+              "A2"
+            ],
+            "P": "420",
+            "paragraph_id": "R5278-D01"
+          },
+          {
+            "function": "决意用计反抗",
+            "text": "他仍深爱曼卿，直到她把家中房契偷去替旧相好袁九抵债，还对债主说“他不过是我雇的账房”。陈砚舟不再忍受，定下计谋：先伪造自己溺死，再隐去身份混进袁九的私运网络，取回房契、握住把柄，逼她回头。",
+            "basis": [
+              "情节落实"
+            ],
+            "abc": [
+              "B13"
+            ],
+            "P": "463",
+            "paragraph_id": "R5278-D02"
+          },
+          {
+            "function": "隐身份行险，灾难落地",
+            "text": "他留下一封遗书、辞去洋行差事，改名“老陆”到十六铺码头替黑帮记账，很快摸到私运底细。可正因账目太清，他被袁九当作知情人，假死因此败露；袁九把他沉入黄浦江，又把替他藏遗书底稿的曼卿带走，此后无人知其下落。",
+            "basis": [
+              "情节落实",
+              "C4结局补写"
+            ],
+            "abc": [
+              "C4"
+            ],
+            "P": "429a",
+            "paragraph_id": "R5278-D03"
+          }
+        ]
+      }
+    }
+  ],
+  "generation": {
+    "model": "deepseek-flash",
+    "response_id": "5d3126c4-e2ce-4ed1-aa7e-6b92328bb613",
+    "status": "completed",
+    "usage": {
+      "input_tokens": 2185,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 2394,
+      "output_tokens_details": {
+        "reasoning_tokens": 1949
+      },
+      "total_tokens": 4579
+    }
+  }
+}

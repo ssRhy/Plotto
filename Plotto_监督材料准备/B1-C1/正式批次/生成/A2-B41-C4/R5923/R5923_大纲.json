@@ -1,0 +1,157 @@
+{
+  "chain": [
+    "461",
+    "525",
+    "438"
+  ],
+  "records": [
+    {
+      "row_number": 5923,
+      "B": 41,
+      "C": [
+        4
+      ],
+      "stages": [
+        {
+          "P": "461",
+          "source": 5649,
+          "ref": "461",
+          "ref_group": "461",
+          "ref_line": 6260,
+          "en": "A is deeply in love with his wife, B · A faces failure in business —a failure which, he knows, will bring disaster to his married happiness",
+          "zh": "A 深深地爱着他的妻子 B · A 面临生意失败——他知道，这次失败会给他的婚姻幸福带来灾难。",
+          "reviewed": true
+        },
+        {
+          "P": "525",
+          "source": 6260,
+          "en": "A, married to B, attempts to carry out an infamous project in spite of family obligations",
+          "zh": "A，与 B 结婚，不顾家庭义务，试图实施一个臭名昭著的项目。",
+          "reviewed": true
+        },
+        {
+          "P": "438",
+          "source": 5435,
+          "ref": "438",
+          "ref_group": "438",
+          "ref_line": 6262,
+          "en": "A seeks to achieve the refinement of cruelty in persecuting his wife, B · A secretly and mysteriously sequestrates himself and fosters the deception that he is dead",
+          "zh": "A 变着花样残忍地折磨妻子 B · A 神秘地藏了起来，故意让人相信自己已死。",
+          "reviewed": true
+        }
+      ],
+      "outline": {
+        "title": "灵堂后的活人",
+        "target_C": 4,
+        "adaptation_constraints": [
+          "在前置或核心情节交代原书证据中的已婚人物、其配偶及婚姻状态。原书证据：A is deeply in love with his wife；A, married",
+          "写清谁负有什么义务，又有什么意愿或急迫需要，以及二者如何迫使其采取行动。",
+          "结尾写清源于该行动的灾难怎样实际发生，以及它落在谁身上。",
+          "采用原书选段和换角关系；如需补足前因后果，以简短、明确的事件承接，注明依据。"
+        ],
+        "masterplot": {
+          "A": {
+            "clause": 2,
+            "label": "已婚的人",
+            "summary": "绸缎商沈砚农与妻子苏婉贞成婚三年，恩爱非常。偏偏这一年联号挤兑、货款收不回来，他的铺子濒临倒闭；他清楚破产不但要坐牢，还会把婉贞一并拖入绝境。"
+          },
+          "B": {
+            "clause": 41,
+            "label": "发现所负义务与抱负、意愿或现实需要冲突",
+            "summary": "绸缎商沈砚农与妻子苏婉贞成婚三年，恩爱非常。偏偏这一年联号挤兑、货款收不回来，他的铺子濒临倒闭；他清楚破产不但要坐牢，还会把婉贞一并拖入绝境。\n\n为填上钱庄的窟窿，沈砚农不顾对妻儿的赡养义务，暗中挪用岳家托付他转交的赈灾捐款，又伪造仓单向洋行套现，做下这桩见不得光的买卖；婉贞察觉账目有异，他只以“再过一月就能翻身”搪塞过去。\n\n沈砚农一面害怕事情败露，一面又想试出婉贞的真心，竟买通医生诈死，藏身租界阁楼夜夜窥看妻子守灵。婉贞悲恸成疾、小产而亡；一月后洋行查账揭破伪造单据，他这个“死人”被控诈死骗款，家产抄没，只剩他独坐在她的灵位前。",
+            "stages": [
+              {
+                "P": "461",
+                "role": "前置情节"
+              },
+              {
+                "P": "525",
+                "role": "核心情节"
+              },
+              {
+                "P": "438",
+                "role": "后续情节"
+              }
+            ]
+          },
+          "C": {
+            "clause": 4,
+            "label": "采取使自己或相关人物走向灾难的行动",
+            "summary": "沈砚农一面害怕事情败露，一面又想试出婉贞的真心，竟买通医生诈死，藏身租界阁楼夜夜窥看妻子守灵。婉贞悲恸成疾、小产而亡；一月后洋行查账揭破伪造单据，他这个“死人”被控诈死骗款，家产抄没，只剩他独坐在她的灵位前。"
+          }
+        },
+        "characters": [
+          {
+            "symbols": [
+              "A"
+            ],
+            "name": "沈砚农",
+            "role": "上海绸缎商，苏婉贞的丈夫；深爱妻子，却因生意败局与债务越走越险"
+          },
+          {
+            "symbols": [
+              "B"
+            ],
+            "name": "苏婉贞",
+            "role": "沈砚农的妻子，沈家内账的实际经手人；丈夫诈死后，她成为这场残忍试探直接伤害的对象"
+          }
+        ],
+        "paragraphs": [
+          {
+            "function": "交代婚姻与败局",
+            "text": "绸缎商沈砚农与妻子苏婉贞成婚三年，恩爱非常。偏偏这一年联号挤兑、货款收不回来，他的铺子濒临倒闭；他清楚破产不但要坐牢，还会把婉贞一并拖入绝境。",
+            "basis": [
+              "情节落实"
+            ],
+            "abc": [
+              "A2"
+            ],
+            "P": "461",
+            "paragraph_id": "R5923-D01"
+          },
+          {
+            "function": "义务与急迫需要的冲突",
+            "text": "为填上钱庄的窟窿，沈砚农不顾对妻儿的赡养义务，暗中挪用岳家托付他转交的赈灾捐款，又伪造仓单向洋行套现，做下这桩见不得光的买卖；婉贞察觉账目有异，他只以“再过一月就能翻身”搪塞过去。",
+            "basis": [
+              "情节落实"
+            ],
+            "abc": [
+              "B41"
+            ],
+            "P": "525",
+            "paragraph_id": "R5923-D02"
+          },
+          {
+            "function": "自设骗局与灾难临头",
+            "text": "沈砚农一面害怕事情败露，一面又想试出婉贞的真心，竟买通医生诈死，藏身租界阁楼夜夜窥看妻子守灵。婉贞悲恸成疾、小产而亡；一月后洋行查账揭破伪造单据，他这个“死人”被控诈死骗款，家产抄没，只剩他独坐在她的灵位前。",
+            "basis": [
+              "情节落实",
+              "C4结局补写"
+            ],
+            "abc": [
+              "C4"
+            ],
+            "P": "438",
+            "paragraph_id": "R5923-D03"
+          }
+        ]
+      }
+    }
+  ],
+  "generation": {
+    "model": "deepseek-flash",
+    "response_id": "561bc2d4-a5c8-4fb7-9a14-4f33a24ce806",
+    "status": "completed",
+    "usage": {
+      "input_tokens": 2197,
+      "input_tokens_details": {
+        "cached_tokens": 384
+      },
+      "output_tokens": 1377,
+      "output_tokens_details": {
+        "reasoning_tokens": 937
+      },
+      "total_tokens": 3574
+    }
+  }
+}

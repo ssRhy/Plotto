@@ -1,0 +1,165 @@
+{
+  "chain": [
+    "420",
+    "525",
+    "555a"
+  ],
+  "records": [
+    {
+      "row_number": 5913,
+      "B": 41,
+      "C": [
+        4
+      ],
+      "stages": [
+        {
+          "P": "420",
+          "source": 5254,
+          "ref": "420",
+          "ref_group": "420",
+          "ref_line": 6260,
+          "en": "A lives unhappily with his wife, B · A’s marital discontent prompts him to reckless and questionable adventures",
+          "zh": "A 和妻子 B 的婚姻生活并不愉快 · A 对婚姻的不满驱使他从事鲁莽而可疑的冒险。",
+          "reviewed": true
+        },
+        {
+          "P": "525",
+          "source": 6260,
+          "en": "A, married to B, attempts to carry out an infamous project in spite of family obligations",
+          "zh": "A，与 B 结婚，不顾家庭义务，试图实施一个臭名昭著的项目。",
+          "reviewed": true
+        },
+        {
+          "P": "555a",
+          "source": 6540,
+          "ref": "555a",
+          "ref_group": "555a",
+          "ref_line": 6262,
+          "en": "A abandons his loving, devoted wife, B, to elope with B-3, a younger and prettier woman · A, abandoning his wife, B, to elope with B-3, pays a penalty of remorse and unhappiness",
+          "zh": "B 一心爱护丈夫 A，A 却抛弃了她，和更年轻、更漂亮的 B-3 私奔 · A 抛弃妻子 B、和 B-3 私奔后，付出了悔恨与不幸的代价。",
+          "reviewed": true
+        }
+      ],
+      "outline": {
+        "title": "亏空",
+        "target_C": 4,
+        "adaptation_constraints": [
+          "在前置或核心情节交代原书证据中的已婚人物、其配偶及婚姻状态。原书证据：A’s marital discontent；A, married",
+          "写清谁负有什么义务，又有什么意愿或急迫需要，以及二者如何迫使其采取行动。",
+          "结尾写清源于该行动的灾难怎样实际发生，以及它落在谁身上。",
+          "采用原书选段和换角关系；如需补足前因后果，以简短、明确的事件承接，注明依据。"
+        ],
+        "masterplot": {
+          "A": {
+            "clause": 2,
+            "label": "已婚的人",
+            "summary": "顾承业与妻子沈素云成婚三年，性情不合，家中长年冷淡寡欢。婚姻的不如意使他常借酒消愁，进而频频涉足赌局与投机买卖，做起鲁莽而可疑的冒险。"
+          },
+          "B": {
+            "clause": 41,
+            "label": "发现所负义务与抱负、意愿或现实需要冲突",
+            "summary": "顾承业与妻子沈素云成婚三年，性情不合，家中长年冷淡寡欢。婚姻的不如意使他常借酒消愁，进而频频涉足赌局与投机买卖，做起鲁莽而可疑的冒险。\n\n顾承业身为有妇之夫，上有老母、下有幼女，又受岳家托付保管一笔账款，本应守业养家；可他急于填补赌债、证明自己能一夜暴富，竟不顾这些家庭义务，挪用那笔账款去私开一家声名狼藉的地下钱庄。沈素云察觉后苦苦劝阻，他仍执意行事。\n\n钱庄风声渐紧时，一心护夫的沈素云变卖嫁妆替他填账；顾承业却在戏园结识更年轻漂亮的柳如萱，抛下妻子与她私奔。不久钱庄事发，他背上亏空与官司，柳如萱见他落魄便携款离去，顾承业人财两空，只剩悔恨与潦倒。",
+            "stages": [
+              {
+                "P": "420",
+                "role": "前置情节"
+              },
+              {
+                "P": "525",
+                "role": "核心情节"
+              },
+              {
+                "P": "555a",
+                "role": "后续情节"
+              }
+            ]
+          },
+          "C": {
+            "clause": 4,
+            "label": "采取使自己或相关人物走向灾难的行动",
+            "summary": "钱庄风声渐紧时，一心护夫的沈素云变卖嫁妆替他填账；顾承业却在戏园结识更年轻漂亮的柳如萱，抛下妻子与她私奔。不久钱庄事发，他背上亏空与官司，柳如萱见他落魄便携款离去，顾承业人财两空，只剩悔恨与潦倒。"
+          }
+        },
+        "characters": [
+          {
+            "symbols": [
+              "A"
+            ],
+            "name": "顾承业",
+            "role": "主人公，绸缎庄账房出身的小商人，已婚，沈素云之夫"
+          },
+          {
+            "symbols": [
+              "B"
+            ],
+            "name": "沈素云",
+            "role": "顾承业的妻子，温厚持家，变卖嫁妆替夫填账"
+          },
+          {
+            "symbols": [
+              "B-3"
+            ],
+            "name": "柳如萱",
+            "role": "年轻貌美的戏班歌女，顾承业私奔的对象"
+          }
+        ],
+        "paragraphs": [
+          {
+            "function": "交代婚姻处境与冒险动机",
+            "text": "顾承业与妻子沈素云成婚三年，性情不合，家中长年冷淡寡欢。婚姻的不如意使他常借酒消愁，进而频频涉足赌局与投机买卖，做起鲁莽而可疑的冒险。",
+            "basis": [
+              "情节落实"
+            ],
+            "abc": [
+              "A2"
+            ],
+            "P": "420",
+            "paragraph_id": "R5913-D01"
+          },
+          {
+            "function": "义务与野心冲突，铤而走险",
+            "text": "顾承业身为有妇之夫，上有老母、下有幼女，又受岳家托付保管一笔账款，本应守业养家；可他急于填补赌债、证明自己能一夜暴富，竟不顾这些家庭义务，挪用那笔账款去私开一家声名狼藉的地下钱庄。沈素云察觉后苦苦劝阻，他仍执意行事。",
+            "basis": [
+              "情节落实",
+              "衔接补写"
+            ],
+            "abc": [
+              "B41"
+            ],
+            "P": "525",
+            "paragraph_id": "R5913-D02"
+          },
+          {
+            "function": "私奔与代价落地",
+            "text": "钱庄风声渐紧时，一心护夫的沈素云变卖嫁妆替他填账；顾承业却在戏园结识更年轻漂亮的柳如萱，抛下妻子与她私奔。不久钱庄事发，他背上亏空与官司，柳如萱见他落魄便携款离去，顾承业人财两空，只剩悔恨与潦倒。",
+            "basis": [
+              "情节落实",
+              "C4结局补写"
+            ],
+            "abc": [
+              "C4"
+            ],
+            "P": "555a",
+            "paragraph_id": "R5913-D03"
+          }
+        ]
+      }
+    }
+  ],
+  "generation": {
+    "model": "deepseek-flash",
+    "response_id": "8ffcbbc9-6867-4067-af1b-d4ef9adc0bfa",
+    "status": "completed",
+    "usage": {
+      "input_tokens": 2266,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 1049,
+      "output_tokens_details": {
+        "reasoning_tokens": 591
+      },
+      "total_tokens": 3315
+    }
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "chain": [
+    "583a",
+    "532a",
+    "1293b"
+  ],
+  "records": [
+    {
+      "row_number": 6004,
+      "B": 41,
+      "C": [
+        4
+      ],
+      "stages": [
+        {
+          "P": "583a",
+          "source": 6849,
+          "ref": "583a",
+          "ref_group": "583a",
+          "ref_line": 6318,
+          "en": "B, if discovered doing something she has in mind, will find herself at odds with her husband, A",
+          "zh": "B 想做一件事，一旦丈夫 A 发现，两人就会发生冲突。",
+          "reviewed": true
+        },
+        {
+          "P": "532a",
+          "source": 6318,
+          "en": "B must have money in order to save her husband, A · A, husband of B, is desperately ill, and will die unless he can have a change of climate",
+          "zh": "B 需要一笔钱来救丈夫 A · B 的丈夫 A 病得很重，如果不能迁到气候不同的地方，就会丧命。",
+          "reviewed": true
+        },
+        {
+          "P": "1293b",
+          "source": 13450,
+          "ref": "1293a, b, c",
+          "ref_group": "1293a, b, c",
+          "ref_line": 6321,
+          "en": "B secretly borrows on property she is holding in trust in order to forward a certain enterprise",
+          "zh": "为了推进某项计划，B 暗中以自己受托保管的财产作抵押借钱。",
+          "reviewed": true
+        }
+      ],
+      "outline": {
+        "title": "抵押信托的救命钱",
+        "target_C": 4,
+        "adaptation_constraints": [
+          "在前置或核心情节交代原书证据中的已婚人物、其配偶及婚姻状态。原书证据：A, husband of",
+          "写清谁负有什么义务，又有什么意愿或急迫需要，以及二者如何迫使其采取行动。",
+          "结尾写清源于该行动的灾难怎样实际发生，以及它落在谁身上。",
+          "采用原书选段和换角关系；如需补足前因后果，以简短、明确的事件承接，注明依据。"
+        ],
+        "masterplot": {
+          "A": {
+            "clause": 2,
+            "label": "已婚的人",
+            "summary": "林淑云打定主意挪用族中信托款替别的生意周转，此事一旦被丈夫陈敬堂察觉，夫妻必起冲突。"
+          },
+          "B": {
+            "clause": 41,
+            "label": "发现所负义务与抱负、意愿或现实需要冲突",
+            "summary": "林淑云打定主意挪用族中信托款替别的生意周转，此事一旦被丈夫陈敬堂察觉，夫妻必起冲突。\n\n陈敬堂病势沉重，若不能迁往南方换气候便活不过冬天，林淑云急需一笔钱救丈夫。\n\n为筹措南迁与周转之资，林淑云暗中以受托保管的族产作抵押借出款子；事被族中查出，抵押被追、族人告官，偿还的重担与身家俱毁的后果全落在她一人身上。",
+            "stages": [
+              {
+                "P": "583a",
+                "role": "前置情节"
+              },
+              {
+                "P": "532a",
+                "role": "核心情节"
+              },
+              {
+                "P": "1293b",
+                "role": "后续情节"
+              }
+            ]
+          },
+          "C": {
+            "clause": 4,
+            "label": "采取使自己或相关人物走向灾难的行动",
+            "summary": "为筹措南迁与周转之资，林淑云暗中以受托保管的族产作抵押借出款子；事被族中查出，抵押被追、族人告官，偿还的重担与身家俱毁的后果全落在她一人身上。"
+          }
+        },
+        "characters": [
+          {
+            "symbols": [
+              "A"
+            ],
+            "name": "陈敬堂",
+            "role": "女主角的丈夫，身患重病、须迁地疗养的中学教员"
+          },
+          {
+            "symbols": [
+              "B"
+            ],
+            "name": "林淑云",
+            "role": "陈敬堂之妻，受托保管族中财产的当家媳妇"
+          }
+        ],
+        "paragraphs": [
+          {
+            "function": "前置情节：暗藏意愿与夫权相撞",
+            "text": "林淑云打定主意挪用族中信托款替别的生意周转，此事一旦被丈夫陈敬堂察觉，夫妻必起冲突。",
+            "basis": [
+              "情节落实"
+            ],
+            "abc": [
+              "A2"
+            ],
+            "P": "583a",
+            "paragraph_id": "R6004-D01"
+          },
+          {
+            "function": "核心情节：救命之需逼出抉择",
+            "text": "陈敬堂病势沉重，若不能迁往南方换气候便活不过冬天，林淑云急需一笔钱救丈夫。",
+            "basis": [
+              "情节落实"
+            ],
+            "abc": [
+              "B41"
+            ],
+            "P": "532a",
+            "paragraph_id": "R6004-D02"
+          },
+          {
+            "function": "后续情节：私押信物终酿灾祸",
+            "text": "为筹措南迁与周转之资，林淑云暗中以受托保管的族产作抵押借出款子；事被族中查出，抵押被追、族人告官，偿还的重担与身家俱毁的后果全落在她一人身上。",
+            "basis": [
+              "情节落实",
+              "C4结局补写"
+            ],
+            "abc": [
+              "C4"
+            ],
+            "P": "1293b",
+            "paragraph_id": "R6004-D03"
+          }
+        ]
+      }
+    }
+  ],
+  "generation": {
+    "model": "deepseek-flash",
+    "response_id": "3dd39747-4994-49e0-a20f-0306136f1af1",
+    "status": "completed",
+    "usage": {
+      "input_tokens": 2196,
+      "input_tokens_details": {
+        "cached_tokens": 384
+      },
+      "output_tokens": 296,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 2492
+    }
+  }
+}

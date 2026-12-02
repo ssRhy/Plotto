@@ -1,0 +1,165 @@
+{
+  "chain": [
+    "469",
+    "532a",
+    "1293a"
+  ],
+  "records": [
+    {
+      "row_number": 5999,
+      "B": 41,
+      "C": [
+        4,
+        5
+      ],
+      "stages": [
+        {
+          "P": "469",
+          "source": 5713,
+          "ref": "469",
+          "ref_group": "469",
+          "ref_line": 6318,
+          "en": "B, seeking to aid her husband, A, by secret enterprise, finds poverty a bar",
+          "zh": "B 想暗中设法帮助丈夫 A，却发现贫困成了阻碍。",
+          "reviewed": true
+        },
+        {
+          "P": "532a",
+          "source": 6318,
+          "en": "B must have money in order to save her husband, A · A, husband of B, is desperately ill, and will die unless he can have a change of climate",
+          "zh": "B 需要一笔钱来救丈夫 A · B 的丈夫 A 病得很重，如果不能迁到气候不同的地方，就会丧命。",
+          "reviewed": true
+        },
+        {
+          "P": "1293a",
+          "source": 13444,
+          "ref": "1293a, b, c",
+          "ref_group": "1293a, b, c",
+          "ref_line": 6321,
+          "en": "B forges the name of her father, F-B, to a note in order to secure money for a certain purpose · B forges the name of her father, F-B, to a note. Unknown to B, F-B dies suddenly before the date of the note",
+          "zh": "B 为了筹钱做某件事，在一张票据上伪造父亲 F-B 的签名 · B 在票据上伪造父亲 F-B 的签名。她不知道 F-B 早在票据所署日期之前已经突然去世。",
+          "reviewed": true
+        }
+      ],
+      "outline": {
+        "title": "寒签",
+        "target_C": 4,
+        "adaptation_constraints": [
+          "在前置或核心情节交代原书证据中的已婚人物、其配偶及婚姻状态。原书证据：A, husband of",
+          "写清谁负有什么义务，又有什么意愿或急迫需要，以及二者如何迫使其采取行动。",
+          "结尾写清源于该行动的灾难怎样实际发生，以及它落在谁身上。",
+          "采用原书选段和换角关系；如需补足前因后果，以简短、明确的事件承接，注明依据。"
+        ],
+        "masterplot": {
+          "A": {
+            "clause": 2,
+            "label": "已婚的人",
+            "summary": "林素云嫁与教书先生陈默两年，丈夫近来咳得厉害，家中却日渐窘迫。她想瞒着陈默典当自己的嫁妆首饰，贴补医药，翻箱一看，嫁妆早已典尽，连请一趟大夫的钱也凑不齐。"
+          },
+          "B": {
+            "clause": 41,
+            "label": "发现所负义务与抱负、意愿或现实需要冲突",
+            "summary": "林素云嫁与教书先生陈默两年，丈夫近来咳得厉害，家中却日渐窘迫。她想瞒着陈默典当自己的嫁妆首饰，贴补医药，翻箱一看，嫁妆早已典尽，连请一趟大夫的钱也凑不齐。\n\n大夫断言陈默的肺病须迁往南方暖地静养半年，否则熬不过今冬。素云不愿让丈夫知道家底已空，四处向亲旧借贷，却无人肯借，救夫的义务与穷困的现实就此正面相抵。\n\n走投无路的素云想到父亲钱庄里那叠空白票据，便偷出一张，仿着父亲的笔迹签上“林伯渊”三字，兑出一笔现款；她却不知道父亲早在票据所署日期之前已在邻县猝死，无从追认。票据到期，持票人上门索取，林家已无当家人可查，伪造当场败露：素云以伪造文书被告发入狱，陈默无钱迁地，病逝于旧宅。",
+            "stages": [
+              {
+                "P": "469",
+                "role": "前置情节"
+              },
+              {
+                "P": "532a",
+                "role": "核心情节"
+              },
+              {
+                "P": "1293a",
+                "role": "后续情节"
+              }
+            ]
+          },
+          "C": {
+            "clause": 4,
+            "label": "采取使自己或相关人物走向灾难的行动",
+            "summary": "走投无路的素云想到父亲钱庄里那叠空白票据，便偷出一张，仿着父亲的笔迹签上“林伯渊”三字，兑出一笔现款；她却不知道父亲早在票据所署日期之前已在邻县猝死，无从追认。票据到期，持票人上门索取，林家已无当家人可查，伪造当场败露：素云以伪造文书被告发入狱，陈默无钱迁地，病逝于旧宅。"
+          }
+        },
+        "characters": [
+          {
+            "symbols": [
+              "A"
+            ],
+            "name": "陈默",
+            "role": "林素云的丈夫，婚后两年，在小学堂教书，肺病沉重，急需迁地静养"
+          },
+          {
+            "symbols": [
+              "B"
+            ],
+            "name": "林素云",
+            "role": "陈默的妻子，林家女儿，嫁妆已典当一空，为救丈夫暗中筹钱"
+          },
+          {
+            "symbols": [
+              "F-B"
+            ],
+            "name": "林伯渊",
+            "role": "林素云的父亲，在城中小钱庄掌柜，手中留有空白票据"
+          }
+        ],
+        "paragraphs": [
+          {
+            "function": "交代已婚处境与隐忍的动机",
+            "text": "林素云嫁与教书先生陈默两年，丈夫近来咳得厉害，家中却日渐窘迫。她想瞒着陈默典当自己的嫁妆首饰，贴补医药，翻箱一看，嫁妆早已典尽，连请一趟大夫的钱也凑不齐。",
+            "basis": [
+              "情节落实"
+            ],
+            "abc": [
+              "A2"
+            ],
+            "P": "469",
+            "paragraph_id": "R5999-D01"
+          },
+          {
+            "function": "逼出主冲突：义务与现实两难",
+            "text": "大夫断言陈默的肺病须迁往南方暖地静养半年，否则熬不过今冬。素云不愿让丈夫知道家底已空，四处向亲旧借贷，却无人肯借，救夫的义务与穷困的现实就此正面相抵。",
+            "basis": [
+              "情节落实"
+            ],
+            "abc": [
+              "B41"
+            ],
+            "P": "532a",
+            "paragraph_id": "R5999-D02"
+          },
+          {
+            "function": "伪造与灾难落实",
+            "text": "走投无路的素云想到父亲钱庄里那叠空白票据，便偷出一张，仿着父亲的笔迹签上“林伯渊”三字，兑出一笔现款；她却不知道父亲早在票据所署日期之前已在邻县猝死，无从追认。票据到期，持票人上门索取，林家已无当家人可查，伪造当场败露：素云以伪造文书被告发入狱，陈默无钱迁地，病逝于旧宅。",
+            "basis": [
+              "情节落实",
+              "C4结局补写"
+            ],
+            "abc": [
+              "C4"
+            ],
+            "P": "1293a",
+            "paragraph_id": "R5999-D03"
+          }
+        ]
+      }
+    }
+  ],
+  "generation": {
+    "model": "deepseek-flash",
+    "response_id": "e3ab2b70-1bc3-46b5-a188-59aab17a42e4",
+    "status": "completed",
+    "usage": {
+      "input_tokens": 2284,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 1282,
+      "output_tokens_details": {
+        "reasoning_tokens": 735
+      },
+      "total_tokens": 3566
+    }
+  }
+}

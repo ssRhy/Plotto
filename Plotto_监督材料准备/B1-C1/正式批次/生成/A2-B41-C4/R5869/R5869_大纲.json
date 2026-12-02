@@ -1,0 +1,165 @@
+{
+  "chain": [
+    "620",
+    "522",
+    "583b"
+  ],
+  "records": [
+    {
+      "row_number": 5869,
+      "B": 41,
+      "C": [
+        4
+      ],
+      "stages": [
+        {
+          "P": "620",
+          "source": 7216,
+          "ref": "620",
+          "ref_group": "620",
+          "ref_line": 6232,
+          "en": "A loses his job · A suffers misfortune because he departs from the strict line of duty in order to carry out a cherished ambition of his own",
+          "zh": "A 失业 · A 为了实现自己的抱负而背离严格的职责而遭受不幸。",
+          "reviewed": true
+        },
+        {
+          "P": "522",
+          "source": 6232,
+          "en": "A is unable to find a job and support his wife, B · A and his wife, B, find themselves face to face with starvation",
+          "zh": "A 无法找到工作并养活他的妻子 B · A 和他的妻子 B 发现自己面临着饥饿。",
+          "reviewed": true
+        },
+        {
+          "P": "583b",
+          "source": 6854,
+          "ref": "583b",
+          "ref_group": "583b",
+          "ref_line": 6235,
+          "en": "B, wife of A, is desperately in need of money for a certain purpose · A-3, a rejected lover of B’s, promises to help B, wife of A, if she will come to his apartment for an interview",
+          "zh": "A 的妻子 B 为了某件事急需用钱 · 追求 B 遭拒的 A-3 答应帮助她，条件是 A 的妻子 B 要到 A-3 的公寓和他面谈。",
+          "reviewed": true
+        }
+      ],
+      "outline": {
+        "title": "公寓里的面谈",
+        "target_C": 4,
+        "adaptation_constraints": [
+          "在前置或核心情节交代原书证据中的已婚人物、其配偶及婚姻状态。原书证据：A is unable to find a job and support his wife",
+          "写清谁负有什么义务，又有什么意愿或急迫需要，以及二者如何迫使其采取行动。",
+          "结尾写清源于该行动的灾难怎样实际发生，以及它落在谁身上。",
+          "采用原书选段和换角关系；如需补足前因后果，以简短、明确的事件承接，注明依据。"
+        ],
+        "masterplot": {
+          "A": {
+            "clause": 2,
+            "label": "已婚的人",
+            "summary": "已婚的银行信贷员陈默本有按月养家的本分，却为赶完自己的小说稿连续旷工、擅改放款单据，被银行当场辞退。"
+          },
+          "B": {
+            "clause": 41,
+            "label": "发现所负义务与抱负、意愿或现实需要冲突",
+            "summary": "已婚的银行信贷员陈默本有按月养家的本分，却为赶完自己的小说稿连续旷工、擅改放款单据，被银行当场辞退。\n\n陈默四处求职却屡屡碰壁，房租和米钱见了底，他只能与妻子林素云对坐着熬过断炊的日子；养家的义务和他不肯低头的写作梦日日相冲。\n\n房东上门逼租、陈默又饿又病，林素云急需一笔钱救急；当年被她拒绝的画家周敬之答应借钱，条件是她独自到他的公寓面谈。她依约前往，周敬之却关门要挟、强行非礼，她挣扎中从楼梯上摔下重伤；陈默赶来与周敬之厮打被打破头，钱一分没借到，妻子的身体和这个家都毁了。",
+            "stages": [
+              {
+                "P": "620",
+                "role": "前置情节"
+              },
+              {
+                "P": "522",
+                "role": "核心情节"
+              },
+              {
+                "P": "583b",
+                "role": "后续情节"
+              }
+            ]
+          },
+          "C": {
+            "clause": 4,
+            "label": "采取使自己或相关人物走向灾难的行动",
+            "summary": "房东上门逼租、陈默又饿又病，林素云急需一笔钱救急；当年被她拒绝的画家周敬之答应借钱，条件是她独自到他的公寓面谈。她依约前往，周敬之却关门要挟、强行非礼，她挣扎中从楼梯上摔下重伤；陈默赶来与周敬之厮打被打破头，钱一分没借到，妻子的身体和这个家都毁了。"
+          }
+        },
+        "characters": [
+          {
+            "symbols": [
+              "A"
+            ],
+            "name": "陈默",
+            "role": "银行信贷员，已婚的丈夫，为出版自己的小说擅自旷工被辞退，肩负养家义务"
+          },
+          {
+            "symbols": [
+              "B"
+            ],
+            "name": "林素云",
+            "role": "陈默的妻子，家里的钱由她张罗，急需一笔钱周转"
+          },
+          {
+            "symbols": [
+              "A-3"
+            ],
+            "name": "周敬之",
+            "role": "曾追求林素云遭拒的画家，现手头宽裕，放债帮人"
+          }
+        ],
+        "paragraphs": [
+          {
+            "function": "因抱负违背职责而失职",
+            "text": "已婚的银行信贷员陈默本有按月养家的本分，却为赶完自己的小说稿连续旷工、擅改放款单据，被银行当场辞退。",
+            "basis": [
+              "情节落实"
+            ],
+            "abc": [
+              "A2"
+            ],
+            "P": "620",
+            "paragraph_id": "R5869-D01"
+          },
+          {
+            "function": "失业断炊，主冲突成形",
+            "text": "陈默四处求职却屡屡碰壁，房租和米钱见了底，他只能与妻子林素云对坐着熬过断炊的日子；养家的义务和他不肯低头的写作梦日日相冲。",
+            "basis": [
+              "情节落实",
+              "衔接补写"
+            ],
+            "abc": [
+              "B41"
+            ],
+            "P": "522",
+            "paragraph_id": "R5869-D02"
+          },
+          {
+            "function": "借钱赴约，灾难降临",
+            "text": "房东上门逼租、陈默又饿又病，林素云急需一笔钱救急；当年被她拒绝的画家周敬之答应借钱，条件是她独自到他的公寓面谈。她依约前往，周敬之却关门要挟、强行非礼，她挣扎中从楼梯上摔下重伤；陈默赶来与周敬之厮打被打破头，钱一分没借到，妻子的身体和这个家都毁了。",
+            "basis": [
+              "情节落实",
+              "C4结局补写"
+            ],
+            "abc": [
+              "C4"
+            ],
+            "P": "583b",
+            "paragraph_id": "R5869-D03"
+          }
+        ]
+      }
+    }
+  ],
+  "generation": {
+    "model": "deepseek-flash",
+    "response_id": "d956d136-6a54-43d8-b860-87a47382139a",
+    "status": "completed",
+    "usage": {
+      "input_tokens": 2264,
+      "input_tokens_details": {
+        "cached_tokens": 384
+      },
+      "output_tokens": 1332,
+      "output_tokens_details": {
+        "reasoning_tokens": 936
+      },
+      "total_tokens": 3596
+    }
+  }
+}

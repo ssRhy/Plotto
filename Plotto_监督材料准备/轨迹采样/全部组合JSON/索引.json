@@ -1,0 +1,98 @@
+{
+  "input_strict_reference_records": 9385,
+  "eligible_effective_reference_records": 7704,
+  "eligible_number_sequences": 7691,
+  "total_combination_records": 3567847,
+  "tasks": {
+    "T1": {
+      "file": "T1.json",
+      "count": 7704,
+      "bytes": 281547,
+      "compression": null,
+      "unit": "trajectory_for_two_surface_realizations",
+      "status": "structural_candidate"
+    },
+    "T2": {
+      "file": "T2.json",
+      "count": 46,
+      "bytes": 4783,
+      "compression": null,
+      "unit": "trajectory_pair",
+      "status": "structural_candidate"
+    },
+    "T3": {
+      "file": "T3.json",
+      "count": 262,
+      "bytes": 16145,
+      "compression": null,
+      "unit": "trajectory_pair",
+      "status": "structural_candidate"
+    },
+    "T4": {
+      "file": "T4.json",
+      "count": 4634,
+      "bytes": 495936,
+      "compression": null,
+      "unit": "trajectory_pair",
+      "status": "structural_candidate"
+    },
+    "T5": {
+      "file": "T5.json.gz",
+      "count": 620209,
+      "bytes": 2641696,
+      "compression": "gzip",
+      "unit": "trajectory_pair",
+      "status": "structural_candidate"
+    },
+    "T6": {
+      "file": "T6.json.gz",
+      "count": 2743476,
+      "bytes": 9115531,
+      "compression": "gzip",
+      "unit": "trajectory_pair",
+      "status": "structural_candidate"
+    },
+    "T7": {
+      "file": "T7.json.gz",
+      "count": 191476,
+      "bytes": 967668,
+      "compression": "gzip",
+      "unit": "target_occurrence_pair",
+      "status": "structural_candidate"
+    },
+    "T8": {
+      "file": "T8.json",
+      "count": 40,
+      "bytes": 1606,
+      "compression": null,
+      "unit": "trajectory_pair",
+      "status": "structural_candidate"
+    }
+  },
+  "trajectory_index": "轨迹索引.json",
+  "trajectory_full_text": "轨迹中英原文.json.gz",
+  "reviewed_examples": "已审阅样例.json",
+  "join": {
+    "left_row": "source_row_number",
+    "right_row": "source_row_number"
+  },
+  "fields_zh": {
+    "left_row/right_row": "两端的原书引用记录号，可在轨迹索引和中英原文中回查。",
+    "shared_C_indices": "末段共同索引，排除通用 C15。成文 C 需另行核验。",
+    "left_C_indices/right_C_indices": "两端各自的具体结局索引。",
+    "left_A2_signal/right_A2_signal": "主人公已婚属性的正反原文线索。",
+    "source_B": "核心的原书来源类别。",
+    "P/left_position/right_position": "共享 P 及其在两条轨迹各自的位置。",
+    "flags": "检索命中的候选子集。字段省略时没有命中所列子集。"
+  },
+  "scope_notes_zh": {
+    "T1": "两端同轨迹，表面维度可用人名、人称、时代、背景、题材和风格。",
+    "T2": "本批枚举 A2 已婚属性的正反证据。",
+    "T3": "保留前后有效阶段，核心来源 B 改变，共同 C 存在。",
+    "T4": "保留前置、核心及来源 B，末段有效文本和 C 索引有别。",
+    "T5": "按共同来源 B 和 C 索引初筛。实际 ABC 需核验。",
+    "T6": "同来源 B 异核心。局部 b 是否相同需逐对核验。",
+    "T7": "按共享有效 P 的出现位置计数，同一轨迹对可出现多次。",
+    "T8": "保留前后有效阶段及来源 B，改变核心。机制差异需逐对核验。"
+  }
+}

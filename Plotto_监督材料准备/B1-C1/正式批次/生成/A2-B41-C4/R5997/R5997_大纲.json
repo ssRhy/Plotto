@@ -1,0 +1,165 @@
+{
+  "chain": [
+    "469",
+    "532a",
+    "410"
+  ],
+  "records": [
+    {
+      "row_number": 5997,
+      "B": 41,
+      "C": [
+        1,
+        4
+      ],
+      "stages": [
+        {
+          "P": "469",
+          "source": 5713,
+          "ref": "469",
+          "ref_group": "469",
+          "ref_line": 6318,
+          "en": "B, seeking to aid her husband, A, by secret enterprise, finds poverty a bar",
+          "zh": "B 想暗中设法帮助丈夫 A，却发现贫困成了阻碍。",
+          "reviewed": true
+        },
+        {
+          "P": "532a",
+          "source": 6318,
+          "en": "B must have money in order to save her husband, A · A, husband of B, is desperately ill, and will die unless he can have a change of climate",
+          "zh": "B 需要一笔钱来救丈夫 A · B 的丈夫 A 病得很重，如果不能迁到气候不同的地方，就会丧命。",
+          "reviewed": true
+        },
+        {
+          "P": "410",
+          "source": 5168,
+          "ref": "410",
+          "ref_group": "410",
+          "ref_line": 6321,
+          "en": "B has committed a secret transgression in order to help her husband, A · B finds herself in the toils of A-5",
+          "zh": "B 为了帮助她的丈夫 A 而犯下秘密罪行 · B 落入了 A-5 的圈套。",
+          "reviewed": true
+        }
+      ],
+      "outline": {
+        "title": "救夫暗债",
+        "target_C": 4,
+        "adaptation_constraints": [
+          "在前置或核心情节交代原书证据中的已婚人物、其配偶及婚姻状态。原书证据：A, husband of",
+          "写清谁负有什么义务，又有什么意愿或急迫需要，以及二者如何迫使其采取行动。",
+          "结尾写清源于该行动的灾难怎样实际发生，以及它落在谁身上。",
+          "采用原书选段和换角关系；如需补足前因后果，以简短、明确的事件承接，注明依据。"
+        ],
+        "masterplot": {
+          "A": {
+            "clause": 2,
+            "label": "已婚的人",
+            "summary": "已婚的苏婉宁见丈夫陆承岳患病后家中日渐困窘，便想瞒着他接织补私活、典当嫁妆来贴补医药，却发现家中已无物可当，贫困使她暗中助夫的计划寸步难行。"
+          },
+          "B": {
+            "clause": 41,
+            "label": "发现所负义务与抱负、意愿或现实需要冲突",
+            "summary": "已婚的苏婉宁见丈夫陆承岳患病后家中日渐困窘，便想瞒着他接织补私活、典当嫁妆来贴补医药，却发现家中已无物可当，贫困使她暗中助夫的计划寸步难行。\n\n陆承岳病情转重，医生说若不迁到气候干燥的南方疗养便性命难保；苏婉宁必须筹到一大笔钱，救夫的义务与眼前的赤贫正面相撞。\n\n为筹钱让陆承岳转地疗养，苏婉宁瞒着他向放债人葛九爷签下以家宅作抵的暗契。葛九爷早设圈套，利滚利后收走房子并逼债，陆承岳因耽误治疗病逝，苏婉宁也背上巨债、名誉尽毁。",
+            "stages": [
+              {
+                "P": "469",
+                "role": "前置情节"
+              },
+              {
+                "P": "532a",
+                "role": "核心情节"
+              },
+              {
+                "P": "410",
+                "role": "后续情节"
+              }
+            ]
+          },
+          "C": {
+            "clause": 4,
+            "label": "采取使自己或相关人物走向灾难的行动",
+            "summary": "为筹钱让陆承岳转地疗养，苏婉宁瞒着他向放债人葛九爷签下以家宅作抵的暗契。葛九爷早设圈套，利滚利后收走房子并逼债，陆承岳因耽误治疗病逝，苏婉宁也背上巨债、名誉尽毁。"
+          }
+        },
+        "characters": [
+          {
+            "symbols": [
+              "A"
+            ],
+            "name": "陆承岳",
+            "role": "苏婉宁的丈夫，患重病，急需迁到气候不同之处疗养"
+          },
+          {
+            "symbols": [
+              "B"
+            ],
+            "name": "苏婉宁",
+            "role": "陆承岳的妻子，为救丈夫暗中筹钱并犯下秘密过失"
+          },
+          {
+            "symbols": [
+              "A-5"
+            ],
+            "name": "葛九爷",
+            "role": "放债人，设局诱使苏婉宁签下暗债并夺走其家产"
+          }
+        ],
+        "paragraphs": [
+          {
+            "function": "交代已婚处境与暗中助夫的阻碍",
+            "text": "已婚的苏婉宁见丈夫陆承岳患病后家中日渐困窘，便想瞒着他接织补私活、典当嫁妆来贴补医药，却发现家中已无物可当，贫困使她暗中助夫的计划寸步难行。",
+            "basis": [
+              "情节落实"
+            ],
+            "abc": [
+              "A2"
+            ],
+            "P": "469",
+            "paragraph_id": "R5997-D01"
+          },
+          {
+            "function": "核心冲突：救夫需钱而赤贫无措",
+            "text": "陆承岳病情转重，医生说若不迁到气候干燥的南方疗养便性命难保；苏婉宁必须筹到一大笔钱，救夫的义务与眼前的赤贫正面相撞。",
+            "basis": [
+              "情节落实"
+            ],
+            "abc": [
+              "B41"
+            ],
+            "P": "532a",
+            "paragraph_id": "R5997-D02"
+          },
+          {
+            "function": "秘密犯险与灾难落地",
+            "text": "为筹钱让陆承岳转地疗养，苏婉宁瞒着他向放债人葛九爷签下以家宅作抵的暗契。葛九爷早设圈套，利滚利后收走房子并逼债，陆承岳因耽误治疗病逝，苏婉宁也背上巨债、名誉尽毁。",
+            "basis": [
+              "情节落实",
+              "C4结局补写"
+            ],
+            "abc": [
+              "C4"
+            ],
+            "P": "410",
+            "paragraph_id": "R5997-D03"
+          }
+        ]
+      }
+    }
+  ],
+  "generation": {
+    "model": "deepseek-flash",
+    "response_id": "7c0be301-f802-4235-9894-732c18096fc7",
+    "status": "completed",
+    "usage": {
+      "input_tokens": 2220,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 2476,
+      "output_tokens_details": {
+        "reasoning_tokens": 2085
+      },
+      "total_tokens": 4696
+    }
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "chain": [
+    "561",
+    "396",
+    "506b"
+  ],
+  "records": [
+    {
+      "row_number": 4520,
+      "B": 21,
+      "C": [
+        2
+      ],
+      "stages": [
+        {
+          "P": "561",
+          "source": 6609,
+          "ref": "561",
+          "ref_group": "561",
+          "ref_line": 5057,
+          "en": "A, husband of B, receives anonymous communications regarding B and A-3",
+          "zh": "A， B 的丈夫，收到有关 B 和 A-3 的匿名通信。",
+          "reviewed": true
+        },
+        {
+          "P": "396",
+          "source": 5057,
+          "en": "A learns that his wife, B, has been true to him · A-3, the man with whom A thought B had eloped, A discovers, was married several days before the date of the supposed elopement",
+          "zh": "A 得知妻子 B 一直对自己忠诚 · A-3 是 A 当初以为带 B 私奔的男人。A 查明，A-3 早在传闻中的私奔日期前几天就已经结婚。",
+          "reviewed": true
+        },
+        {
+          "P": "506b",
+          "source": 6090,
+          "ref": "506b tr A & B",
+          "ref_group": "506b tr A & B",
+          "ref_line": 5061,
+          "operations": [
+            {
+              "type": "transpose",
+              "from": "A",
+              "to": "B"
+            }
+          ],
+          "en": "A, through false suspicion, is estranged from her husband, B · A becomes reconciled with her husband, B, when a suspicion is proved to be false",
+          "zh": "A 因无端的怀疑与丈夫 B 闹得疏远 · A 在怀疑被证明是虚假后与丈夫 B 和解。",
+          "reviewed": true
+        }
+      ],
+      "outline": {
+        "title": "匿名信里的喜帖",
+        "target_C": 2,
+        "adaptation_constraints": [
+          "在前置或核心情节交代原书证据中的已婚人物、其配偶及婚姻状态。原书证据：A, husband of；A learns that his wife",
+          "写清谁基于什么线索误判了什么，及这个判断怎样推动了造成厄运的行动。",
+          "结尾写清严重纠葛怎样实际化解，及当事人最后得到的结果。",
+          "采用原书选段和换角关系；如需补足前因后果，以简短、明确的事件承接，注明依据。"
+        ],
+        "masterplot": {
+          "A": {
+            "clause": 2,
+            "label": "已婚的人",
+            "summary": "陈砚舟连收两封匿名信，信中说他的妻子苏瑾与外乡客商林世昌往来密切，还约定了私奔的日子与渡口。他没有当面问过苏瑾，只把信里的日期和人名记在心里，暗中留意妻子的行踪。"
+          },
+          "B": {
+            "clause": 21,
+            "label": "因判断错误而陷入厄运",
+            "summary": "陈砚舟连收两封匿名信，信中说他的妻子苏瑾与外乡客商林世昌往来密切，还约定了私奔的日子与渡口。他没有当面问过苏瑾，只把信里的日期和人名记在心里，暗中留意妻子的行踪。\n\n到了信上所说的那天，陈砚舟守在渡口，只见苏瑾独自探亲归来，所谓私奔全无踪影；他再托人查访，得知林世昌早在传闻私奔日子的前几天就在邻县拜堂成亲，这才明白妻子一直对自己忠诚，那桩私情不过是他凭匿名信臆断出来的。\n\n可此前的盘问与冷落已让苏瑾寒心，她反过来无端疑心丈夫在外另有所属，索性搬去偏院，夫妻二人形同陌路。陈砚舟逐一拿出林世昌的婚书与证人，把那点怀疑证明为虚假，又查明匿名信出自生意对手的挑拨，苏瑾与他重归于好，药材行的家业与两人的婚姻都回到正轨。",
+            "stages": [
+              {
+                "P": "561",
+                "role": "前置情节"
+              },
+              {
+                "P": "396",
+                "role": "核心情节"
+              },
+              {
+                "P": "506b",
+                "role": "后续情节"
+              }
+            ]
+          },
+          "C": {
+            "clause": 2,
+            "label": "从一场严重纠葛中取得圆满结果",
+            "summary": "可此前的盘问与冷落已让苏瑾寒心，她反过来无端疑心丈夫在外另有所属，索性搬去偏院，夫妻二人形同陌路。陈砚舟逐一拿出林世昌的婚书与证人，把那点怀疑证明为虚假，又查明匿名信出自生意对手的挑拨，苏瑾与他重归于好，药材行的家业与两人的婚姻都回到正轨。"
+          }
+        },
+        "characters": [
+          {
+            "symbols": [
+              "A"
+            ],
+            "name": "陈砚舟",
+            "role": "苏瑾的丈夫，经营药材行的东家；因匿名信误判妻子不忠，是这场纠葛的起因者"
+          },
+          {
+            "symbols": [
+              "B"
+            ],
+            "name": "苏瑾",
+            "role": "陈砚舟的妻子，被匿名信指为与人私奔，实为忠诚；后因受冷落而反过来疑心丈夫"
+          },
+          {
+            "symbols": [
+              "A-3"
+            ],
+            "name": "林世昌",
+            "role": "陈砚舟误以为与苏瑾私奔的男人，实为在传闻私奔日期前数日已在邻县成婚的外乡客商"
+          }
+        ],
+        "paragraphs": [
+          {
+            "function": "收到匿名通信，埋下误判的种子",
+            "text": "陈砚舟连收两封匿名信，信中说他的妻子苏瑾与外乡客商林世昌往来密切，还约定了私奔的日子与渡口。他没有当面问过苏瑾，只把信里的日期和人名记在心里，暗中留意妻子的行踪。",
+            "basis": [
+              "情节落实",
+              "衔接补写"
+            ],
+            "abc": [
+              "A2"
+            ],
+            "P": "561",
+            "paragraph_id": "R4520-D01"
+          },
+          {
+            "function": "查明真相，误判破灭",
+            "text": "到了信上所说的那天，陈砚舟守在渡口，只见苏瑾独自探亲归来，所谓私奔全无踪影；他再托人查访，得知林世昌早在传闻私奔日子的前几天就在邻县拜堂成亲，这才明白妻子一直对自己忠诚，那桩私情不过是他凭匿名信臆断出来的。",
+            "basis": [
+              "情节落实"
+            ],
+            "abc": [
+              "B21"
+            ],
+            "P": "396",
+            "paragraph_id": "R4520-D02"
+          },
+          {
+            "function": "由疏远到和解，纠葛圆满化解",
+            "text": "可此前的盘问与冷落已让苏瑾寒心，她反过来无端疑心丈夫在外另有所属，索性搬去偏院，夫妻二人形同陌路。陈砚舟逐一拿出林世昌的婚书与证人，把那点怀疑证明为虚假，又查明匿名信出自生意对手的挑拨，苏瑾与他重归于好，药材行的家业与两人的婚姻都回到正轨。",
+            "basis": [
+              "情节落实",
+              "衔接补写",
+              "C2结局补写"
+            ],
+            "abc": [
+              "C2"
+            ],
+            "P": "506b",
+            "paragraph_id": "R4520-D03"
+          }
+        ]
+      }
+    }
+  ],
+  "generation": {
+    "model": "deepseek-flash",
+    "response_id": "1d80254a-ed9c-4743-b398-28850e596a27",
+    "status": "completed",
+    "usage": {
+      "input_tokens": 2300,
+      "input_tokens_details": {
+        "cached_tokens": 384
+      },
+      "output_tokens": 1728,
+      "output_tokens_details": {
+        "reasoning_tokens": 1157
+      },
+      "total_tokens": 4028
+    }
+  }
+}

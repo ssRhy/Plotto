@@ -1,0 +1,66 @@
+[
+  {
+    "id":"B03-01","left":"r_6ab88841f62f422e3dd1","right":"r_ca76f76fd41173c56d73","A":2,"C":13,
+    "use_status":"outline_pilot_needs_small_bridge",
+    "left_B_evidence":{"B":23,"P":"540","core_grade":"sufficient","outline_grade":"sufficient","reason_zh":"明确写丈夫与另一女子同时失踪引出私奔流言。770a 给出男方本意是离家谋职还债，形成已知动机和社会猜疑的冲突。流言须真正影响妻子寻找或决策。"},
+    "right_B_evidence":{"B":20,"P":"719a","core_grade":"sufficient","outline_grade":"sufficient","reason_zh":"明确写陌生人突袭、将男方从自家地窖经密道拐走。危险是实际事件，读者可知有人劫持却仍不知道是谁、为何，以及何以神志不清。"},
+    "shared_AC_zh":"571 共用，明确写归家见妻及无法解释失踪；A2 有婚姻依据，C13 有未解谜局依据。",
+    "conditions_zh":"左让妻子根据流言做决定以落实猜疑的实际效力。右交代不辞而别与在自家地窖遇袭的时间先后；例如确已离家后因同一谋职线索短暂返家，原书没有该返家桥段。两篇都保持 571 的谜团结果。"
+  },
+  {
+    "id":"B03-02","left":"r_390a25e9d166a2fe5537","right":"r_96510f6801adfb879c85","A":14,"C":13,
+    "use_status":"outline_pilot_needs_small_bridge",
+    "left_B_evidence":{"B":59,"P":"1426a","core_grade":"sufficient","outline_grade":"sufficient","reason_zh":"查神秘房屋遇雷暴，整座房屋消失且原址成湖，给出远超普通调查的奇异转折。"},
+    "right_B_evidence":{"B":57,"P":"1409","core_grade":"sufficient","outline_grade":"sufficient","reason_zh":"核心是主动查明锁门房间中有什么，谜团局限在可查的对象及消失之谜，原书未给房间或失踪的超自然解释。"},
+    "shared_AC_zh":"两条共用 953 的求清静、秘密住空屋及 1414a 无人能找到他的结尾，文本支持 C13。A14 是共享的普通主人公写作设定，没有原书的 A 指派。",
+    "conditions_zh":"保留离群居住和最终失踪。左叙事的主事件是调查触发的房屋异常消失。右使主动 调查锁门房间成为过程线，保持异常失踪的原因悬而未决。左也有查谜动作，两个 B 可部分共存。"
+  },
+  {
+    "id":"B03-03","left":"r_a015a82302aa3cce8355","right":"r_b7467b987427d96e9c3e","A":14,"C":14,
+    "use_status":"outline_pilot_needs_shared_C_check",
+    "left_B_evidence":{"B":17,"P":"935","core_grade":"sufficient","outline_grade":"sufficient","reason_zh":"身无分文的人以十年劳作换教育，主动承担长期代价、以正当方式达成看重的目标。"},
+    "right_B_evidence":{"B":19,"P":"686","core_grade":"sufficient","outline_grade":"sufficient","reason_zh":"体面出身的人被困在无人荒野，目标是与自然抗争来维持生命；孤立环境与遇险同时成立。"},
+    "shared_AC_zh":"718b 的受娇惯而缺乏处世准备和 918b 受重创后品格变好在两条相同。A14 是固定的写作设定。C14 有终端索引，受创后长期且完全改变需要正文支持。",
+    "conditions_zh":"分别写清长期求学劳作与荒野求生导致何种品格改变。保留同样的起点、可检验的改变标准和末段变化。918b 只说品格变好，未具体给改变方向、彻底性和持续性。"
+  },
+  {
+    "id":"B03-04","left":"r_0b456d7afd5d852dde5b","right":"r_48ac7589a87c68995a83","A":12,"C":12,
+    "use_status":"defer_shared_misidentification",
+    "left_B_evidence":{"B":20,"P":"711c","core_grade":"sufficient","outline_grade":"sufficient","reason_zh":"重大计划因障碍失败，符合广义困境。原文未命名障碍，可能被共同末段的身份误判吞没。"},
+    "right_B_evidence":{"B":23,"P":"786","core_grade":"sufficient","outline_grade":"sufficient","reason_zh":"被误认是盗贼，末段另一犯人与 B 外貌相似，错认明确。"},
+    "shared_AC_zh":"598 的假冒渗透可支持 A12 写作设定。828 共用保全清白的结局。",
+    "conditions_zh":"828 在两条都由外貌相似引发错误指认，B23 可从两篇读出。当前保留为概念覆盖重叠的反例。"
+  },
+  {
+    "id":"B03-05","left":"r_446340988f595484d23a","right":"r_85560665f4d9e5963966","A":1,"C":10,
+    "use_status":"defer_shared_judgment",
+    "left_B_evidence":{"B":35,"P":"292","core_grade":"sufficient","outline_grade":"sufficient","reason_zh":"视女子为完美，与原文说明其实际品格不佳矛盾，理想经受挑战。"},
+    "right_B_evidence":{"B":23,"P":"329","core_grade":"partial","outline_grade":"sufficient","reason_zh":"无视好友警告，之后查明对方不值得并放弃婚姻，已构成误判的纠葛。"},
+    "shared_AC_zh":"共用 330a 所爱者被疑为猎财，及 314 查清受信任者不值得，A1 与 C10 有文本支持。",
+    "conditions_zh":"两条共同首尾已经给出猜疑与修正。完美化与无视忠告是角度不同，因此可练证据归因，暂缓作为异 B 硬负例。"
+  },
+  {
+    "id":"B03-06","left":"r_1f42939c6fdc3f4570f1","right":"r_b31f77d43c54cdb2234f","A":2,"C":1,
+    "use_status":"defer_contradicted_B39",
+    "left_B_evidence":{"B":39,"P":"509","core_grade":"partial","outline_grade":"insufficient","reason_zh":"509 只写婚姻阻碍婚外情；共同结局写男方实际抛弃妻子投奔情人。他并没有为婚姻义务舍弃心愿，行为方向相反。"},
+    "right_B_evidence":{"B":23,"P":"542","core_grade":"sufficient","outline_grade":"sufficient","reason_zh":"误把妻子助人归咎私利，接弃忠妻与因误信她人付出代价，有可辨的错误判断。"},
+    "shared_AC_zh":"共用 420 婚姻不满和 386 弃忠妻后事业失败，A2 和 C1 适配。",
+    "conditions_zh":"保持 386 时无法直接兑现 B39。左仅保留作结构匹配但 B 不成立的核验例。"
+  },
+  {
+    "id":"B03-07","left":"r_62add9286d346ee1d2a2","right":"r_acdb2b4385b5c24f2df0","A":9,"C":9,
+    "use_status":"defer_missing_B56_consequence",
+    "left_B_evidence":{"B":56,"P":"1396","core_grade":"partial","outline_grade":"partial","reason_zh":"难解密码来电由新人主动译解，末端解题受赏。现有链漏了因查通信价值而引起的怪异纠葛。"},
+    "right_B_evidence":{"B":60,"P":"1435","core_grade":"sufficient","outline_grade":"sufficient","reason_zh":"陌生包裹引起疑问并主动调查，找到赃物、用作实证抓出盗者，符合因好奇涉入奇事。"},
+    "shared_AC_zh":"共同以无经验者主动工作开场，以解决难题获优待收束。A9 的受轻视需在开场落实；C9 的成绩及晋升有依据。",
+    "conditions_zh":"左需要具体写出译码所引发的奇异事件，并桥接侦探愿望与新人记者工作。右需要交代查获盗者与共同结尾晋升的关系。"
+  },
+  {
+    "id":"B03-08","left":"r_00ca2ba56461cbe92edb","right":"r_29645ee78c199433939b","A":2,"C":8,
+    "use_status":"defer_shared_obligation",
+    "left_B_evidence":{"B":39,"P":"511","core_grade":"sufficient","outline_grade":"sufficient","reason_zh":"因供养家人的责任放弃珍视的目标；末段在书本中间接体验冒险。"},
+    "right_B_evidence":{"B":17,"P":"936","core_grade":"partial","outline_grade":"partial","reason_zh":"为养家在办公室工作而不能出海；共用末段仅借书代偿，未正当地持续追求海上理想，主体仍是义务放弃志向。"},
+    "shared_AC_zh":"共用开场交代已婚。以书本寻代偿可写成精神胜利，但原文未必已明确达到胜利。",
+    "conditions_zh":"两条的真实结构都很接近 B39。作为共享家庭义务的边界例保留。"
+  }
+]

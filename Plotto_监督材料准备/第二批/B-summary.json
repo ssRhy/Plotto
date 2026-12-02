@@ -1,0 +1,49 @@
+{
+  "cores": 1852,
+  "old_core_coverage": 156,
+  "core_review_state": {
+    "new_ai_close_reading": 400,
+    "reused_ai_close_reading": 156,
+    "automated_cues_only": 1296
+  },
+  "core_grade": {
+    "sufficient": 273,
+    "ungraded": 1296,
+    "partial": 233,
+    "insufficient": 50
+  },
+  "B_categories_with_close_reading": 61,
+  "route_review": {
+    "indexed_routes": 25916,
+    "automated_cues_only": 25775,
+    "reused_ai_close_reading": 78,
+    "priority_original_routes": 4021,
+    "priority_routes_close_read": 91,
+    "new_ai_close_reading": 63
+  },
+  "priority_cores_with_routes": 283,
+  "route_close_read_grade": {
+    "sufficient": 66,
+    "partial": 54,
+    "insufficient": 21
+  },
+  "original_route_supported_candidates": 66,
+  "directly_reviewed_routes_improving_B_support": [
+    "r_84ed211775947ccaee43",
+    "r_37436dc3cb4cf44dcb03",
+    "r_5ec51dfd9667b487811b",
+    "r_609ec9595d8fbb714a2f",
+    "r_c6233c6d102c66c04749",
+    "r_85560665f4d9e5963966",
+    "r_428be1876cef864f4b96",
+    "r_4d7c48b5c27d052c743c",
+    "r_98b073b739ef20f3d48f",
+    "r_94d3ba05b32e06ca7728",
+    "r_b4f82b828991bb74a6bd",
+    "r_b186c1bf8ac656e9379d",
+    "r_f7e7894793b6b0fb1cbf",
+    "r_51cefe2fe5b02a59c88d",
+    "r_c2ecd696c79cc1b6b89f",
+    "r_f313000d513b8327280c"
+  ]
+}

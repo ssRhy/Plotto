@@ -1,0 +1,167 @@
+{
+  "chain": [
+    "291",
+    "114",
+    "662"
+  ],
+  "records": [
+    {
+      "row_number": 1574,
+      "B": 1,
+      "C": [
+        1
+      ],
+      "stages": [
+        {
+          "P": "291",
+          "source": 3992,
+          "ref": "291",
+          "ref_group": "291",
+          "ref_line": 2389,
+          "en": "B loves, and is beloved by, A, a man who is poor but of admirable character; but B, accustomed to luxury, shrinks from the idea of poverty, even with love",
+          "zh": "B 爱着 A，也被 A 所爱， A 是一个贫穷但品格令人钦佩的人；但习惯了奢华的 B，即使有爱，也对贫穷感到畏缩。",
+          "reviewed": true
+        },
+        {
+          "P": "114",
+          "source": 2389,
+          "en": "B informs A, the man she loves, that he will lose her love unless he overcomes his lack of enterprise and makes the determination to win his dominant trait",
+          "zh": "B 告诉自己所爱的 A，除非 A 克服不够进取的毛病，把争取成功的决心变成自己最鲜明的特质，否则他会失去她的爱。",
+          "reviewed": true
+        },
+        {
+          "P": "662",
+          "source": 7576,
+          "ref": "662",
+          "ref_group": "662",
+          "ref_line": 2392,
+          "en": "A helps A-2 secure treasure in a secret place · A, helping A-2 secure treasure in a secret place, is abandoned to die in a deep pit by A-2 who makes off alone with the treasure",
+          "zh": "A 帮助 A-2 秘藏宝藏 · A 帮 A-2 在秘密地点放置宝藏，A-2 却独自带走财宝，把 A 丢在深坑里等死。",
+          "reviewed": true
+        }
+      ],
+      "outline": {
+        "title": "空坑深井",
+        "target_C": 1,
+        "adaptation_constraints": [
+          "P291 用具体行动呈现互爱、贫穷与 B 的顾虑。P114 让 B 把主动争取设为感情条件，然后写 A 因此接下的困难事务。",
+          "P662 保留协助熟人把宝藏安置在秘密地点、对方独占财宝并把 A 丢下深坑的事件。A 为 P114 采取的主动行动引到这次合作，结尾兑现确凿而难以挽回的代价。",
+          "独立选取人名、职业与场景。关键角色和情节按有效原文。A1、B1、C1 各在最能提供直接证据的大纲条目中标一次。"
+        ],
+        "masterplot": {
+          "A": {
+            "clause": 1,
+            "label": "恋爱中的人",
+            "origin": "A1-B1-C1 原书链清单的写作设定",
+            "summary": "在苏家米行后门的雨檐下，账房林致远替苏曼青修好一把旧伞、又退回她暗中塞来的银元，两人由此互明心意；曼青坐惯汽车洋楼，一想到婚后住进窄巷阁楼便迟疑，她把这份畏惧说成了“再等等”。"
+          },
+          "B": {
+            "clause": 1,
+            "label": "为获得许诺的奖赏而着手一项艰难的行动",
+            "origin": "对照页核心 B",
+            "summary": "在苏家米行后门的雨檐下，账房林致远替苏曼青修好一把旧伞、又退回她暗中塞来的银元，两人由此互明心意；曼青坐惯汽车洋楼，一想到婚后住进窄巷阁楼便迟疑，她把这份畏惧说成了“再等等”。\n\n苏曼青当面告诉林致远：除非他把争一份家业的决心变成本性中最鲜明的一条，否则她会收回这份爱；林致远当夜辞了作坊差事，把积蓄押在郑德茂所说的一批秘藏黄金上，答应助其安置藏点。\n\n林致远随郑德茂夜里把木箱吊进城外废窑的深坑，箱中黄金分装妥当，郑德茂却抽出吊绳独自带着财宝离开，任他困在坑底；等路人放绳救起，他半生积蓄、差事与苏家的门路都已赔光，为苏曼青所赌的那点家业成了无从挽回的窟窿。",
+            "stages": [
+              {
+                "P": "291",
+                "role": "前置情节"
+              },
+              {
+                "P": "114",
+                "role": "核心情节"
+              },
+              {
+                "P": "662",
+                "role": "后续情节"
+              }
+            ]
+          },
+          "C": {
+            "clause": 1,
+            "label": "在一项不幸的事业中付出惨重代价",
+            "origin": "从对照页结局索引选定",
+            "summary": "林致远随郑德茂夜里把木箱吊进城外废窑的深坑，箱中黄金分装妥当，郑德茂却抽出吊绳独自带着财宝离开，任他困在坑底；等路人放绳救起，他半生积蓄、差事与苏家的门路都已赔光，为苏曼青所赌的那点家业成了无从挽回的窟窿。"
+          }
+        },
+        "characters": [
+          {
+            "symbols": [
+              "A"
+            ],
+            "name": "林致远",
+            "role": "穷困却品行端正的木器作坊账房，B 的恋人，为赢得 B 而接下发财差事"
+          },
+          {
+            "symbols": [
+              "B"
+            ],
+            "name": "苏曼青",
+            "role": "米行东家的独女，深爱林致远，却惧怕贫穷生活，以感情为条件逼他力争出头"
+          },
+          {
+            "symbols": [
+              "A-2"
+            ],
+            "name": "郑德茂",
+            "role": "林致远的旧日同乡，邀他一同将财宝藏到秘密地点，事后独占财宝并将林致远抛弃"
+          }
+        ],
+        "paragraphs": [
+          {
+            "function": "前置情节：写定相爱与顾虑",
+            "text": "在苏家米行后门的雨檐下，账房林致远替苏曼青修好一把旧伞、又退回她暗中塞来的银元，两人由此互明心意；曼青坐惯汽车洋楼，一想到婚后住进窄巷阁楼便迟疑，她把这份畏惧说成了“再等等”。",
+            "basis": [
+              "情节落实"
+            ],
+            "abc": [
+              "A1"
+            ],
+            "P": "291",
+            "paragraph_id": "R1574-D01"
+          },
+          {
+            "function": "核心情节：立下感情条件、接下难事",
+            "text": "苏曼青当面告诉林致远：除非他把争一份家业的决心变成本性中最鲜明的一条，否则她会收回这份爱；林致远当夜辞了作坊差事，把积蓄押在郑德茂所说的一批秘藏黄金上，答应助其安置藏点。",
+            "basis": [
+              "情节落实",
+              "衔接补写"
+            ],
+            "abc": [
+              "B1"
+            ],
+            "P": "114",
+            "paragraph_id": "R1574-D02"
+          },
+          {
+            "function": "后续情节：助力反遭弃，兑现代价",
+            "text": "林致远随郑德茂夜里把木箱吊进城外废窑的深坑，箱中黄金分装妥当，郑德茂却抽出吊绳独自带着财宝离开，任他困在坑底；等路人放绳救起，他半生积蓄、差事与苏家的门路都已赔光，为苏曼青所赌的那点家业成了无从挽回的窟窿。",
+            "basis": [
+              "情节落实",
+              "C1代价补写"
+            ],
+            "abc": [
+              "C1"
+            ],
+            "P": "662",
+            "paragraph_id": "R1574-D03"
+          }
+        ]
+      }
+    }
+  ],
+  "generation": {
+    "model": "deepseek-flash",
+    "response_id": "b1399179-863f-45c3-87ad-6bcfba9f7156",
+    "status": "completed",
+    "usage": {
+      "input_tokens": 2358,
+      "input_tokens_details": {
+        "cached_tokens": 384
+      },
+      "output_tokens": 952,
+      "output_tokens_details": {
+        "reasoning_tokens": 456
+      },
+      "total_tokens": 3310
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "strict_source_sequences": 9369,
+  "strict_source_records": 9385,
+  "matched_strict_records": 9385,
+  "unmatched_strict_rows": [],
+  "strict_records_with_multiple_source_resolutions": 0,
+  "prior_generator_rows": 15114,
+  "catalog_routes": 25916,
+  "original_routes": 25849,
+  "engine_routes": 15114,
+  "engine_exact_text_routes": 15112,
+  "original_blocked_number_routes": 455,
+  "unique_by_P": 1852,
+  "zero_route_P": 0,
+  "prior_generator_rows_matched_by_p_order_groups_and_C": 15114
+}

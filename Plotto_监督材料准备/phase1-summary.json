@@ -1,0 +1,50 @@
+{
+  "variants": 1852,
+  "variant_groups": 298,
+  "within_number_pairs": 540,
+  "translation_status": {
+    "source_chain_reviewed": 1814,
+    "local_machine_draft": 38
+  },
+  "threshold_candidate_count": {
+    "same_b": 46,
+    "cross_b": 161
+  },
+  "candidate_review_coverage": {
+    "same_b": {
+      "ai_reviewed": 196,
+      "retrieved_unreviewed": 2360
+    },
+    "cross_b": {
+      "retrieved_unreviewed": 2600,
+      "ai_reviewed": 170
+    }
+  },
+  "reused_previous_pair_reviews": 35,
+  "pair_review_provenance": {
+    "codex_variant_reading": 540,
+    "codex_pair_reading": 165,
+    "prior_pair_audit": 35
+  },
+  "relation_counts": {
+    "equivalent": 22,
+    "partial_overlap": 186,
+    "different_mechanism": 505,
+    "consecutive_stages": 7,
+    "undetermined": 20
+  },
+  "within_number_relation_counts": {
+    "equivalent": 15,
+    "partial_overlap": 103,
+    "different_mechanism": 400,
+    "undetermined": 20,
+    "consecutive_stages": 2
+  },
+  "hard_negatives": 301,
+  "semantic_families": 21,
+  "cross_B_families": 6,
+  "family_conflicts": 0,
+  "same_P_different_story_B_examples": 1162,
+  "human_review_queue": 102,
+  "human_confirmed": 0
+}

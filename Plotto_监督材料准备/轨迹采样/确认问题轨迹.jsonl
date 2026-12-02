@@ -1,0 +1,42 @@
+{"P": ["476a", "119", "400"], "continuity": "确认直读冲突", "source_row_numbers": [1615], "in_strict_pool": false, "status": "excluded_in_prior_audit"}
+{"P": ["476a", "119", "418"], "continuity": "确认直读冲突", "source_row_numbers": [1616], "in_strict_pool": false, "status": "excluded_in_prior_audit"}
+{"P": ["561", "506a", "496a"], "continuity": "角色代号与正文称谓不一致", "source_row_numbers": [5706], "in_strict_pool": false, "status": "excluded_in_prior_audit"}
+{"P": ["561", "506a", "496b"], "continuity": "角色代号与正文称谓不一致", "source_row_numbers": [5707], "in_strict_pool": false, "status": "excluded_in_prior_audit"}
+{"P": ["561", "506a", "546a"], "continuity": "角色代号与正文称谓不一致", "source_row_numbers": [5709], "in_strict_pool": false, "status": "excluded_in_prior_audit"}
+{"P": ["515", "551", "585a"], "continuity": "确认直读冲突", "source_row_numbers": [6180], "in_strict_pool": false, "status": "excluded_in_prior_audit"}
+{"P": ["553", "585a", "572"], "continuity": "角色代号与正文称谓不一致", "source_row_numbers": [6656], "in_strict_pool": false, "status": "excluded_in_prior_audit"}
+{"P": ["561", "585a", "572"], "continuity": "角色代号与正文称谓不一致", "source_row_numbers": [6660], "in_strict_pool": false, "status": "excluded_in_prior_audit"}
+{"P": ["515", "588", "451"], "continuity": "确认直读冲突", "source_row_numbers": [6710], "in_strict_pool": false, "status": "excluded_in_prior_audit"}
+{"P": ["515", "588", "492b"], "continuity": "确认直读冲突", "source_row_numbers": [6712], "in_strict_pool": false, "status": "excluded_in_prior_audit"}
+{"P": ["515", "588", "503a"], "continuity": "确认直读冲突", "source_row_numbers": [6713], "in_strict_pool": false, "status": "excluded_in_prior_audit"}
+{"P": ["385a", "654", "826"], "continuity": "确认直读冲突", "source_row_numbers": [7564], "in_strict_pool": false, "status": "excluded_in_prior_audit"}
+{"P": ["49", "688", "226"], "continuity": "确认直读冲突", "source_row_numbers": [7910], "in_strict_pool": false, "status": "excluded_in_prior_audit"}
+{"P": ["49", "688", "307"], "continuity": "确认直读冲突", "source_row_numbers": [7912], "in_strict_pool": false, "status": "excluded_in_prior_audit"}
+{"P": ["49", "688", "458b"], "continuity": "确认直读冲突", "source_row_numbers": [7913], "in_strict_pool": false, "status": "excluded_in_prior_audit"}
+{"P": ["60", "738", "880b"], "continuity": "角色代号与正文称谓不一致", "source_row_numbers": [8492], "in_strict_pool": false, "status": "excluded_in_prior_audit"}
+{"P": ["223", "738", "880b"], "continuity": "角色代号与正文称谓不一致", "source_row_numbers": [8496], "in_strict_pool": false, "status": "excluded_in_prior_audit"}
+{"P": ["397", "738", "880b"], "continuity": "角色代号与正文称谓不一致", "source_row_numbers": [8500], "in_strict_pool": false, "status": "excluded_in_prior_audit"}
+{"P": ["435a", "738", "880b"], "continuity": "角色代号与正文称谓不一致", "source_row_numbers": [8504], "in_strict_pool": false, "status": "excluded_in_prior_audit"}
+{"P": ["647", "738", "880b"], "continuity": "角色代号与正文称谓不一致", "source_row_numbers": [8508], "in_strict_pool": false, "status": "excluded_in_prior_audit"}
+{"P": ["665", "738", "880b"], "continuity": "角色代号与正文称谓不一致", "source_row_numbers": [8512], "in_strict_pool": false, "status": "excluded_in_prior_audit"}
+{"P": ["833", "802b", "1154a"], "continuity": "确认直读冲突", "source_row_numbers": [9076], "in_strict_pool": false, "status": "excluded_in_prior_audit"}
+{"P": ["841", "802b", "1154a"], "continuity": "确认直读冲突", "source_row_numbers": [9079], "in_strict_pool": false, "status": "excluded_in_prior_audit"}
+{"P": ["1417", "802b", "1154a"], "continuity": "确认直读冲突", "source_row_numbers": [9082], "in_strict_pool": false, "status": "excluded_in_prior_audit"}
+{"P": ["179a", "875b", "367b"], "continuity": "角色代号与正文称谓不一致", "source_row_numbers": [9862], "in_strict_pool": false, "status": "excluded_in_prior_audit"}
+{"P": ["861", "959", "579b"], "continuity": "角色代号与正文称谓不一致", "source_row_numbers": [10625], "in_strict_pool": false, "status": "excluded_in_prior_audit"}
+{"P": ["954", "959", "579b"], "continuity": "角色代号与正文称谓不一致", "source_row_numbers": [10629], "in_strict_pool": false, "status": "excluded_in_prior_audit"}
+{"P": ["1088", "959", "579b"], "continuity": "角色代号与正文称谓不一致", "source_row_numbers": [10633], "in_strict_pool": false, "status": "excluded_in_prior_audit"}
+{"route_id": "r_a9f40a62d61c9c70e80c", "P": ["499b", "504a", "534"], "source_row_number": 5663, "continuity": "规则与模型筛查未发现明显冲突", "realism": "现有短纲内未筛出明确的现实障碍", "status": "excluded_after_close_reading", "reason_zh": "499b 只交换人物代号，仍称 A 是妻子，核心又把 A 写成丈夫。"}
+{"route_id": "r_d0f893ddad1402931971", "P": ["499b", "504a", "546a"], "source_row_number": 5664, "continuity": "规则与模型筛查未发现明显冲突", "realism": "现有短纲内未筛出明确的现实障碍", "status": "excluded_after_close_reading", "reason_zh": "499b 只交换人物代号，仍称 A 是妻子，核心又把 A 写成丈夫。"}
+{"route_id": "r_c8cdb5f1031b497384cc", "P": ["499b", "504a", "884b"], "source_row_number": 5665, "continuity": "规则与模型筛查未发现明显冲突", "realism": "现有短纲内未筛出明确的现实障碍", "status": "excluded_after_close_reading", "reason_zh": "499b 只交换人物代号，仍称 A 是妻子，核心又把 A 写成丈夫。"}
+{"route_id": "r_91c740da6b93ffc69d6f", "P": ["824", "943b", "136"], "source_row_number": 10475, "continuity": "规则与模型筛查未发现明显冲突", "realism": "现有短纲内未筛出明确的现实障碍", "status": "excluded_after_close_reading", "reason_zh": "囚犯 A 已死，末段再要求活着的 A 在两个选项中行动。"}
+{"route_id": "r_d68c3058e30cdca2289a", "P": ["987", "943b", "136"], "source_row_number": 10477, "continuity": "规则与模型筛查未发现明显冲突", "realism": "现有短纲内未筛出明确的现实障碍", "status": "excluded_after_close_reading", "reason_zh": "囚犯 A 已死，末段再要求活着的 A 在两个选项中行动。"}
+{"route_id": "r_7c716c29409b9388c36b", "P": ["1014", "943b", "136"], "source_row_number": 10479, "continuity": "规则与模型筛查未发现明显冲突", "realism": "现有短纲内未筛出明确的现实障碍", "status": "excluded_after_close_reading", "reason_zh": "囚犯 A 已死，末段再要求活着的 A 在两个选项中行动。"}
+{"route_id": "r_8843e057c2656892de58", "P": ["1022", "943b", "136"], "source_row_number": 10481, "continuity": "规则与模型筛查未发现明显冲突", "realism": "现有短纲内未筛出明确的现实障碍", "status": "excluded_after_close_reading", "reason_zh": "囚犯 A 已死，末段再要求活着的 A 在两个选项中行动。"}
+{"route_id": "r_40ae4c49dfee5edbd49a", "P": ["70", "1020", "576b"], "source_row_number": 11118, "continuity": "规则与模型筛查未发现明显冲突", "realism": "现有短纲内未筛出明确的现实障碍", "status": "excluded_after_close_reading", "reason_zh": "先写 A 得知 B 已死，末段却要求活着的 B 在 A 死后行动。"}
+{"route_id": "r_ec6e1228ca7eb2520d8d", "P": ["445b", "1020", "576b"], "source_row_number": 11120, "continuity": "规则与模型筛查未发现明显冲突", "realism": "现有短纲内未筛出明确的现实障碍", "status": "excluded_after_close_reading", "reason_zh": "先写 A 得知 B 已死，末段却要求活着的 B 在 A 死后行动。"}
+{"route_id": "r_29521e4c0f0976b87e1e", "P": ["1075a", "1020", "576b"], "source_row_number": 11122, "continuity": "规则与模型筛查未发现明显冲突", "realism": "现有短纲内未筛出明确的现实障碍", "status": "excluded_after_close_reading", "reason_zh": "先写 A 得知 B 已死，末段却要求活着的 B 在 A 死后行动。"}
+{"route_id": "r_d6cd1e5d10a6d233f569", "P": ["1075b", "1020", "576b"], "source_row_number": 11124, "continuity": "规则与模型筛查未发现明显冲突", "realism": "现有短纲内未筛出明确的现实障碍", "status": "excluded_after_close_reading", "reason_zh": "先写 A 得知 B 已死，末段却要求活着的 B 在 A 死后行动。"}
+{"route_id": "r_d8ffa5295b086a40c0fb", "P": ["1125b", "1020", "576b"], "source_row_number": 11126, "continuity": "规则与模型筛查未发现明显冲突", "realism": "现有短纲内未筛出明确的现实障碍", "status": "excluded_after_close_reading", "reason_zh": "先写 A 得知 B 已死，末段却要求活着的 B 在 A 死后行动。"}
+{"route_id": "r_9d1c10f60c72efa5d63f", "P": ["117", "1242b", "1462"], "source_row_number": 12962, "continuity": "规则与模型筛查未发现明显冲突", "realism": "关键条件依赖时代、法域或医学背景", "status": "excluded_after_close_reading", "reason_zh": "B 去世后才遗赠财产，末段又由同一 B 得知实情并纠正错误。"}
+{"route_id": "r_fe7f620c3e57289abffb", "P": ["118", "1242b", "1462"], "source_row_number": 12964, "continuity": "规则与模型筛查未发现明显冲突", "realism": "关键条件依赖时代、法域或医学背景", "status": "excluded_after_close_reading", "reason_zh": "B 去世后才遗赠财产，末段又由同一 B 得知实情并纠正错误。"}

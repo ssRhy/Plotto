@@ -1,0 +1,172 @@
+{
+  "chain": [
+    "548a",
+    "550",
+    "571"
+  ],
+  "records": [
+    {
+      "row_number": 6168,
+      "B": 12,
+      "C": [
+        13
+      ],
+      "stages": [
+        {
+          "P": "548a",
+          "source": 6484,
+          "ref": "548a",
+          "ref_group": "548a",
+          "ref_line": 6503,
+          "en": "A, married to B, suffers a memory lapse and marries B-3 · A, husband of B, suffers an attack of amnesia and marries B-3; his memory returns, and he forgets B-3 and goes back to B",
+          "zh": "A 已和 B 结婚，却在失忆之际又同 B-3 成婚 · B 的丈夫 A 因失忆而与 B-3 结婚。恢复记忆后，他忘掉 B-3，回到了 B 身边。",
+          "reviewed": true
+        },
+        {
+          "P": "550",
+          "source": 6503,
+          "en": "A, married to B, after a long, mysterious absence returns to find B married to A-3",
+          "zh": "A 和 B 已婚。A 神秘失踪了很久，回来时发现 B 已经嫁给 A-3。",
+          "reviewed": true
+        },
+        {
+          "P": "571",
+          "source": 6736,
+          "ref": "571",
+          "ref_group": "571",
+          "ref_line": 6505,
+          "en": "A, mysteriously missing, returns to his home and his wife, B, in a dazed condition, unable to give any explanations",
+          "zh": "神秘失踪的 A 回到了妻子 B 身边。A 神志恍惚，无法解释发生了什么。",
+          "reviewed": true
+        }
+      ],
+      "outline": {
+        "title": "双重婚约",
+        "target_C": 13,
+        "adaptation_constraints": [
+          "在前置或核心情节交代原书证据中的已婚人物、其配偶及婚姻状态。原书证据：A, married；A, married",
+          "写清谁违背了什么感情承诺、这一事实如何被发现或造成厄运。",
+          "结尾写清已经知道了什么，以及哪一件关键事实到最后仍无法证实或解释。",
+          "采用原书选段和换角关系；如需补足前因后果，以简短、明确的事件承接，注明依据。"
+        ],
+        "masterplot": {
+          "A": {
+            "clause": 2,
+            "label": "已婚的人",
+            "summary": "周砚与沈岚已是夫妻。周砚在外地遭遇事故后失忆，被林小满收留并与之成婚；记忆恢复后，他忘掉了林小满，只记得妻子沈岚，于是踏上归途。"
+          },
+          "B": {
+            "clause": 12,
+            "label": "因感情中的不忠而陷入厄运",
+            "summary": "周砚与沈岚已是夫妻。周砚在外地遭遇事故后失忆，被林小满收留并与之成婚；记忆恢复后，他忘掉了林小满，只记得妻子沈岚，于是踏上归途。\n\n周砚在长期失踪后归家，发现沈岚已改嫁顾承；原来沈岚在周砚失踪期间与顾承相恋并成婚，违背了与周砚的婚姻承诺。周砚亲眼撞破此事，厄运由此爆发。\n\n周砚神志恍惚地回到他仍视作妻子的沈岚身边，面对追问只能反复说记不清，无法解释自己失忆、与林小满成婚及失踪的经过。人们已经知道他曾失忆重婚，也知道沈岚已改嫁顾承；但他最初为何失忆、失踪期间是否还有隐情，到最后仍无法证实或解释。",
+            "stages": [
+              {
+                "P": "548a",
+                "role": "前置情节"
+              },
+              {
+                "P": "550",
+                "role": "核心情节"
+              },
+              {
+                "P": "571",
+                "role": "后续情节"
+              }
+            ]
+          },
+          "C": {
+            "clause": 13,
+            "label": "最终面对无法解释的谜团",
+            "summary": "周砚神志恍惚地回到他仍视作妻子的沈岚身边，面对追问只能反复说记不清，无法解释自己失忆、与林小满成婚及失踪的经过。人们已经知道他曾失忆重婚，也知道沈岚已改嫁顾承；但他最初为何失忆、失踪期间是否还有隐情，到最后仍无法证实或解释。"
+          }
+        },
+        "characters": [
+          {
+            "symbols": [
+              "A"
+            ],
+            "name": "周砚",
+            "role": "沈岚的丈夫；失忆后与林小满成婚，恢复记忆后归家寻找沈岚"
+          },
+          {
+            "symbols": [
+              "B"
+            ],
+            "name": "沈岚",
+            "role": "周砚的妻子；周砚失踪期间与顾承相恋并改嫁"
+          },
+          {
+            "symbols": [
+              "B-3"
+            ],
+            "name": "林小满",
+            "role": "周砚失忆期间收留他并与之成婚的女人"
+          },
+          {
+            "symbols": [
+              "A-3"
+            ],
+            "name": "顾承",
+            "role": "沈岚在周砚失踪后改嫁的丈夫"
+          }
+        ],
+        "paragraphs": [
+          {
+            "function": "交代已婚与失忆重婚",
+            "text": "周砚与沈岚已是夫妻。周砚在外地遭遇事故后失忆，被林小满收留并与之成婚；记忆恢复后，他忘掉了林小满，只记得妻子沈岚，于是踏上归途。",
+            "basis": [
+              "情节落实"
+            ],
+            "abc": [
+              "A2"
+            ],
+            "P": "548a",
+            "paragraph_id": "R6168-D01"
+          },
+          {
+            "function": "发现妻子改嫁与不忠",
+            "text": "周砚在长期失踪后归家，发现沈岚已改嫁顾承；原来沈岚在周砚失踪期间与顾承相恋并成婚，违背了与周砚的婚姻承诺。周砚亲眼撞破此事，厄运由此爆发。",
+            "basis": [
+              "情节落实",
+              "衔接补写"
+            ],
+            "abc": [
+              "B12"
+            ],
+            "P": "550",
+            "paragraph_id": "R6168-D02"
+          },
+          {
+            "function": "面对无法解释的谜团",
+            "text": "周砚神志恍惚地回到他仍视作妻子的沈岚身边，面对追问只能反复说记不清，无法解释自己失忆、与林小满成婚及失踪的经过。人们已经知道他曾失忆重婚，也知道沈岚已改嫁顾承；但他最初为何失忆、失踪期间是否还有隐情，到最后仍无法证实或解释。",
+            "basis": [
+              "情节落实",
+              "C13结局补写"
+            ],
+            "abc": [
+              "C13"
+            ],
+            "P": "571",
+            "paragraph_id": "R6168-D03"
+          }
+        ]
+      }
+    }
+  ],
+  "generation": {
+    "model": "deepseek-flash",
+    "response_id": "9cafabb3-e651-49a2-8fd5-35cf808bf70d",
+    "status": "completed",
+    "usage": {
+      "input_tokens": 2297,
+      "input_tokens_details": {
+        "cached_tokens": 384
+      },
+      "output_tokens": 7974,
+      "output_tokens_details": {
+        "reasoning_tokens": 7552
+      },
+      "total_tokens": 10271
+    }
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "endpoint": "https://api.deepseek.com/responses",
+  "method": "POST",
+  "request": {
+    "model": "deepseek-flash",
+    "reasoning": {
+      "effort": "high"
+    },
+    "temperature": 0.7,
+    "max_output_tokens": 32768,
+    "stream": false,
+    "instructions": "写一篇读者可以直接阅读的中文短篇。写作设置决定叙述口吻，大纲约束事件、因果和结局。",
+    "text": {
+      "format": {
+        "type": "json_schema",
+        "name": "plotto_story",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "paragraphs": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "outline_paragraph_id": {
+                    "type": "string",
+                    "enum": [
+                      "R5923-D01",
+                      "R5923-D02",
+                      "R5923-D03"
+                    ]
+                  },
+                  "text": {
+                    "type": "string"
+                  },
+                  "abc_evidence": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "label": {
+                          "type": "string",
+                          "enum": [
+                            "A2",
+                            "B41",
+                            "C4"
+                          ]
+                        },
+                        "quote": {
+                          "type": "string"
+                        },
+                        "evidence_type": {
+                          "type": "string",
+                          "enum": [
+                            "direct",
+                            "contextual"
+                          ]
+                        }
+                      },
+                      "required": [
+                        "label",
+                        "quote",
+                        "evidence_type"
+                      ],
+                      "additionalProperties": false
+                    }
+                  },
+                  "mentions": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "symbol": {
+                          "type": "string",
+                          "enum": [
+                            "A",
+                            "B"
+                          ]
+                        },
+                        "text": {
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "symbol",
+                        "text"
+                      ],
+                      "additionalProperties": false
+                    }
+                  }
+                },
+                "required": [
+                  "outline_paragraph_id",
+                  "text",
+                  "abc_evidence",
+                  "mentions"
+                ],
+                "additionalProperties": false
+              }
+            }
+          },
+          "required": [
+            "paragraphs"
+          ],
+          "additionalProperties": false
+        }
+      }
+    }
+  },
+  "prompt_file": "R5923_正文提示词.txt",
+  "outline_file": "/Users/hy/Desktop/plotto/Plotto_监督材料准备/B1-C1/正式批次/生成/A2-B41-C4/R5923/R5923_大纲.json",
+  "writing_settings": {
+    "style": "清楚自然的中文中短篇小说。叙述口吻符合主角的身份和处境。",
+    "point_of_view": "第一人称限知。由主角用「我」讲述亲历的事。",
+    "detail_rules": "关键选择、发现和后果写成具体场景。过渡随情节需要简写。"
+  },
+  "outline_sha256": "f1cedbc2821467a46c5f1a8968e1e1f000d1ab86d887ea20b744ab705d07a083",
+  "response": {
+    "model": "deepseek-flash",
+    "response_id": "8d34f021-ba32-4791-8beb-a030a2e18209",
+    "status": "completed",
+    "usage": {
+      "input_tokens": 2827,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 11877,
+      "output_tokens_details": {
+        "reasoning_tokens": 10092
+      },
+      "total_tokens": 14704
+    }
+  }
+}

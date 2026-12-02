@@ -1,0 +1,165 @@
+{
+  "chain": [
+    "491b",
+    "462",
+    "492b"
+  ],
+  "records": [
+    {
+      "row_number": 5271,
+      "B": 13,
+      "C": [
+        4
+      ],
+      "stages": [
+        {
+          "P": "491b",
+          "source": 5926,
+          "ref": "491b",
+          "ref_group": "491b",
+          "ref_line": 5656,
+          "en": "B, wife of A, insists on living beyond her husband’s means · B, through fooiish extravagance, brings A close to ruin",
+          "zh": "B， A 的妻子，坚持入不敷出 · B，愚蠢的奢侈，使 A 濒临破产。",
+          "reviewed": true
+        },
+        {
+          "P": "462",
+          "source": 5656,
+          "en": "A is unhappy with his wife, B · A seeks with firmness to achieve cherished ambitions",
+          "zh": "A 与妻子 B 的婚姻并不幸福 · A 坚定追求，实现夙愿。",
+          "reviewed": true
+        },
+        {
+          "P": "492b",
+          "source": 5939,
+          "ref": "492b",
+          "ref_group": "492b",
+          "ref_line": 5658,
+          "en": "B’s husband, A, is a poor man · B loves jewels and fine clothes which her husband, A, is unable to give her · B is persuaded to accept a valuable piece of jewelry from an old admirer, A-3 · B tells A, her husband, that a valuable piece of jewelry, given her by A-3, is set with imitation stones and that she bought it for herself",
+          "zh": "B 的丈夫 A 是个穷人 · B 喜爱珠宝和漂亮衣服，丈夫 A 却买不起 · 一位旧日的爱慕者 A-3 说服 B 收下一件贵重珠宝 · B 对丈夫 A 谎称，这件 A-3 送的珠宝镶的都是仿宝石，是她自己买的。",
+          "reviewed": true
+        }
+      ],
+      "outline": {
+        "title": "假钻",
+        "target_C": 4,
+        "adaptation_constraints": [
+          "在前置或核心情节交代原书证据中的已婚人物、其配偶及婚姻状态。原书证据：A is unhappy with his wife",
+          "写清谁在用什么计谋摆脱哪种厄运，并交代计谋如何改变局势。",
+          "结尾写清源于该行动的灾难怎样实际发生，以及它落在谁身上。",
+          "采用原书选段和换角关系；如需补足前因后果，以简短、明确的事件承接，注明依据。"
+        ],
+        "masterplot": {
+          "A": {
+            "clause": 2,
+            "label": "已婚的人",
+            "summary": "苏曼卿讲体面、爱排场，珠宝衣裳一样不肯省，家中开销远超丈夫陈志远的进项；她的奢侈使陈志远的积蓄与信用一点点见底，已近破产。"
+          },
+          "B": {
+            "clause": 13,
+            "label": "试图用计谋摆脱厄运",
+            "summary": "苏曼卿讲体面、爱排场，珠宝衣裳一样不肯省，家中开销远超丈夫陈志远的进项；她的奢侈使陈志远的积蓄与信用一点点见底，已近破产。\n\n陈志远对这段婚姻苦闷不满，却不甘心就此垮掉：他隐下亏空，仍以体面人家的门面四处奔走，谋求吃下一笔纱厂生意，想借新债一举翻身。这层遮掩把全家的信用都押了上去，局势反而更紧。\n\n何维桢劝苏曼卿收下一条价值不菲的钻石项链，苏曼卿却对丈夫谎称那是她自己买的仿宝石饰品。陈志远信以为真，为周转债务把项链抵给钱庄；朝奉验出是真钻并追查来历，何维桢与苏曼卿的私相授受当众揭穿，陈志远名誉扫地、生意告吹，人也因押假当而被控诈骗，家业彻底败落。",
+            "stages": [
+              {
+                "P": "491b",
+                "role": "前置情节"
+              },
+              {
+                "P": "462",
+                "role": "核心情节"
+              },
+              {
+                "P": "492b",
+                "role": "后续情节"
+              }
+            ]
+          },
+          "C": {
+            "clause": 4,
+            "label": "采取使自己或相关人物走向灾难的行动",
+            "summary": "何维桢劝苏曼卿收下一条价值不菲的钻石项链，苏曼卿却对丈夫谎称那是她自己买的仿宝石饰品。陈志远信以为真，为周转债务把项链抵给钱庄；朝奉验出是真钻并追查来历，何维桢与苏曼卿的私相授受当众揭穿，陈志远名誉扫地、生意告吹，人也因押假当而被控诈骗，家业彻底败落。"
+          }
+        },
+        "characters": [
+          {
+            "symbols": [
+              "A"
+            ],
+            "name": "陈志远",
+            "role": "沪上小商户之子，已婚；家道被妻子的排场拖到破产边缘，仍想借一笔纱厂生意翻身"
+          },
+          {
+            "symbols": [
+              "B"
+            ],
+            "name": "苏曼卿",
+            "role": "陈志远的妻子，爱珠宝与漂亮衣裳，讲究排场，入不敷出"
+          },
+          {
+            "symbols": [
+              "A-3"
+            ],
+            "name": "何维桢",
+            "role": "苏曼卿旧日的爱慕者，有钱的洋行买办，赠她贵重项链"
+          }
+        ],
+        "paragraphs": [
+          {
+            "function": "交代处境与危机",
+            "text": "苏曼卿讲体面、爱排场，珠宝衣裳一样不肯省，家中开销远超丈夫陈志远的进项；她的奢侈使陈志远的积蓄与信用一点点见底，已近破产。",
+            "basis": [
+              "情节落实"
+            ],
+            "abc": [
+              "A2"
+            ],
+            "P": "491b",
+            "paragraph_id": "R5271-D01"
+          },
+          {
+            "function": "立下解困之计",
+            "text": "陈志远对这段婚姻苦闷不满，却不甘心就此垮掉：他隐下亏空，仍以体面人家的门面四处奔走，谋求吃下一笔纱厂生意，想借新债一举翻身。这层遮掩把全家的信用都押了上去，局势反而更紧。",
+            "basis": [
+              "情节落实",
+              "衔接补写"
+            ],
+            "abc": [
+              "B13"
+            ],
+            "P": "462",
+            "paragraph_id": "R5271-D02"
+          },
+          {
+            "function": "谎言与灾祸落地",
+            "text": "何维桢劝苏曼卿收下一条价值不菲的钻石项链，苏曼卿却对丈夫谎称那是她自己买的仿宝石饰品。陈志远信以为真，为周转债务把项链抵给钱庄；朝奉验出是真钻并追查来历，何维桢与苏曼卿的私相授受当众揭穿，陈志远名誉扫地、生意告吹，人也因押假当而被控诈骗，家业彻底败落。",
+            "basis": [
+              "情节落实",
+              "C4结局补写"
+            ],
+            "abc": [
+              "C4"
+            ],
+            "P": "492b",
+            "paragraph_id": "R5271-D03"
+          }
+        ]
+      }
+    }
+  ],
+  "generation": {
+    "model": "deepseek-flash",
+    "response_id": "88c753d4-e3d9-427a-a2d8-a96180a81364",
+    "status": "completed",
+    "usage": {
+      "input_tokens": 2317,
+      "input_tokens_details": {
+        "cached_tokens": 384
+      },
+      "output_tokens": 1747,
+      "output_tokens_details": {
+        "reasoning_tokens": 1307
+      },
+      "total_tokens": 4064
+    }
+  }
+}

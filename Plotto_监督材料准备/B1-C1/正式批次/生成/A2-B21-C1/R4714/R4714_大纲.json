@@ -1,0 +1,177 @@
+{
+  "chain": [
+    "365c",
+    "415",
+    "481"
+  ],
+  "records": [
+    {
+      "row_number": 4714,
+      "B": 21,
+      "C": [
+        1
+      ],
+      "stages": [
+        {
+          "P": "365c",
+          "source": 4752,
+          "ref": "365b, c ch BX to B",
+          "ref_group": "365b, c ch BX to B",
+          "ref_line": 5215,
+          "operations": [
+            {
+              "type": "change",
+              "changes": [
+                {
+                  "from": "BX",
+                  "to": "B",
+                  "last": false
+                }
+              ]
+            }
+          ],
+          "en": "A is married to an unknown woman, B, by an insane clergyman, A-8, at the point of a gun",
+          "zh": "精神失常的牧师 A-8 用枪逼 A 与素不相识的女子 B 成婚。",
+          "reviewed": true
+        },
+        {
+          "P": "415",
+          "source": 5215,
+          "en": "B learns that her supposed legal marriage to A was a farce · B is abandoned by A and left penniless and alone",
+          "zh": "B 得知，自己原以为与 A 缔结的合法婚姻其实是一场闹剧 · A 抛下了 B，留下她孤身一人，身无分文。",
+          "reviewed": true
+        },
+        {
+          "P": "481",
+          "source": 5810,
+          "ref": "481",
+          "ref_group": "481",
+          "ref_line": 5218,
+          "en": "B is abandoned by A, her husband by a secret marriage · B is unable to prove her secret marriage to A; the marriage records disappear and the priest who performed the ceremony dies",
+          "zh": "和 A 秘密结婚的 B 遭丈夫 A 抛弃 · 结婚记录不见了，主持婚礼的牧师也去世了，B 无法证明她和 A 的秘密婚姻。",
+          "reviewed": true
+        }
+      ],
+      "outline": {
+        "title": "枪口下的婚书",
+        "target_C": 1,
+        "adaptation_constraints": [
+          "在前置或核心情节交代原书证据中的已婚人物、其配偶及婚姻状态。原书证据：A is married to",
+          "写清谁基于什么线索误判了什么，及这个判断怎样推动了造成厄运的行动。",
+          "结尾写清因该行动而已经付出的具体、严重代价。",
+          "采用原书选段和换角关系；如需补足前因后果，以简短、明确的事件承接，注明依据。"
+        ],
+        "masterplot": {
+          "A": {
+            "clause": 2,
+            "label": "已婚的人",
+            "summary": "已有妻室的绸布商人陈砚舟途经青石镇，被精神失常的牧师韩德禄持枪逼进教堂，与素不相识的苏念卿拜堂成婚，由韩德禄当场写下婚书盖章为证。"
+          },
+          "B": {
+            "clause": 21,
+            "label": "因判断错误而陷入厄运",
+            "summary": "已有妻室的绸布商人陈砚舟途经青石镇，被精神失常的牧师韩德禄持枪逼进教堂，与素不相识的苏念卿拜堂成婚，由韩德禄当场写下婚书盖章为证。\n\n苏念卿见韩德禄在婚书上盖章、当众诵经，便认定自己已是陈砚舟的合法妻子，随他离开小镇投奔亲友。陈砚舟却在半路丢下几枚银元，说这桩婚事只是一场闹剧，独自搭车走了，撇下她孤身一人、身无分文地困在陌生的码头。\n\n苏念卿返回教堂取证，却发现婚礼记录簿已被撕去失踪，韩德禄也已在街头枪战中死去，无人能证明这桩秘密婚姻；陈家反把她当作冒认的骗子赶出门去。她因这场枪口下的婚礼丢了教席、花光积蓄，被乡邻指为疯妇，最终病倒在城郊的破庙里，名分、生计与健康一并赔尽。",
+            "stages": [
+              {
+                "P": "365c",
+                "role": "前置情节"
+              },
+              {
+                "P": "415",
+                "role": "核心情节"
+              },
+              {
+                "P": "481",
+                "role": "后续情节"
+              }
+            ]
+          },
+          "C": {
+            "clause": 1,
+            "label": "在一项不幸的事业中付出惨重代价",
+            "summary": "苏念卿返回教堂取证，却发现婚礼记录簿已被撕去失踪，韩德禄也已在街头枪战中死去，无人能证明这桩秘密婚姻；陈家反把她当作冒认的骗子赶出门去。她因这场枪口下的婚礼丢了教席、花光积蓄，被乡邻指为疯妇，最终病倒在城郊的破庙里，名分、生计与健康一并赔尽。"
+          }
+        },
+        "characters": [
+          {
+            "symbols": [
+              "A"
+            ],
+            "name": "陈砚舟",
+            "role": "主人公，原籍青石镇、在外经营绸布庄的商人，家中已有妻室；被人持枪逼婚，事后抛下女方独自离开"
+          },
+          {
+            "symbols": [
+              "A-8"
+            ],
+            "name": "韩德禄",
+            "role": "精神失常的牧师，持枪逼迫陈砚舟与苏念卿拜堂，写下婚书，后死于街头枪战"
+          },
+          {
+            "symbols": [
+              "B"
+            ],
+            "name": "苏念卿",
+            "role": "外乡女子，在镇上小学任教，被持枪的韩德禄逼与陌生男子陈砚舟成婚，误信婚姻合法，后被丈夫遗弃"
+          }
+        ],
+        "paragraphs": [
+          {
+            "function": "交代初始处境：枪口下的荒唐成婚",
+            "text": "已有妻室的绸布商人陈砚舟途经青石镇，被精神失常的牧师韩德禄持枪逼进教堂，与素不相识的苏念卿拜堂成婚，由韩德禄当场写下婚书盖章为证。",
+            "basis": [
+              "情节落实",
+              "衔接补写"
+            ],
+            "abc": [
+              "A2"
+            ],
+            "P": "365c",
+            "paragraph_id": "R4714-D01"
+          },
+          {
+            "function": "核心冲突：误信婚姻合法而被抛弃",
+            "text": "苏念卿见韩德禄在婚书上盖章、当众诵经，便认定自己已是陈砚舟的合法妻子，随他离开小镇投奔亲友。陈砚舟却在半路丢下几枚银元，说这桩婚事只是一场闹剧，独自搭车走了，撇下她孤身一人、身无分文地困在陌生的码头。",
+            "basis": [
+              "情节落实"
+            ],
+            "abc": [
+              "B21"
+            ],
+            "P": "415",
+            "paragraph_id": "R4714-D02"
+          },
+          {
+            "function": "代价最终落实：无法证明婚姻，生计与健康尽失",
+            "text": "苏念卿返回教堂取证，却发现婚礼记录簿已被撕去失踪，韩德禄也已在街头枪战中死去，无人能证明这桩秘密婚姻；陈家反把她当作冒认的骗子赶出门去。她因这场枪口下的婚礼丢了教席、花光积蓄，被乡邻指为疯妇，最终病倒在城郊的破庙里，名分、生计与健康一并赔尽。",
+            "basis": [
+              "情节落实",
+              "C1代价补写"
+            ],
+            "abc": [
+              "C1"
+            ],
+            "P": "481",
+            "paragraph_id": "R4714-D03"
+          }
+        ]
+      }
+    }
+  ],
+  "generation": {
+    "model": "deepseek-flash",
+    "response_id": "1ac54e88-77c0-4770-9945-0c0880f3b8dd",
+    "status": "completed",
+    "usage": {
+      "input_tokens": 2310,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 1776,
+      "output_tokens_details": {
+        "reasoning_tokens": 1248
+      },
+      "total_tokens": 4086
+    }
+  }
+}

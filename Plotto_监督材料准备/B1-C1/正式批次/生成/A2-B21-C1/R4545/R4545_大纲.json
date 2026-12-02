@@ -1,0 +1,166 @@
+{
+  "chain": [
+    "370",
+    "398b",
+    "397"
+  ],
+  "records": [
+    {
+      "row_number": 4545,
+      "B": 21,
+      "C": [
+        1,
+        4
+      ],
+      "stages": [
+        {
+          "P": "370",
+          "source": 4831,
+          "ref": "370",
+          "ref_group": "370",
+          "ref_line": 5079,
+          "en": "A, husband of B, loves B devotedly, but he is so constituted that he never shows his true feelings and often masks them with something that suggests their exact opposite · B mourns over the mistaken belief that she has lost A’s love",
+          "zh": "丈夫 A 深爱 B，性情却让他从不表露真心，经常用看起来完全相反的态度来掩饰 · B 误以为 A 已经不爱自己了，为此十分哀伤。",
+          "reviewed": true
+        },
+        {
+          "P": "398b",
+          "source": 5079,
+          "en": "B fancies herself neglected by her husband, A · B, in order to win back her husband, A’s, love by arousing his jealousy, flirts with A-3",
+          "zh": "B 以为丈夫 A 冷落了自己 · B，为了通过引起丈夫 A 的嫉妒来赢回他的爱，与 A-3 调情。",
+          "reviewed": true
+        },
+        {
+          "P": "397",
+          "source": 5065,
+          "ref": "397",
+          "ref_group": "397",
+          "ref_line": 5082,
+          "en": "B, married to A, has a flirtation with A-3, unmarried · Married B is away with unmarried A-3 when A-3 suddenly dies",
+          "zh": "B，与 A 结婚，与 A-3 调情，未婚 · 已婚的 B 和未婚的 A-3 一起外出时，A-3 突然死去。",
+          "reviewed": true
+        }
+      ],
+      "outline": {
+        "title": "误以薄情换深情",
+        "target_C": 1,
+        "adaptation_constraints": [
+          "在前置或核心情节交代原书证据中的已婚人物、其配偶及婚姻状态。原书证据：A, husband of",
+          "写清谁基于什么线索误判了什么，及这个判断怎样推动了造成厄运的行动。",
+          "结尾写清因该行动而已经付出的具体、严重代价。",
+          "采用原书选段和换角关系；如需补足前因后果，以简短、明确的事件承接，注明依据。"
+        ],
+        "masterplot": {
+          "A": {
+            "clause": 2,
+            "label": "已婚的人",
+            "summary": "顾时宴是沈曼青的丈夫，他深爱妻子，性情却使他从不吐露真心，凡有关切都用冷言冷面遮过去。沈曼青只看到这些相反的脸色，认定丈夫早已不爱自己，独自为此哀伤。"
+          },
+          "B": {
+            "clause": 21,
+            "label": "因判断错误而陷入厄运",
+            "summary": "顾时宴是沈曼青的丈夫，他深爱妻子，性情却使他从不吐露真心，凡有关切都用冷言冷面遮过去。沈曼青只看到这些相反的脸色，认定丈夫早已不爱自己，独自为此哀伤。\n\n沈曼青确信自己被丈夫冷落，为借嫉妒唤回顾时宴的爱，她开始与未婚青年陆景澄来往调笑。顾时宴撞见后脸色更冷，她便更相信这份爱已经失去，与陆景澄越发亲近。\n\n已婚的沈曼青随陆景澄一同外出，途中陆景澄猝然死去，两人的私情当场暴露，陆家将她告上法庭；顾时宴与她离了婚，她从此身败名裂、无家可归。",
+            "stages": [
+              {
+                "P": "370",
+                "role": "前置情节"
+              },
+              {
+                "P": "398b",
+                "role": "核心情节"
+              },
+              {
+                "P": "397",
+                "role": "后续情节"
+              }
+            ]
+          },
+          "C": {
+            "clause": 1,
+            "label": "在一项不幸的事业中付出惨重代价",
+            "summary": "已婚的沈曼青随陆景澄一同外出，途中陆景澄猝然死去，两人的私情当场暴露，陆家将她告上法庭；顾时宴与她离了婚，她从此身败名裂、无家可归。"
+          }
+        },
+        "characters": [
+          {
+            "symbols": [
+              "A"
+            ],
+            "name": "顾时宴",
+            "role": "沈曼青的丈夫，深爱妻子却从不表露，习惯以冷语冷面掩饰真心，他的性情是这场误会的源头"
+          },
+          {
+            "symbols": [
+              "B"
+            ],
+            "name": "沈曼青",
+            "role": "顾时宴的妻子，误以为丈夫已不爱自己，为激起丈夫嫉妒而与未婚青年陆景澄来往"
+          },
+          {
+            "symbols": [
+              "A-3"
+            ],
+            "name": "陆景澄",
+            "role": "未婚青年，沈曼青的调情对象，与她外出时突然身亡，使这段私情被公之于众"
+          }
+        ],
+        "paragraphs": [
+          {
+            "function": "交代婚姻关系和误会的起点",
+            "text": "顾时宴是沈曼青的丈夫，他深爱妻子，性情却使他从不吐露真心，凡有关切都用冷言冷面遮过去。沈曼青只看到这些相反的脸色，认定丈夫早已不爱自己，独自为此哀伤。",
+            "basis": [
+              "情节落实"
+            ],
+            "abc": [
+              "A2"
+            ],
+            "P": "370",
+            "paragraph_id": "R4545-D01"
+          },
+          {
+            "function": "由误判引出冒险行动",
+            "text": "沈曼青确信自己被丈夫冷落，为借嫉妒唤回顾时宴的爱，她开始与未婚青年陆景澄来往调笑。顾时宴撞见后脸色更冷，她便更相信这份爱已经失去，与陆景澄越发亲近。",
+            "basis": [
+              "情节落实",
+              "衔接补写"
+            ],
+            "abc": [
+              "B21"
+            ],
+            "P": "398b",
+            "paragraph_id": "R4545-D02"
+          },
+          {
+            "function": "私情败露，代价落实",
+            "text": "已婚的沈曼青随陆景澄一同外出，途中陆景澄猝然死去，两人的私情当场暴露，陆家将她告上法庭；顾时宴与她离了婚，她从此身败名裂、无家可归。",
+            "basis": [
+              "情节落实",
+              "C1代价补写"
+            ],
+            "abc": [
+              "C1"
+            ],
+            "P": "397",
+            "paragraph_id": "R4545-D03"
+          }
+        ]
+      }
+    }
+  ],
+  "generation": {
+    "model": "deepseek-flash",
+    "response_id": "e0286d83-0fd3-4e76-8475-73f4e521ab7f",
+    "status": "completed",
+    "usage": {
+      "input_tokens": 2298,
+      "input_tokens_details": {
+        "cached_tokens": 384
+      },
+      "output_tokens": 1153,
+      "output_tokens_details": {
+        "reasoning_tokens": 714
+      },
+      "total_tokens": 3451
+    }
+  }
+}

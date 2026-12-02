@@ -1,0 +1,166 @@
+{
+  "chain": [
+    "522",
+    "628",
+    "699b"
+  ],
+  "records": [
+    {
+      "row_number": 7286,
+      "B": 21,
+      "C": [
+        2
+      ],
+      "stages": [
+        {
+          "P": "522",
+          "source": 6232,
+          "ref": "522",
+          "ref_group": "522",
+          "ref_line": 7279,
+          "en": "A is unable to find a job and support his wife, B · A and his wife, B, find themselves face to face with starvation",
+          "zh": "A 无法找到工作并养活他的妻子 B · A 和他的妻子 B 发现自己面临着饥饿。",
+          "reviewed": true
+        },
+        {
+          "P": "628",
+          "source": 7279,
+          "en": "A, in need of money to finance an enterprise, holds up a stage · A, robbing a stage, discovers that B, who knows and recognizes him, is one of the passengers",
+          "zh": "A 为一项计划筹钱，拦路抢劫一辆驿车 · A 在抢劫驿车时发现，乘客中有认识并认出了他的 B。",
+          "reviewed": true
+        },
+        {
+          "P": "699b",
+          "source": 7914,
+          "ref": "699a, b",
+          "ref_group": "699a, b",
+          "ref_line": 7282,
+          "en": "A, driven to bay by pursuers, takes refuge in an old house · A is rescued from pursuers, A-6, A-6, when the old house in which he has taken refuge is blown away by a tornado",
+          "zh": "追赶者把 A 逼得无路可走，A 只好躲进一栋老房子 · 龙卷风卷走了 A 藏身的旧房子，A 因此摆脱追捕。追赶者在原文中都写作 A-6。",
+          "reviewed": true
+        }
+      ],
+      "outline": {
+        "title": "驿车劫",
+        "target_C": 2,
+        "adaptation_constraints": [
+          "在前置或核心情节交代原书证据中的已婚人物、其配偶及婚姻状态。原书证据：A is unable to find a job and support his wife",
+          "写清谁基于什么线索误判了什么，及这个判断怎样推动了造成厄运的行动。",
+          "结尾写清严重纠葛怎样实际化解，及当事人最后得到的结果。",
+          "采用原书选段和换角关系；如需补足前因后果，以简短、明确的事件承接，注明依据。"
+        ],
+        "masterplot": {
+          "A": {
+            "clause": 2,
+            "label": "已婚的人",
+            "summary": "周启明与妻子沈兰婚后不久便失业，四处求职无果，家中积蓄耗尽，两人已面临断炊。沈兰只得收拾衣物准备去城外投亲，周启明则急着筹一笔钱维持家计。"
+          },
+          "B": {
+            "clause": 21,
+            "label": "因判断错误而陷入厄运",
+            "summary": "周启明与妻子沈兰婚后不久便失业，四处求职无果，家中积蓄耗尽，两人已面临断炊。沈兰只得收拾衣物准备去城外投亲，周启明则急着筹一笔钱维持家计。\n\n周启明打听到这趟驿车只载外地商贩，又自恃蒙面，便误判不会遇到熟人；为筹措盘下货栈的本钱，他持枪拦劫驿车。车帘掀开，他竟发现妻子沈兰坐在乘客中，沈兰一眼认出他，劫案由此败露并招来追捕。\n\n马魁率人循迹把周启明逼进一栋废弃老屋，他自认无路可逃；龙卷风突然卷走老屋，周启明被甩进沟渠，马魁一伙被风势惊散，他因此摆脱追捕。事后他带着沈兰连夜离乡，虽失去住所和原有生计，却保住性命，夫妻决定从头谋生。",
+            "stages": [
+              {
+                "P": "522",
+                "role": "前置情节"
+              },
+              {
+                "P": "628",
+                "role": "核心情节"
+              },
+              {
+                "P": "699b",
+                "role": "后续情节"
+              }
+            ]
+          },
+          "C": {
+            "clause": 2,
+            "label": "从一场严重纠葛中取得圆满结果",
+            "summary": "马魁率人循迹把周启明逼进一栋废弃老屋，他自认无路可逃；龙卷风突然卷走老屋，周启明被甩进沟渠，马魁一伙被风势惊散，他因此摆脱追捕。事后他带着沈兰连夜离乡，虽失去住所和原有生计，却保住性命，夫妻决定从头谋生。"
+          }
+        },
+        "characters": [
+          {
+            "symbols": [
+              "A"
+            ],
+            "name": "周启明",
+            "role": "已婚的失业职员，沈兰的丈夫，为筹措本钱铤而走险劫驿车"
+          },
+          {
+            "symbols": [
+              "B"
+            ],
+            "name": "沈兰",
+            "role": "周启明的妻子，因家中断炊欲投亲，恰在驿车上认出丈夫"
+          },
+          {
+            "symbols": [
+              "A-6"
+            ],
+            "name": "马魁",
+            "role": "追捕周启明的警备队长，率领追捕者将周启明逼入老屋"
+          }
+        ],
+        "paragraphs": [
+          {
+            "function": "交代已婚困境",
+            "text": "周启明与妻子沈兰婚后不久便失业，四处求职无果，家中积蓄耗尽，两人已面临断炊。沈兰只得收拾衣物准备去城外投亲，周启明则急着筹一笔钱维持家计。",
+            "basis": [
+              "情节落实",
+              "衔接补写"
+            ],
+            "abc": [
+              "A2"
+            ],
+            "P": "522",
+            "paragraph_id": "R7286-D01"
+          },
+          {
+            "function": "误判招祸",
+            "text": "周启明打听到这趟驿车只载外地商贩，又自恃蒙面，便误判不会遇到熟人；为筹措盘下货栈的本钱，他持枪拦劫驿车。车帘掀开，他竟发现妻子沈兰坐在乘客中，沈兰一眼认出他，劫案由此败露并招来追捕。",
+            "basis": [
+              "情节落实",
+              "衔接补写"
+            ],
+            "abc": [
+              "B21"
+            ],
+            "P": "628",
+            "paragraph_id": "R7286-D02"
+          },
+          {
+            "function": "借灾脱身并收束",
+            "text": "马魁率人循迹把周启明逼进一栋废弃老屋，他自认无路可逃；龙卷风突然卷走老屋，周启明被甩进沟渠，马魁一伙被风势惊散，他因此摆脱追捕。事后他带着沈兰连夜离乡，虽失去住所和原有生计，却保住性命，夫妻决定从头谋生。",
+            "basis": [
+              "情节落实",
+              "C2结局补写"
+            ],
+            "abc": [
+              "C2"
+            ],
+            "P": "699b",
+            "paragraph_id": "R7286-D03"
+          }
+        ]
+      }
+    }
+  ],
+  "generation": {
+    "model": "deepseek-flash",
+    "response_id": "38a6704d-f600-43e7-9c82-016eabc68df8",
+    "status": "completed",
+    "usage": {
+      "input_tokens": 2292,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 2666,
+      "output_tokens_details": {
+        "reasoning_tokens": 2235
+      },
+      "total_tokens": 4958
+    }
+  }
+}

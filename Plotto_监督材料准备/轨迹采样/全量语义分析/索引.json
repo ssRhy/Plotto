@@ -1,0 +1,132 @@
+{
+  "scope": "outline_pair_semantic_analysis",
+  "total_records": 3567847,
+  "route_count": 7704,
+  "effective_stage_count": 2677,
+  "distinct_stage_comparisons": 97655,
+  "tasks": {
+    "T1": {
+      "file": "T1_语义.jsonl",
+      "count": 7704,
+      "disposition_counts": {
+        "prioritize": 7693,
+        "adapt": 11
+      },
+      "methods": {
+        "exact_effective_text": 7704
+      }
+    },
+    "T2": {
+      "file": "T2_语义.jsonl",
+      "count": 46,
+      "disposition_counts": {
+        "prioritize": 8,
+        "adapt": 38
+      },
+      "methods": {
+        "close_reading_of_all_distinct_routes": 46
+      }
+    },
+    "T3": {
+      "file": "T3_语义.jsonl",
+      "count": 262,
+      "disposition_counts": {
+        "adapt": 259,
+        "boundary": 2,
+        "prioritize": 1
+      },
+      "methods": {
+        "assembled_evidence": 254,
+        "reused_or_new_close_reading": 8
+      }
+    },
+    "T4": {
+      "file": "T4_语义.jsonl",
+      "count": 4634,
+      "disposition_counts": {
+        "adapt": 4384,
+        "prioritize": 248,
+        "boundary": 2
+      },
+      "methods": {
+        "assembled_evidence": 4632,
+        "reused_or_new_close_reading": 2
+      }
+    },
+    "T5": {
+      "file": "T5_语义.jsonl.gz",
+      "count": 620209,
+      "disposition_counts": {
+        "adapt": 620179,
+        "prioritize": 30
+      },
+      "methods": {
+        "assembled_evidence": 620207,
+        "reused_or_new_close_reading": 2
+      }
+    },
+    "T6": {
+      "file": "T6_语义.jsonl.gz",
+      "count": 2743476,
+      "disposition_counts": {
+        "adapt": 2741878,
+        "boundary": 1550,
+        "prioritize": 48
+      },
+      "methods": {
+        "assembled_evidence": 2743474,
+        "reused_or_new_close_reading": 2
+      }
+    },
+    "T7": {
+      "file": "T7_语义.jsonl.gz",
+      "count": 191476,
+      "disposition_counts": {
+        "prioritize": 191476
+      },
+      "methods": {
+        "exact_effective_text": 191476
+      }
+    },
+    "T8": {
+      "file": "T8_语义.jsonl",
+      "count": 40,
+      "disposition_counts": {
+        "adapt": 23,
+        "boundary": 16,
+        "prioritize": 1
+      },
+      "methods": {
+        "new_close_reading": 40
+      }
+    }
+  },
+  "writing_checks_zh": {
+    "T1": "两版采用同一个主人公、核心动机和结局。时代或题材变化按引用保留必要媒介、约束和因果。",
+    "T2": "只监督恋情开始时的 A2 正反，B、C 的共同目标用成文证据落实。",
+    "T3": "保留共同起点及结果。让各自的核心机制实际改变人物决定并主导全篇。",
+    "T4": "保持前置和核心的冲突，让两个不同结局都能由共同冲突走到。多重 C 按最后结果选择。",
+    "T5": "核实共同 A、B、C。按实际变动位置监督 P，原文相同的阶段继续共享 P。",
+    "T6": "核实两个核心独立片段均有共同 b，再比较施动者、目的、行动和结果的细机制。",
+    "T7": "只建立目标局部 P 正关系。根据两边上下文分别绑定角色、保留目标的必要因果。",
+    "T8": "保持共同人物关系、场景和前后段，只让选中的机制变化；其余影响记录为写作控制项。"
+  },
+  "status_zh": {
+    "prioritize": "优先试写或使用局部关系；正文在相应维度验收。",
+    "adapt": "保留；结合原文证据补因果、角色关系或目标条件。",
+    "boundary": "保留作边界样本；先处理语义重叠、阶段关系或固定条件。"
+  },
+  "evidence_joins": {
+    "left_row/right_row": "轨迹ABC证据.jsonl 的 source_row_number",
+    "stage_evidence_ids": "阶段语义证据.jsonl 的 id",
+    "core_comparison/ending_comparison": "机制对比证据.jsonl.gz 的 id"
+  },
+  "method_zh": {
+    "exact_effective_text": "按完整实际生效文本和角色操作复用目标结构。",
+    "new_close_reading": "本轮逐对读原文。",
+    "close_reading_of_all_distinct_routes": "组合所涉及的全部不同轨迹均逐条读原文。",
+    "reused_or_new_close_reading": "已有或本轮的证据性判读。",
+    "assembled_evidence": "复用已判成分，合并每条链的角色、动作和 A/B/C 文本线索。自动线索需结合正文。"
+  },
+  "similarity_role_zh": "MiniLM 只提示近邻；语义等价或机制不同的既有结论取逐对判读。"
+}

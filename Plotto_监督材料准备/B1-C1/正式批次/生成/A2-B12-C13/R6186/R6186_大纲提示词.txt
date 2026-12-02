@@ -1,0 +1,109 @@
+把下方的 Plotto 情节链实例化为中文小说大纲，给出具名人物和按 P 排列的情节概要。
+
+## 输入
+
+- 全篇主纲和情节链
+
+```json
+{
+  "row_number": 6186,
+  "masterplot": {
+    "A": {
+      "clause": 2,
+      "label": "已婚的人",
+      "tag": "A2",
+      "role": "主人公属性与初始处境"
+    },
+    "B": {
+      "clause": 12,
+      "label": "因感情中的不忠而陷入厄运",
+      "tag": "B12",
+      "role": "全局主冲突及其具体发展",
+      "stages": [
+        {
+          "P": "549",
+          "source": 6496,
+          "ref": "549",
+          "ref_group": "549",
+          "ref_line": 6509,
+          "en": "A is married to B, and his ideal is faithfulness · A’s wife, B, elopes with his friend, A-2, a man more successful in business than A",
+          "zh": "A 与 B 结婚，他的理想是忠诚 · A 的妻子 B 与他的朋友 A-2 私奔， A-2 是一个比 A 生意更成功的男人。",
+          "reviewed": true,
+          "role": "前置情节",
+          "outline_key": "D01"
+        },
+        {
+          "P": "551",
+          "source": 6509,
+          "en": "A discovers that his wife, B, is the mother of A-2’s son, CH",
+          "zh": "A 发现他的妻子 B 是 A-2 儿子 CH 的母亲。",
+          "reviewed": true,
+          "role": "核心情节",
+          "outline_key": "D02"
+        },
+        {
+          "P": "585a",
+          "source": 6879,
+          "ref": "585a",
+          "ref_group": "585a",
+          "ref_line": 6511,
+          "en": "B, wife of A, leaves home suddenly on important business while A is absent · B, leaving home suddenly during the absence of her husband, A, writes a line to A explaining her departure, but the wind whisks the note out of an open window and away. B’s absence is accounted a mysterious disappearance",
+          "zh": "A 的妻子 B 在丈夫外出时因重要事务突然离家 · B 留便条给 A 说明离开的原因，风却把便条从敞开的窗户吹走了。B 因而被认为是神秘失踪。",
+          "reviewed": true,
+          "role": "后续情节",
+          "outline_key": "D03"
+        }
+      ]
+    },
+    "C": {
+      "clause": 13,
+      "label": "最终面对无法解释的谜团",
+      "tag": "C13",
+      "role": "最终结果及代价"
+    }
+  }
+}
+```
+
+- 改编约束与角色绑定
+  {"requirements": ["在前置或核心情节交代原书证据中的已婚人物、其配偶及婚姻状态。原书证据：A is married to；A discovers that his wife", "写清谁违背了什么感情承诺、这一事实如何被发现或造成厄运。", "结尾写清已经知道了什么，以及哪一件关键事实到最后仍无法证实或解释。", "采用原书选段和换角关系；如需补足前因后果，以简短、明确的事件承接，注明依据。"], "role_bindings": [{"symbol": "A", "role": "按P549、P551、P585a的有效选段确定身份和与其他角色的关系"}, {"symbol": "A-2", "role": "按P549、P551的有效选段确定身份和与其他角色的关系"}, {"symbol": "B", "role": "按P549、P551、P585a的有效选段确定身份和与其他角色的关系"}, {"symbol": "CH", "role": "按P551的有效选段确定身份和与其他角色的关系"}]}
+- 可用的依据标签
+  ["情节落实", "衔接补写", "C13结局补写"]
+
+## 标注规范说明
+
+**理解 ABC 和 P 的关系**：
+- **ABC（全局框架）**：A 是主人公属性与初始处境，B 是全局主冲突，C 是最终结果及代价
+- **P（情节单元）**：具体的情节模板（如 P112、P1a、P228），是故事的微观事件
+- **平行关系**：ABC 和 P 是两个独立的标注维度，不存在包含关系
+  - 每个 P 都是推动故事发展的情节单元
+  - ABC 是从全局视角对整个故事的属性、冲突、结局的概括
+  - 同一段落可以同时属于某个 P（微观）和体现某个 ABC 标签（宏观）
+
+**标注原则**：
+- 每个 P 必须在大纲中各出现一次，按输入顺序排列
+- 每个 ABC 标签只标注一次，标在提供该标签最直接、最集中证据的段落上
+- A 通常在前置情节中体现，B 通常在核心情节中体现，C 通常在后续情节中体现
+- B 标签应标注在最能体现主冲突核心行动的段落上，让证据集中在相邻段落，不要分散全文
+- 标注位置由"哪段最能集中证明这个标签"决定
+
+## 大纲要求
+
+- 各 P 按输入顺序各写一条。每条 `text` 通常用一两句短句，交代关键动因、行动与结果。核心情节也用简短条目，多步行动按原有因果保留。
+- 依据有效选段、换角和指定选项保留行动主体、角色关系、冲突性质和事件顺序。遵守输入指定的时代、职业、地点等改编约束。
+- 人物表给出姓名，在 `role` 写明影响情节的身份和人物关系，例如「女方的姨母」「主角信任的雇主」。正文负责设计未指定的场景、对白、道具和动作细节。
+- 每个 P 写明正文必写的事件。关键发现保留来源和发现结果。衔接或补写的内容在 `basis` 标明依据。
+- 最后一条留一句写清主角最终发生了什么。若为 C1，这一句必须写出主角已经付出的具体、严重代价及其与前面行动的因果。若选段收在发现线索或识破骗局，保留这一转折，再交代该行动造成的实际损失。
+- A、B、C 各标一次，标在最直接体现该标签的条目上。其余条目用 `[]`。
+
+## 输出 JSON
+
+返回一个 JSON 对象，包含以下字段。
+
+- `title` 是故事标题
+- `characters` 是人物列表，每项含 `symbol`、`name`、`role`。输入中的每个角色代号各出现一次
+- `paragraphs` 是以各段输入的 `outline_key` 为键的对象（例如 `D01`、`D02`、`D03`）。每个键只写对应选段的大纲，情节编号由脚本附上。
+  - `function` 用短语写本条的叙事作用，例如「接受挑战」
+  - `text` 按上述要求写一两句情节概要。比如「父亲许诺，阿成若能解开失踪案，就同意他与阿宁成婚。阿成为此接下调查。」
+  - `basis` 是从输入中选取的非空依据标签数组，可多选（如 `["情节落实", "衔接补写"]`）
+  - `abc` 是本条提供直接证据的主纲标签数组。每个标签由类别字母和本篇输入中的 `clause` 编号连写。比如 A 的 `clause` 为 4、B 的 `clause` 为 1、C 的 `clause` 为 1 时，完整标签是 `["A4"]`、`["B1"]`、`["C1"]`。只填写本条提供直接证据的标签，大多数条目会是 `[]`

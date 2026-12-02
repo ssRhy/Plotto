@@ -1,0 +1,167 @@
+{
+  "chain": [
+    "601",
+    "522",
+    "628"
+  ],
+  "records": [
+    {
+      "row_number": 5864,
+      "B": 41,
+      "C": [
+        1,
+        4
+      ],
+      "stages": [
+        {
+          "P": "601",
+          "source": 7045,
+          "ref": "601",
+          "ref_group": "601",
+          "ref_line": 6232,
+          "en": "A, seeking to help his friend, A-2, lends him all his money · A’s friend, A-2, fails to repay money borrowed from A and A is left penniless",
+          "zh": "A 为了帮助他的朋友 A-2，把所有的钱都借给了他 · A 的朋友 A-2 未能偿还向 A 借的钱， A 变得身无分文。",
+          "reviewed": true
+        },
+        {
+          "P": "522",
+          "source": 6232,
+          "en": "A is unable to find a job and support his wife, B · A and his wife, B, find themselves face to face with starvation",
+          "zh": "A 无法找到工作并养活他的妻子 B · A 和他的妻子 B 发现自己面临着饥饿。",
+          "reviewed": true
+        },
+        {
+          "P": "628",
+          "source": 7279,
+          "ref": "628",
+          "ref_group": "628",
+          "ref_line": 6235,
+          "en": "A, in need of money to finance an enterprise, holds up a stage · A, robbing a stage, discovers that B, who knows and recognizes him, is one of the passengers",
+          "zh": "A 为一项计划筹钱，拦路抢劫一辆驿车 · A 在抢劫驿车时发现，乘客中有认识并认出了他的 B。",
+          "reviewed": true
+        }
+      ],
+      "outline": {
+        "title": "驿车上的蒙面人",
+        "target_C": 4,
+        "adaptation_constraints": [
+          "在前置或核心情节交代原书证据中的已婚人物、其配偶及婚姻状态。原书证据：A is unable to find a job and support his wife",
+          "写清谁负有什么义务，又有什么意愿或急迫需要，以及二者如何迫使其采取行动。",
+          "结尾写清源于该行动的灾难怎样实际发生，以及它落在谁身上。",
+          "采用原书选段和换角关系；如需补足前因后果，以简短、明确的事件承接，注明依据。"
+        ],
+        "masterplot": {
+          "A": {
+            "clause": 2,
+            "label": "已婚的人",
+            "summary": "沈砚舟与苏蕙娘成婚三年，家中积蓄全靠他在镇上账房做事一点点攒下。结义兄弟陆长庚的货船触礁，急需银钱周转，沈砚舟把积蓄连同妻子的一对金镯一并借给他；陆长庚的货终究赔尽，避债外逃，沈家一文不剩。"
+          },
+          "B": {
+            "clause": 41,
+            "label": "发现所负义务与抱负、意愿或现实需要冲突",
+            "summary": "沈砚舟与苏蕙娘成婚三年，家中积蓄全靠他在镇上账房做事一点点攒下。结义兄弟陆长庚的货船触礁，急需银钱周转，沈砚舟把积蓄连同妻子的一对金镯一并借给他；陆长庚的货终究赔尽，避债外逃，沈家一文不剩。\n\n沈砚舟四处求工无门，连挑水扛包的短工也抢不到，家里断炊三日，眼看妻子跟着挨饿。苏蕙娘不忍，瞒着他收拾旧衣，搭上进城驿车去娘家借粮。\n\n沈砚舟听人说邻镇有人在官道上劫驿车得了大钱，便蒙面持刀拦下一辆驿车，只想抢够本钱做点小买卖。撬开车门，他看见乘客里坐着自己的妻子苏蕙娘，她一眼认出他，失声喊出他的名字。护车人循声开枪，沈砚舟中弹被擒，苏蕙娘惊惧中坠车折了腿骨，夫妻俩在同一条官道上一起毁了。",
+            "stages": [
+              {
+                "P": "601",
+                "role": "前置情节"
+              },
+              {
+                "P": "522",
+                "role": "核心情节"
+              },
+              {
+                "P": "628",
+                "role": "后续情节"
+              }
+            ]
+          },
+          "C": {
+            "clause": 4,
+            "label": "采取使自己或相关人物走向灾难的行动",
+            "summary": "沈砚舟听人说邻镇有人在官道上劫驿车得了大钱，便蒙面持刀拦下一辆驿车，只想抢够本钱做点小买卖。撬开车门，他看见乘客里坐着自己的妻子苏蕙娘，她一眼认出他，失声喊出他的名字。护车人循声开枪，沈砚舟中弹被擒，苏蕙娘惊惧中坠车折了腿骨，夫妻俩在同一条官道上一起毁了。"
+          }
+        },
+        "characters": [
+          {
+            "symbols": [
+              "A"
+            ],
+            "name": "沈砚舟",
+            "role": "镇上账房伙计，已婚三年；失业断炊、借空家底后成劫车人"
+          },
+          {
+            "symbols": [
+              "A-2"
+            ],
+            "name": "陆长庚",
+            "role": "沈砚舟的结义兄弟，借走沈家全部积蓄后赔本避债，使沈家一文不剩"
+          },
+          {
+            "symbols": [
+              "B"
+            ],
+            "name": "苏蕙娘",
+            "role": "沈砚舟的妻子，断炊中瞒夫搭驿车进城借粮，恰在车上认出劫车的丈夫"
+          }
+        ],
+        "paragraphs": [
+          {
+            "function": "交代借款前因与婚姻处境",
+            "text": "沈砚舟与苏蕙娘成婚三年，家中积蓄全靠他在镇上账房做事一点点攒下。结义兄弟陆长庚的货船触礁，急需银钱周转，沈砚舟把积蓄连同妻子的一对金镯一并借给他；陆长庚的货终究赔尽，避债外逃，沈家一文不剩。",
+            "basis": [
+              "情节落实"
+            ],
+            "abc": [
+              "A2"
+            ],
+            "P": "601",
+            "paragraph_id": "R5864-D01"
+          },
+          {
+            "function": "失业断炊，逼出行动",
+            "text": "沈砚舟四处求工无门，连挑水扛包的短工也抢不到，家里断炊三日，眼看妻子跟着挨饿。苏蕙娘不忍，瞒着他收拾旧衣，搭上进城驿车去娘家借粮。",
+            "basis": [
+              "情节落实",
+              "衔接补写"
+            ],
+            "abc": [
+              "B41"
+            ],
+            "P": "522",
+            "paragraph_id": "R5864-D02"
+          },
+          {
+            "function": "拦劫驿车与当场认出",
+            "text": "沈砚舟听人说邻镇有人在官道上劫驿车得了大钱，便蒙面持刀拦下一辆驿车，只想抢够本钱做点小买卖。撬开车门，他看见乘客里坐着自己的妻子苏蕙娘，她一眼认出他，失声喊出他的名字。护车人循声开枪，沈砚舟中弹被擒，苏蕙娘惊惧中坠车折了腿骨，夫妻俩在同一条官道上一起毁了。",
+            "basis": [
+              "情节落实",
+              "衔接补写",
+              "C4结局补写"
+            ],
+            "abc": [
+              "C4"
+            ],
+            "P": "628",
+            "paragraph_id": "R5864-D03"
+          }
+        ]
+      }
+    }
+  ],
+  "generation": {
+    "model": "deepseek-flash",
+    "response_id": "88b88021-c52f-4cc3-8dbb-4cc64689c6f4",
+    "status": "completed",
+    "usage": {
+      "input_tokens": 2271,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 1969,
+      "output_tokens_details": {
+        "reasoning_tokens": 1502
+      },
+      "total_tokens": 4240
+    }
+  }
+}

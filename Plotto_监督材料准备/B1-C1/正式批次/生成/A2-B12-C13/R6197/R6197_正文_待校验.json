@@ -1,0 +1,396 @@
+{
+  "paragraphs": [
+    {
+      "outline_paragraph_id": "R6197-D01",
+      "text": "民国十七年的上海，我做航运已经有十几年。码头、货栈、船队，认得沈砚秋的人不算少。家里娶的是苏州苏家的女儿曼卿，成亲五年，外头看着是体面的一对。",
+      "abc_evidence": [
+        {
+          "label": "A2",
+          "quote": "家里娶的是苏州苏家的女儿曼卿，成亲五年",
+          "evidence_type": "direct"
+        }
+      ],
+      "mentions": [
+        {
+          "symbol": "A",
+          "text": "我"
+        },
+        {
+          "symbol": "B",
+          "text": "曼卿"
+        }
+      ]
+    },
+    {
+      "outline_paragraph_id": "R6197-D01",
+      "text": "曼卿婚前在苏州就认得陆知远。陆家做货栈生意，两家有往来。我起先没放在心上，后来听家里老仆说，太太上月去过两回闸北，又在她妆匣底下翻出一封陆知远写的旧信，才留了意。",
+      "abc_evidence": [],
+      "mentions": [
+        {
+          "symbol": "A",
+          "text": "我"
+        },
+        {
+          "symbol": "A-2",
+          "text": "陆知远"
+        },
+        {
+          "symbol": "B",
+          "text": "曼卿"
+        }
+      ]
+    },
+    {
+      "outline_paragraph_id": "R6197-D01",
+      "text": "我没有点破。点破了，不过是闹一场，曼卿还是沈太太，陆知远还是陆老板。我心里另有一笔账要算。过了几天，我让人递帖子，请陆知远到外滩的馆子吃饭。",
+      "abc_evidence": [
+        {
+          "label": "B12",
+          "quote": "我心里另有一笔账要算",
+          "evidence_type": "contextual"
+        }
+      ],
+      "mentions": [
+        {
+          "symbol": "A",
+          "text": "我"
+        },
+        {
+          "symbol": "A-2",
+          "text": "陆知远"
+        },
+        {
+          "symbol": "B",
+          "text": "曼卿"
+        }
+      ]
+    },
+    {
+      "outline_paragraph_id": "R6197-D01",
+      "text": "他来了，客客气气，叫我沈先生。我说往后叫砚秋就行。那顿饭吃了两个钟头，我问他的货栈，问他手头紧不紧，问他有没有意思合伙做一批远洋货运。他说回去想想。我又请他吃了两回饭，他才把意向应了。",
+      "abc_evidence": [],
+      "mentions": [
+        {
+          "symbol": "A",
+          "text": "我"
+        },
+        {
+          "symbol": "A-2",
+          "text": "他"
+        }
+      ]
+    },
+    {
+      "outline_paragraph_id": "R6197-D01",
+      "text": "合约是我让账房拟的。明面上本钱我出大头，人手用他的，利钱对半分。里头夹了一条：生意若出了岔子，由经手人按股赔足，家产抵进去。我指着算盘跟他过账，他说这样公道。",
+      "abc_evidence": [
+        {
+          "label": "B12",
+          "quote": "里头夹了一条：生意若出了岔子，由经手人按股赔足，家产抵进去",
+          "evidence_type": "contextual"
+        }
+      ],
+      "mentions": [
+        {
+          "symbol": "A",
+          "text": "我"
+        },
+        {
+          "symbol": "A-2",
+          "text": "他"
+        }
+      ]
+    },
+    {
+      "outline_paragraph_id": "R6197-D02",
+      "text": "合约拟好之后，陆知远迟迟没签。我挑了个下午去他家里。虹口那幢两层小楼，楼下是客厅，柜上摆着茶具和几件旧瓷器。他迎我进去，说合约还得再看看。",
+      "abc_evidence": [],
+      "mentions": [
+        {
+          "symbol": "A",
+          "text": "我"
+        },
+        {
+          "symbol": "A-2",
+          "text": "陆知远"
+        }
+      ]
+    },
+    {
+      "outline_paragraph_id": "R6197-D02",
+      "text": "他儿子从楼上跑下来。五岁的男孩，跑得急，一步没站稳，扑在我腿上。我扶了他一把。孩子抬头看我，颈上露出一块玉锁。",
+      "abc_evidence": [
+        {
+          "label": "B12",
+          "quote": "颈上露出一块玉锁",
+          "evidence_type": "contextual"
+        }
+      ],
+      "mentions": [
+        {
+          "symbol": "A",
+          "text": "我"
+        },
+        {
+          "symbol": "CH",
+          "text": "他儿子"
+        }
+      ]
+    },
+    {
+      "outline_paragraph_id": "R6197-D02",
+      "text": "我认得那锁。苏家祖传的，曼卿有一块一模一样的，成亲时她母亲给的。我没有松手，问陆知远：这孩子母亲是谁？",
+      "abc_evidence": [
+        {
+          "label": "B12",
+          "quote": "我没有松手，问陆知远：这孩子母亲是谁",
+          "evidence_type": "contextual"
+        }
+      ],
+      "mentions": [
+        {
+          "symbol": "A",
+          "text": "我"
+        },
+        {
+          "symbol": "A-2",
+          "text": "陆知远"
+        },
+        {
+          "symbol": "B",
+          "text": "曼卿"
+        },
+        {
+          "symbol": "CH",
+          "text": "这孩子"
+        }
+      ]
+    },
+    {
+      "outline_paragraph_id": "R6197-D02",
+      "text": "他愣了一下，说是苏曼卿。我把孩子放开，端起茶喝了一口。孩子五岁，我娶曼卿五年，日子对得上。我把茶盏放下，没有再多问。",
+      "abc_evidence": [
+        {
+          "label": "B12",
+          "quote": "说是苏曼卿。我把孩子放开，端起茶喝了一口。孩子五岁，我娶曼卿五年，日子对得上",
+          "evidence_type": "direct"
+        }
+      ],
+      "mentions": [
+        {
+          "symbol": "A",
+          "text": "我"
+        },
+        {
+          "symbol": "A-2",
+          "text": "他"
+        },
+        {
+          "symbol": "B",
+          "text": "苏曼卿"
+        },
+        {
+          "symbol": "CH",
+          "text": "孩子"
+        }
+      ]
+    },
+    {
+      "outline_paragraph_id": "R6197-D02",
+      "text": "我跟他说船上那边催着要人，他若今天不签，这生意我就另找。他坐在桌子那头，抽出笔，把名字签了。我收好合约，起身的时候，那孩子又跑过来，叫了一声沈伯伯。我摸了摸他的头。",
+      "abc_evidence": [
+        {
+          "label": "B12",
+          "quote": "抽出笔，把名字签了",
+          "evidence_type": "contextual"
+        }
+      ],
+      "mentions": [
+        {
+          "symbol": "A",
+          "text": "我"
+        },
+        {
+          "symbol": "A-2",
+          "text": "他"
+        },
+        {
+          "symbol": "CH",
+          "text": "那孩子"
+        }
+      ]
+    },
+    {
+      "outline_paragraph_id": "R6197-D02",
+      "text": "回去的路上我坐在车里，把曼卿的脸想了一遍。她替我管家，替我应酬，面上没有一丝错处。陆知远签了字。那纸合约到了出事那天，会叫他赔得干干净净。",
+      "abc_evidence": [
+        {
+          "label": "B12",
+          "quote": "那纸合约到了出事那天，会叫他赔得干干净净",
+          "evidence_type": "contextual"
+        }
+      ],
+      "mentions": [
+        {
+          "symbol": "A",
+          "text": "我"
+        },
+        {
+          "symbol": "B",
+          "text": "曼卿"
+        },
+        {
+          "symbol": "A-2",
+          "text": "陆知远"
+        }
+      ]
+    },
+    {
+      "outline_paragraph_id": "R6197-D03",
+      "text": "合约的事，过了几个月见分晓。船在海上出了岔子，赔款把陆知远的货栈和虹口的房子都填了进去，他搬走了。入冬，曼卿病倒，肺上的毛病，拖了两个月，人没了。",
+      "abc_evidence": [
+        {
+          "label": "C13",
+          "quote": "赔款把陆知远的货栈和虹口的房子都填了进去，他搬走了",
+          "evidence_type": "contextual"
+        }
+      ],
+      "mentions": [
+        {
+          "symbol": "A",
+          "text": "我"
+        },
+        {
+          "symbol": "A-2",
+          "text": "陆知远"
+        },
+        {
+          "symbol": "B",
+          "text": "曼卿"
+        }
+      ]
+    },
+    {
+      "outline_paragraph_id": "R6197-D03",
+      "text": "开春以后，有个姓周的女人带了两个人上门。她说在曼卿陪嫁的一处院子里设了坛，曼卿的魂来过，有话要交代，请我过去听。我去了。周氏坐在厅里，闭着眼，声音放得低，说曼卿放不下陆家那个孩子，又说出一桩旧事：去年中秋，我和曼卿在房里吵嘴，我摔了一只茶盏。",
+      "abc_evidence": [
+        {
+          "label": "C13",
+          "quote": "说曼卿放不下陆家那个孩子，又说出一桩旧事",
+          "evidence_type": "contextual"
+        }
+      ],
+      "mentions": [
+        {
+          "symbol": "A",
+          "text": "我"
+        },
+        {
+          "symbol": "B",
+          "text": "曼卿"
+        },
+        {
+          "symbol": "CH",
+          "text": "陆家那个孩子"
+        }
+      ]
+    },
+    {
+      "outline_paragraph_id": "R6197-D03",
+      "text": "那夜茶盏落地的事，我没有跟外人提过。周氏说得出茶盏，我便问她，要多少钱。她说少说要一万大洋，先付六千。我让账房划了六千给她。",
+      "abc_evidence": [
+        {
+          "label": "C13",
+          "quote": "我让账房划了六千给她",
+          "evidence_type": "contextual"
+        }
+      ],
+      "mentions": [
+        {
+          "symbol": "A",
+          "text": "我"
+        }
+      ]
+    },
+    {
+      "outline_paragraph_id": "R6197-D03",
+      "text": "过了几天，我让老仆去查周氏的底细。他去了两天，回来的时候脸色不对，进门就跪下了。原来周氏上门之前请他喝过两回酒，问宅子里的事。他喝多了，把中秋摔茶盏的事说了，又把陆家孩子的事也说了出去。",
+      "abc_evidence": [
+        {
+          "label": "C13",
+          "quote": "把中秋摔茶盏的事说了，又把陆家孩子的事也说了出去",
+          "evidence_type": "contextual"
+        }
+      ],
+      "mentions": [
+        {
+          "symbol": "A",
+          "text": "我"
+        },
+        {
+          "symbol": "CH",
+          "text": "陆家孩子"
+        }
+      ]
+    },
+    {
+      "outline_paragraph_id": "R6197-D03",
+      "text": "我把周氏叫来，当着老仆的面问。她起先不认，后来撑不住，认了。钱追回来一部分，其余的叫他们分了。我坐在厅里，把这事从头想了一遍：显灵是假的，茶盏的事是从老仆嘴里套出去的。可小满颈上的玉锁是真的，曼卿背了我也是真的。这两件事，骗局破不破都一样。",
+      "abc_evidence": [
+        {
+          "label": "C13",
+          "quote": "显灵是假的，茶盏的事是从老仆嘴里套出去的。可小满颈上的玉锁是真的，曼卿背了我也是真的",
+          "evidence_type": "contextual"
+        }
+      ],
+      "mentions": [
+        {
+          "symbol": "A",
+          "text": "我"
+        },
+        {
+          "symbol": "B",
+          "text": "曼卿"
+        },
+        {
+          "symbol": "CH",
+          "text": "小满"
+        }
+      ]
+    },
+    {
+      "outline_paragraph_id": "R6197-D03",
+      "text": "周氏那伙人散了。六千大洋追回来不到两千，其余的叫他们分了。我算计了陆知远一场，末了叫几个江湖骗子从手里套走这笔钱。只剩下一件，我到最后也弄不明白：陆小满到底是不是陆知远的骨肉。孩子姓陆，陆知远认他是儿子，玉锁是苏家的，孩子是她生的，这错不了。可陆知远搬走以后听说去了南洋，没有留地址。曼卿入了土。孩子五岁，眉眼像他母亲，别的看不出来。这一件事，我想问，找不到人问，也开不了口。",
+      "abc_evidence": [
+        {
+          "label": "C13",
+          "quote": "只剩下一件，我到最后也弄不明白：陆小满到底是不是陆知远的骨肉",
+          "evidence_type": "direct"
+        },
+        {
+          "label": "C13",
+          "quote": "六千大洋追回来不到两千，其余的叫他们分了",
+          "evidence_type": "direct"
+        }
+      ],
+      "mentions": [
+        {
+          "symbol": "A",
+          "text": "我"
+        },
+        {
+          "symbol": "A-2",
+          "text": "陆知远"
+        },
+        {
+          "symbol": "B",
+          "text": "曼卿"
+        },
+        {
+          "symbol": "CH",
+          "text": "陆小满"
+        }
+      ]
+    }
+  ]
+}

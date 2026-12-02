@@ -1,0 +1,167 @@
+{
+  "chain": [
+    "234a",
+    "383",
+    "391"
+  ],
+  "records": [
+    {
+      "row_number": 4422,
+      "B": 21,
+      "C": [
+        1,
+        2
+      ],
+      "stages": [
+        {
+          "P": "234a",
+          "source": 3483,
+          "ref": "234a",
+          "ref_group": "234a",
+          "ref_line": 4935,
+          "en": "A loves B and would like to marry her, but B considers A a weakling and keeps him dangling · A, in order to prove his “courage” to B, stages a mock rescue",
+          "zh": "A 爱着 B，想娶她，但 B 觉得 A 软弱，一直不给他明确答复 · 为了向 B 证明自己的「勇气」，A 策划了一场假救援。",
+          "reviewed": true
+        },
+        {
+          "P": "383",
+          "source": 4935,
+          "en": "A’s wife, B, has a birthmark which mars her beauty · Influenced by the thought, A grows discontented, and his love begins to wane",
+          "zh": "A 的妻子 B 有胎记，有损美丽 · 这个念头使 A 越来越不满，爱意也开始消退。",
+          "reviewed": true
+        },
+        {
+          "P": "391",
+          "source": 5014,
+          "ref": "391",
+          "ref_group": "391",
+          "ref_line": 4938,
+          "en": "A, through mistaken judgment, becomes estranged from his loving wife, B · A has a foolish escapade with B-3, whereby his eyes are opened to his error and folly · A, enlightened and transformed by the revelation of his error, returns humbly to his wife, B",
+          "zh": "A 因判断错误而与深爱他的妻子 B 疏远 · A 与 B-3 做了一桩荒唐事，由此看清了自己的错误和愚蠢 · A 恍然醒悟，因认清自己的错误而发生改变，谦恭地回到妻子 B 身边。",
+          "reviewed": true
+        }
+      ],
+      "outline": {
+        "title": "朱砂记",
+        "target_C": 2,
+        "adaptation_constraints": [
+          "在前置或核心情节交代原书证据中的已婚人物、其配偶及婚姻状态。原书证据：A’s wife",
+          "写清谁基于什么线索误判了什么，及这个判断怎样推动了造成厄运的行动。",
+          "结尾写清严重纠葛怎样实际化解，及当事人最后得到的结果。",
+          "采用原书选段和换角关系；如需补足前因后果，以简短、明确的事件承接，注明依据。"
+        ],
+        "masterplot": {
+          "A": {
+            "clause": 2,
+            "label": "已婚的人",
+            "summary": "绸庄少东周砚清倾心沈家姑娘婉娘，屡次求娶，婉娘嫌他文弱，一直不给准话。砚清为证胆气，暗中雇人扮作劫匪拦住婉娘，自己再冲出来“救”下她；婉娘信以为真，沈家遂允婚，两人成亲。"
+          },
+          "B": {
+            "clause": 21,
+            "label": "因判断错误而陷入厄运",
+            "summary": "绸庄少东周砚清倾心沈家姑娘婉娘，屡次求娶，婉娘嫌他文弱，一直不给准话。砚清为证胆气，暗中雇人扮作劫匪拦住婉娘，自己再冲出来“救”下她；婉娘信以为真，沈家遂允婚，两人成亲。\n\n婚后周砚清越看妻子额角的朱砂胎记越觉碍眼，又听人嚼舌说胎记“有损门面、不利夫运”，便认定婉娘容貌有亏。这个念头使他日益不满，爱意渐退，对妻子日渐冷淡。\n\n周砚清误以为婉娘配不上自己，赌气离家，与戏班坤伶柳素娥厮混，做下一桩荒唐事；银钱被骗、人情尽失之后，他看清自己的错误与愚蠢，羞愧地回家向婉娘认错。婉娘念及旧情接纳了他，夫妻重归于好。",
+            "stages": [
+              {
+                "P": "234a",
+                "role": "前置情节"
+              },
+              {
+                "P": "383",
+                "role": "核心情节"
+              },
+              {
+                "P": "391",
+                "role": "后续情节"
+              }
+            ]
+          },
+          "C": {
+            "clause": 2,
+            "label": "从一场严重纠葛中取得圆满结果",
+            "summary": "周砚清误以为婉娘配不上自己，赌气离家，与戏班坤伶柳素娥厮混，做下一桩荒唐事；银钱被骗、人情尽失之后，他看清自己的错误与愚蠢，羞愧地回家向婉娘认错。婉娘念及旧情接纳了他，夫妻重归于好。"
+          }
+        },
+        "characters": [
+          {
+            "symbols": [
+              "A"
+            ],
+            "name": "周砚清",
+            "role": "绸庄少东家，沈婉娘的丈夫；因嫌弃妻子额上胎记而误判生隙，荒唐一场后幡然归家"
+          },
+          {
+            "symbols": [
+              "B"
+            ],
+            "name": "沈婉娘",
+            "role": "周砚清之妻，额角有一块朱砂色胎记，深爱丈夫却被冷落"
+          },
+          {
+            "symbols": [
+              "B-3"
+            ],
+            "name": "柳素娥",
+            "role": "戏班坤伶，与周砚清做下一桩荒唐事的人"
+          }
+        ],
+        "paragraphs": [
+          {
+            "function": "假救援求婚成婚",
+            "text": "绸庄少东周砚清倾心沈家姑娘婉娘，屡次求娶，婉娘嫌他文弱，一直不给准话。砚清为证胆气，暗中雇人扮作劫匪拦住婉娘，自己再冲出来“救”下她；婉娘信以为真，沈家遂允婚，两人成亲。",
+            "basis": [
+              "情节落实",
+              "衔接补写"
+            ],
+            "abc": [
+              "A2"
+            ],
+            "P": "234a",
+            "paragraph_id": "R4422-D01"
+          },
+          {
+            "function": "因胎记生嫌隙",
+            "text": "婚后周砚清越看妻子额角的朱砂胎记越觉碍眼，又听人嚼舌说胎记“有损门面、不利夫运”，便认定婉娘容貌有亏。这个念头使他日益不满，爱意渐退，对妻子日渐冷淡。",
+            "basis": [
+              "情节落实",
+              "衔接补写"
+            ],
+            "abc": [
+              "B21"
+            ],
+            "P": "383",
+            "paragraph_id": "R4422-D02"
+          },
+          {
+            "function": "荒唐醒悟、认错归家",
+            "text": "周砚清误以为婉娘配不上自己，赌气离家，与戏班坤伶柳素娥厮混，做下一桩荒唐事；银钱被骗、人情尽失之后，他看清自己的错误与愚蠢，羞愧地回家向婉娘认错。婉娘念及旧情接纳了他，夫妻重归于好。",
+            "basis": [
+              "情节落实",
+              "C2结局补写"
+            ],
+            "abc": [
+              "C2"
+            ],
+            "P": "391",
+            "paragraph_id": "R4422-D03"
+          }
+        ]
+      }
+    }
+  ],
+  "generation": {
+    "model": "deepseek-flash",
+    "response_id": "89c2775c-f5f0-493a-8b27-a68dcfb4e1d6",
+    "status": "completed",
+    "usage": {
+      "input_tokens": 2321,
+      "input_tokens_details": {
+        "cached_tokens": 384
+      },
+      "output_tokens": 2093,
+      "output_tokens_details": {
+        "reasoning_tokens": 1656
+      },
+      "total_tokens": 4414
+    }
+  }
+}

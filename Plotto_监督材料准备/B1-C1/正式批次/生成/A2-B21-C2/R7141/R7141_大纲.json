@@ -1,0 +1,174 @@
+{
+  "chain": [
+    "461",
+    "619",
+    "621"
+  ],
+  "records": [
+    {
+      "row_number": 7141,
+      "B": 21,
+      "C": [
+        1,
+        2
+      ],
+      "stages": [
+        {
+          "P": "461",
+          "source": 5649,
+          "ref": "461",
+          "ref_group": "461",
+          "ref_line": 7209,
+          "en": "A is deeply in love with his wife, B · A faces failure in business —a failure which, he knows, will bring disaster to his married happiness",
+          "zh": "A 深深地爱着他的妻子 B · A 面临生意失败——他知道，这次失败会给他的婚姻幸福带来灾难。",
+          "reviewed": true
+        },
+        {
+          "P": "619",
+          "source": 7209,
+          "en": "A loses all his life’s savings · A plans to take has own life, but fate intervenes",
+          "zh": "A 失去了毕生积蓄 · A 打算自杀，却被意外的变故打断。",
+          "reviewed": true
+        },
+        {
+          "P": "621",
+          "source": 7223,
+          "ref": "621",
+          "ref_group": "621",
+          "ref_line": 7212,
+          "en": "A is swindled out of his life’s savings by A-5 · A, swindled out of his life’s savings by A-5, is about to take his own life when his lost money is returned to him by a mysterious person, AX · AX, a mysterious “righter of wrongs,” at the point of a gun takes from A-5 money out of which A-5 has swindled A and restores the money to A",
+          "zh": "A 被 A-5 骗走毕生积蓄 · A 被 A-5 骗走了一生的积蓄，正想自杀时，神秘人 AX 把钱还给了他 · 神秘的打抱不平者 AX 用枪逼 A-5 交出从 A 那里骗来的钱，再把钱还给 A。",
+          "reviewed": true
+        }
+      ],
+      "outline": {
+        "title": "江边遗书与讨债人",
+        "target_C": 2,
+        "adaptation_constraints": [
+          "在前置或核心情节交代原书证据中的已婚人物、其配偶及婚姻状态。原书证据：A is deeply in love with his wife",
+          "写清谁基于什么线索误判了什么，及这个判断怎样推动了造成厄运的行动。",
+          "结尾写清严重纠葛怎样实际化解，及当事人最后得到的结果。",
+          "采用原书选段和换角关系；如需补足前因后果，以简短、明确的事件承接，注明依据。"
+        ],
+        "masterplot": {
+          "A": {
+            "clause": 2,
+            "label": "已婚的人",
+            "summary": "陈志远与妻子林素芬结婚六年，感情极深。他的运输公司因替人担保背债，眼看要被清算；他清楚一旦破产，房贷、岳母的医药费和素芬的安稳日子将一并崩塌。为救公司，他把流动资金全数投进老友高德海推荐的“内部过桥”项目。"
+          },
+          "B": {
+            "clause": 21,
+            "label": "因判断错误而陷入厄运",
+            "summary": "陈志远与妻子林素芬结婚六年，感情极深。他的运输公司因替人担保背债，眼看要被清算；他清楚一旦破产，房贷、岳母的医药费和素芬的安稳日子将一并崩塌。为救公司，他把流动资金全数投进老友高德海推荐的“内部过桥”项目。\n\n高德海出示了盖着银行印章的注资文件，又搬出多年交情，陈志远便押掉厂房、取出毕生积蓄交他周转，误判这是救活公司的唯一出路。钱一到手高德海就人间蒸发，积蓄化为乌有。深夜陈志远在江边写好遗书正欲自尽，却被巡夜人的手电和喝问打断。\n\n陌生男人沈墨找到陈志远，自称专替人讨回公道，要他当面指认高德海。沈墨持枪逼高德海把骗来的钱一分不少地交出来，当场还给陈志远。钱回来了，陈志远回到林素芬身边，夫妻二人重新经营一间小铺子；那场险些家破人亡的纠葛虽已化解，他却再不敢凭“老友的介绍”下决定。",
+            "stages": [
+              {
+                "P": "461",
+                "role": "前置情节"
+              },
+              {
+                "P": "619",
+                "role": "核心情节"
+              },
+              {
+                "P": "621",
+                "role": "后续情节"
+              }
+            ]
+          },
+          "C": {
+            "clause": 2,
+            "label": "从一场严重纠葛中取得圆满结果",
+            "summary": "陌生男人沈墨找到陈志远，自称专替人讨回公道，要他当面指认高德海。沈墨持枪逼高德海把骗来的钱一分不少地交出来，当场还给陈志远。钱回来了，陈志远回到林素芬身边，夫妻二人重新经营一间小铺子；那场险些家破人亡的纠葛虽已化解，他却再不敢凭“老友的介绍”下决定。"
+          }
+        },
+        "characters": [
+          {
+            "symbols": [
+              "A"
+            ],
+            "name": "陈志远",
+            "role": "三十六岁已婚男子，小型建材运输公司老板，深爱妻子，因误信老友而倾家荡产"
+          },
+          {
+            "symbols": [
+              "B"
+            ],
+            "name": "林素芬",
+            "role": "陈志远的妻子，与他感情极深，家中的房贷与母亲的医药费都系于丈夫的生意"
+          },
+          {
+            "symbols": [
+              "A-5"
+            ],
+            "name": "高德海",
+            "role": "陈志远的老友兼公司合伙人，伪造“银行过桥”合同骗走他毕生积蓄的人"
+          },
+          {
+            "symbols": [
+              "AX"
+            ],
+            "name": "沈墨",
+            "role": "来历不明的“打抱不平者”，持枪逼高德海吐出赃款并归还陈志远"
+          }
+        ],
+        "paragraphs": [
+          {
+            "function": "交代已婚处境与破产危机",
+            "text": "陈志远与妻子林素芬结婚六年，感情极深。他的运输公司因替人担保背债，眼看要被清算；他清楚一旦破产，房贷、岳母的医药费和素芬的安稳日子将一并崩塌。为救公司，他把流动资金全数投进老友高德海推荐的“内部过桥”项目。",
+            "basis": [
+              "情节落实",
+              "衔接补写"
+            ],
+            "abc": [
+              "A2"
+            ],
+            "P": "461",
+            "paragraph_id": "R7141-D01"
+          },
+          {
+            "function": "误信失财、自杀被打断",
+            "text": "高德海出示了盖着银行印章的注资文件，又搬出多年交情，陈志远便押掉厂房、取出毕生积蓄交他周转，误判这是救活公司的唯一出路。钱一到手高德海就人间蒸发，积蓄化为乌有。深夜陈志远在江边写好遗书正欲自尽，却被巡夜人的手电和喝问打断。",
+            "basis": [
+              "情节落实",
+              "衔接补写"
+            ],
+            "abc": [
+              "B21"
+            ],
+            "P": "619",
+            "paragraph_id": "R7141-D02"
+          },
+          {
+            "function": "讨回积蓄、纠葛化解",
+            "text": "陌生男人沈墨找到陈志远，自称专替人讨回公道，要他当面指认高德海。沈墨持枪逼高德海把骗来的钱一分不少地交出来，当场还给陈志远。钱回来了，陈志远回到林素芬身边，夫妻二人重新经营一间小铺子；那场险些家破人亡的纠葛虽已化解，他却再不敢凭“老友的介绍”下决定。",
+            "basis": [
+              "情节落实",
+              "C2结局补写"
+            ],
+            "abc": [
+              "C2"
+            ],
+            "P": "621",
+            "paragraph_id": "R7141-D03"
+          }
+        ]
+      }
+    }
+  ],
+  "generation": {
+    "model": "deepseek-flash",
+    "response_id": "d3500b1b-af89-4ea8-bcb5-c2060dc7a615",
+    "status": "completed",
+    "usage": {
+      "input_tokens": 2342,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 2464,
+      "output_tokens_details": {
+        "reasoning_tokens": 1889
+      },
+      "total_tokens": 4806
+    }
+  }
+}

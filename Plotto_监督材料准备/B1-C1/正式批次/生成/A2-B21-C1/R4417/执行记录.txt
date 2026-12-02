@@ -1,0 +1,10 @@
+
+generate_outline.py · 退出码 0
+/Users/hy/Desktop/plotto/Plotto_监督材料准备/B1-C1/正式批次/生成/A2-B21-C1/R4417/R4417_大纲提示词.txt
+/Users/hy/Desktop/plotto/Plotto_监督材料准备/B1-C1/正式批次/生成/A2-B21-C1/R4417/R4417_大纲.json
+/Users/hy/Desktop/plotto/Plotto_监督材料准备/B1-C1/正式批次/生成/A2-B21-C1/R4417/R4417_大纲_阅读版.md
+
+generate_story.py · 退出码 1
+/Users/hy/Desktop/plotto/Plotto_监督材料准备/B1-C1/正式批次/生成/A2-B21-C1/R4417/R4417_正文提示词.txt
+/Users/hy/Desktop/plotto/Plotto_监督材料准备/B1-C1/正式批次/生成/A2-B21-C1/R4417/R4417_正文配置.json
+R4417-D02 的 A2 证据所在 P 不匹配。已保存模型原始 JSON 供核对：R4417_正文_待校验.json

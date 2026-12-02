@@ -1,0 +1,181 @@
+{
+  "chain": [
+    "764",
+    "551",
+    "474"
+  ],
+  "records": [
+    {
+      "row_number": 6194,
+      "B": 12,
+      "C": [
+        1,
+        13
+      ],
+      "stages": [
+        {
+          "P": "764",
+          "source": 8490,
+          "ref": "764",
+          "ref_group": "764",
+          "ref_line": 6509,
+          "en": "A, in order to save his friend, A-2, picks a quarrel with A-2’s enemy, A-3, and slays him · A, in order to protect A-2, slays A-3, quondam enemy of A-2’s, unaware that A-2 and A-3 have composed their differences, and that A-3 has become A-2’s friend and financial backer",
+          "zh": "A，为了救朋友 A-2，与 A-2 的敌人 A-3 发生争执，并将其杀死 · A 为了保护 A-2，杀了 A-2 从前的仇人 A-3。他不知道两人已经和解，A-3 甚至已成为 A-2 的朋友和资助者。",
+          "reviewed": true
+        },
+        {
+          "P": "551",
+          "source": 6509,
+          "en": "A discovers that his wife, B, is the mother of A-2’s son, CH",
+          "zh": "A 发现他的妻子 B 是 A-2 儿子 CH 的母亲。",
+          "reviewed": true
+        },
+        {
+          "P": "474",
+          "source": 5750,
+          "ref": "474",
+          "ref_group": "474",
+          "ref_line": 6511,
+          "en": "A’s wife, B, dies · Tricky so-called spiritualists pretend to materialize the spirit of deceased B in order to influence A to give them money by advice of the supposed B",
+          "zh": "A 的配偶 B 去世 · 几个自称能通灵的骗子假装召来了亡者 B，让 A 以为是 B 在劝自己给这些人钱。原书换角后的英文仍把 B 写作 A 的妻子。",
+          "reviewed": true
+        }
+      ],
+      "outline": {
+        "title": "亡妻的回音",
+        "target_C": 13,
+        "adaptation_constraints": [
+          "在前置或核心情节交代原书证据中的已婚人物、其配偶及婚姻状态。原书证据：A discovers that his wife",
+          "写清谁违背了什么感情承诺、这一事实如何被发现或造成厄运。",
+          "结尾写清已经知道了什么，以及哪一件关键事实到最后仍无法证实或解释。",
+          "采用原书选段和换角关系；如需补足前因后果，以简短、明确的事件承接，注明依据。"
+        ],
+        "masterplot": {
+          "A": {
+            "clause": 2,
+            "label": "已婚的人",
+            "summary": "绸缎庄东家陆昭明与妻子苏婉卿成婚七年，家业安稳。他听说挚友江叔棠遭旧仇韩伯皋逼迫，便上门争执，混乱中将韩伯皋刺死。他不知道江、韩二人早已和解，韩伯皋此时已是江叔棠的朋友和资助人。"
+          },
+          "B": {
+            "clause": 12,
+            "label": "因感情中的不忠而陷入厄运",
+            "summary": "绸缎庄东家陆昭明与妻子苏婉卿成婚七年，家业安稳。他听说挚友江叔棠遭旧仇韩伯皋逼迫，便上门争执，混乱中将韩伯皋刺死。他不知道江、韩二人早已和解，韩伯皋此时已是江叔棠的朋友和资助人。\n\n陆昭明替江叔棠清点旧物，从产婆的字据和信中笔迹认出：江叔棠的儿子江念祖，生母正是自己的妻子苏婉卿；她婚前与江叔棠有过一段，始终没有告诉他。\n\n苏婉卿病故后，几个自称能通灵的人假称召来亡妻，以苏婉卿的口吻劝陆昭明布施；他因此把大半家产交给这些人。后来他识破骗局，钱财已追不回来。他最终确知妻子是江念祖的生母，但江念祖的生父究竟是谁、苏婉卿与江叔棠的旧情到过什么地步，他至死也无法证实。",
+            "stages": [
+              {
+                "P": "764",
+                "role": "前置情节"
+              },
+              {
+                "P": "551",
+                "role": "核心情节"
+              },
+              {
+                "P": "474",
+                "role": "后续情节"
+              }
+            ]
+          },
+          "C": {
+            "clause": 13,
+            "label": "最终面对无法解释的谜团",
+            "summary": "苏婉卿病故后，几个自称能通灵的人假称召来亡妻，以苏婉卿的口吻劝陆昭明布施；他因此把大半家产交给这些人。后来他识破骗局，钱财已追不回来。他最终确知妻子是江念祖的生母，但江念祖的生父究竟是谁、苏婉卿与江叔棠的旧情到过什么地步，他至死也无法证实。"
+          }
+        },
+        "characters": [
+          {
+            "symbols": [
+              "A"
+            ],
+            "name": "陆昭明",
+            "role": "绸缎庄东家，已婚，苏婉卿的丈夫，江叔棠的挚友；为救朋友而杀人，后被亡妻之名所骗"
+          },
+          {
+            "symbols": [
+              "A-2"
+            ],
+            "name": "江叔棠",
+            "role": "陆昭明的挚友，商人，江念祖名义上的父亲；与韩伯皋已经和解，并接受了他的资助"
+          },
+          {
+            "symbols": [
+              "A-3"
+            ],
+            "name": "韩伯皋",
+            "role": "江叔棠从前的仇人，后来和解，并成为江叔棠的朋友和资助人；被陆昭明杀死"
+          },
+          {
+            "symbols": [
+              "B"
+            ],
+            "name": "苏婉卿",
+            "role": "陆昭明的妻子，江念祖的生母；她隐瞒了婚前与江叔棠的旧情"
+          },
+          {
+            "symbols": [
+              "CH"
+            ],
+            "name": "江念祖",
+            "role": "江叔棠的儿子，生母为苏婉卿，身世是陆昭明查不清的谜团"
+          }
+        ],
+        "paragraphs": [
+          {
+            "function": "交代已婚处境与为友杀人",
+            "text": "绸缎庄东家陆昭明与妻子苏婉卿成婚七年，家业安稳。他听说挚友江叔棠遭旧仇韩伯皋逼迫，便上门争执，混乱中将韩伯皋刺死。他不知道江、韩二人早已和解，韩伯皋此时已是江叔棠的朋友和资助人。",
+            "basis": [
+              "情节落实",
+              "衔接补写"
+            ],
+            "abc": [
+              "A2"
+            ],
+            "P": "764",
+            "paragraph_id": "R6194-D01"
+          },
+          {
+            "function": "关键发现",
+            "text": "陆昭明替江叔棠清点旧物，从产婆的字据和信中笔迹认出：江叔棠的儿子江念祖，生母正是自己的妻子苏婉卿；她婚前与江叔棠有过一段，始终没有告诉他。",
+            "basis": [
+              "情节落实",
+              "衔接补写"
+            ],
+            "abc": [
+              "B12"
+            ],
+            "P": "551",
+            "paragraph_id": "R6194-D02"
+          },
+          {
+            "function": "亡妻之名被骗与谜团收束",
+            "text": "苏婉卿病故后，几个自称能通灵的人假称召来亡妻，以苏婉卿的口吻劝陆昭明布施；他因此把大半家产交给这些人。后来他识破骗局，钱财已追不回来。他最终确知妻子是江念祖的生母，但江念祖的生父究竟是谁、苏婉卿与江叔棠的旧情到过什么地步，他至死也无法证实。",
+            "basis": [
+              "情节落实",
+              "C13结局补写"
+            ],
+            "abc": [
+              "C13"
+            ],
+            "P": "474",
+            "paragraph_id": "R6194-D03"
+          }
+        ]
+      }
+    }
+  ],
+  "generation": {
+    "model": "deepseek-flash",
+    "response_id": "cdec3bbb-0210-41eb-8255-bdbc33c70a8d",
+    "status": "completed",
+    "usage": {
+      "input_tokens": 2399,
+      "input_tokens_details": {
+        "cached_tokens": 384
+      },
+      "output_tokens": 1911,
+      "output_tokens_details": {
+        "reasoning_tokens": 1229
+      },
+      "total_tokens": 4310
+    }
+  }
+}

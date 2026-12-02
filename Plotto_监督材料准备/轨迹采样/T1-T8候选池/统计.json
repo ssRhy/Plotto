@@ -1,0 +1,62 @@
+{
+  "input_fast_pool_records": 7704,
+  "distinct_number_sequences": 7691,
+  "distinct_effective_route_records": 7704,
+  "tasks": {
+    "T1": {
+      "blocks": 7704,
+      "candidates": 7704,
+      "subsets": {}
+    },
+    "T2": {
+      "blocks": 1,
+      "candidates": 46,
+      "subsets": {}
+    },
+    "T3": {
+      "blocks": 217,
+      "candidates": 262,
+      "subsets": {
+        "both_with_opening_A2_signal": 10
+      }
+    },
+    "T4": {
+      "blocks": 2141,
+      "candidates": 4634,
+      "subsets": {
+        "disjoint_C_indices": 3955
+      }
+    },
+    "T5": {
+      "blocks": 59,
+      "candidates": 620209,
+      "subsets": {
+        "lead_and_core_differ": 605053,
+        "both_with_opening_A2_signal": 1525,
+        "lead_and_core_differ_with_A2_signals": 786
+      }
+    },
+    "T6": {
+      "blocks": 56,
+      "candidates": 2743476,
+      "subsets": {
+        "distinct_core_pairs": 95997
+      }
+    },
+    "T7": {
+      "blocks": 2375,
+      "candidates": 191476,
+      "subsets": {
+        "same_position": 104639,
+        "different_position": 86837
+      }
+    },
+    "T8": {
+      "blocks": 36,
+      "candidates": 40,
+      "subsets": {
+        "same_number_variants": 4
+      }
+    }
+  }
+}

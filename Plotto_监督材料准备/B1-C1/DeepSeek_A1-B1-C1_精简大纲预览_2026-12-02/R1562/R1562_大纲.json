@@ -1,0 +1,174 @@
+{
+  "chain": [
+    "125b",
+    "114",
+    "604"
+  ],
+  "records": [
+    {
+      "row_number": 1562,
+      "B": 1,
+      "C": [
+        1,
+        5
+      ],
+      "stages": [
+        {
+          "P": "125b",
+          "source": 2490,
+          "ref": "125",
+          "ref_group": "125",
+          "ref_line": 2389,
+          "en": "B, in love with A who is forgetful and absent-minded, is asked by A to marry him. B tells A to call on her for his answer on a certain day at a certain hour. If he can remember to come, B is resolved to accept him",
+          "zh": "B 爱着健忘而心不在焉的 A。A 向 B 求婚，B 请他在指定的日子和时刻上门听答复。B 决定，A 只要能记得来，她就答应。",
+          "reviewed": true
+        },
+        {
+          "P": "114",
+          "source": 2389,
+          "en": "B informs A, the man she loves, that he will lose her love unless he overcomes his lack of enterprise and makes the determination to win his dominant trait",
+          "zh": "B 告诉自己所爱的 A，除非 A 克服不够进取的毛病，把争取成功的决心变成自己最鲜明的特质，否则他会失去她的爱。",
+          "reviewed": true
+        },
+        {
+          "P": "604",
+          "source": 7083,
+          "ref": "604",
+          "ref_group": "604",
+          "ref_line": 2392,
+          "en": "A is in the employ of A-8, a man in whom he has implicit confidence · A, employed by A-8, comes to work one morning and finds the office in the hands of federal agents, A-6, A-6 · A’s employer, A-8, has been “using the mails to defraud”",
+          "zh": "A 受雇于 A-8，对 A-8 完全信任 · A， A-8 的雇员，一天早上来上班，发现办公室落入联邦探员 A-6、 A-6 的手中 · A 的雇主 A-8 一直在“利用邮件进行诈骗”。",
+          "reviewed": true
+        }
+      ],
+      "outline": {
+        "title": "迟到的答复",
+        "target_C": 1,
+        "adaptation_constraints": [
+          "P125b 保留求婚、约定具体时点、B 私下愿意在 A 记得赴约时答应。P114 由 B 把主动争取设为感情条件，并推动 A 承接一项具体困难行动。",
+          "P604 保持 A 信任雇主、上班才发现办公室被探员查封、获知雇主一直借邮件诈骗的顺序。让损失来自 A 为兑现 P114 的承诺而承担的具体责任。",
+          "独立选取人名、职业与场景。关键角色和情节按有效原文。A1、B1、C1 各在最能提供直接证据的大纲条目中标一次。"
+        ],
+        "masterplot": {
+          "A": {
+            "clause": 1,
+            "label": "恋爱中的人",
+            "origin": "A1-B1-C1 原书链清单的写作设定",
+            "summary": "沈知远向林晚棠求婚；林晚棠因他健忘散漫，请他在下月初七午后三点准时上门听答复，心里已决定：只要他记得来，便答应他。"
+          },
+          "B": {
+            "clause": 1,
+            "label": "为获得许诺的奖赏而着手一项艰难的行动",
+            "origin": "对照页核心 B",
+            "summary": "沈知远向林晚棠求婚；林晚棠因他健忘散漫，请他在下月初七午后三点准时上门听答复，心里已决定：只要他记得来，便答应他。\n\n林晚棠告诉沈知远，若他再不改掉不够进取的毛病、把争取成功的决心变成最鲜明的特质，便会失去她的爱。沈知远为证明自己，决定全力替公司拿下一笔大业务。\n\n沈知远受雇于贺崇山并对其深信不疑；一日早晨他到公司上班，发现办公室已被联邦探员陈锋查封，才得知贺崇山一直利用邮件进行诈骗。沈知远因替贺崇山经手客户承诺而承担连带责任，不仅升职无望，更失去了按时赴约的资格。",
+            "stages": [
+              {
+                "P": "125b",
+                "role": "前置情节"
+              },
+              {
+                "P": "114",
+                "role": "核心情节"
+              },
+              {
+                "P": "604",
+                "role": "后续情节"
+              }
+            ]
+          },
+          "C": {
+            "clause": 1,
+            "label": "在一项不幸的事业中付出惨重代价",
+            "origin": "从对照页结局索引选定",
+            "summary": "沈知远受雇于贺崇山并对其深信不疑；一日早晨他到公司上班，发现办公室已被联邦探员陈锋查封，才得知贺崇山一直利用邮件进行诈骗。沈知远因替贺崇山经手客户承诺而承担连带责任，不仅升职无望，更失去了按时赴约的资格。"
+          }
+        },
+        "characters": [
+          {
+            "symbols": [
+              "A"
+            ],
+            "name": "沈知远",
+            "role": "健忘而心不在焉的求婚者，信任雇主的公司职员"
+          },
+          {
+            "symbols": [
+              "B"
+            ],
+            "name": "林晚棠",
+            "role": "沈知远所爱的女子，以赴约为条件答复求婚"
+          },
+          {
+            "symbols": [
+              "A-8"
+            ],
+            "name": "贺崇山",
+            "role": "沈知远非常信任的雇主，利用邮件进行诈骗"
+          },
+          {
+            "symbols": [
+              "A-6"
+            ],
+            "name": "陈锋",
+            "role": "负责查封与调查的联邦探员"
+          }
+        ],
+        "paragraphs": [
+          {
+            "P": "125b",
+            "function": "约定答复条件",
+            "text": "沈知远向林晚棠求婚；林晚棠因他健忘散漫，请他在下月初七午后三点准时上门听答复，心里已决定：只要他记得来，便答应他。",
+            "basis": [
+              "情节落实"
+            ],
+            "abc": [
+              "A1"
+            ],
+            "paragraph_id": "R1562-D01"
+          },
+          {
+            "P": "114",
+            "function": "以感情为条件逼出行动",
+            "text": "林晚棠告诉沈知远，若他再不改掉不够进取的毛病、把争取成功的决心变成最鲜明的特质，便会失去她的爱。沈知远为证明自己，决定全力替公司拿下一笔大业务。",
+            "basis": [
+              "情节落实"
+            ],
+            "abc": [
+              "B1"
+            ],
+            "paragraph_id": "R1562-D02"
+          },
+          {
+            "P": "604",
+            "function": "信任崩塌与代价落实",
+            "text": "沈知远受雇于贺崇山并对其深信不疑；一日早晨他到公司上班，发现办公室已被联邦探员陈锋查封，才得知贺崇山一直利用邮件进行诈骗。沈知远因替贺崇山经手客户承诺而承担连带责任，不仅升职无望，更失去了按时赴约的资格。",
+            "basis": [
+              "情节落实",
+              "C1代价补写"
+            ],
+            "abc": [
+              "C1"
+            ],
+            "paragraph_id": "R1562-D03"
+          }
+        ]
+      }
+    }
+  ],
+  "generation": {
+    "model": "deepseek-flash",
+    "response_id": "60f24e05-7898-4161-8fe7-af567cd3338a",
+    "status": "completed",
+    "usage": {
+      "input_tokens": 2077,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 464,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 2541
+    }
+  }
+}

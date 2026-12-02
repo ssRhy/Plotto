@@ -1,0 +1,174 @@
+{
+  "chain": [
+    "549",
+    "551",
+    "474"
+  ],
+  "records": [
+    {
+      "row_number": 6188,
+      "B": 12,
+      "C": [
+        1,
+        13
+      ],
+      "stages": [
+        {
+          "P": "549",
+          "source": 6496,
+          "ref": "549",
+          "ref_group": "549",
+          "ref_line": 6509,
+          "en": "A is married to B, and his ideal is faithfulness · A’s wife, B, elopes with his friend, A-2, a man more successful in business than A",
+          "zh": "A 与 B 结婚，他的理想是忠诚 · A 的妻子 B 与他的朋友 A-2 私奔， A-2 是一个比 A 生意更成功的男人。",
+          "reviewed": true
+        },
+        {
+          "P": "551",
+          "source": 6509,
+          "en": "A discovers that his wife, B, is the mother of A-2’s son, CH",
+          "zh": "A 发现他的妻子 B 是 A-2 儿子 CH 的母亲。",
+          "reviewed": true
+        },
+        {
+          "P": "474",
+          "source": 5750,
+          "ref": "474",
+          "ref_group": "474",
+          "ref_line": 6511,
+          "en": "A’s wife, B, dies · Tricky so-called spiritualists pretend to materialize the spirit of deceased B in order to influence A to give them money by advice of the supposed B",
+          "zh": "A 的配偶 B 去世 · 几个自称能通灵的骗子假装召来了亡者 B，让 A 以为是 B 在劝自己给这些人钱。原书换角后的英文仍把 B 写作 A 的妻子。",
+          "reviewed": true
+        }
+      ],
+      "outline": {
+        "title": "亡妻的灵语",
+        "target_C": 13,
+        "adaptation_constraints": [
+          "在前置或核心情节交代原书证据中的已婚人物、其配偶及婚姻状态。原书证据：A is married to；A discovers that his wife",
+          "写清谁违背了什么感情承诺、这一事实如何被发现或造成厄运。",
+          "结尾写清已经知道了什么，以及哪一件关键事实到最后仍无法证实或解释。",
+          "采用原书选段和换角关系；如需补足前因后果，以简短、明确的事件承接，注明依据。"
+        ],
+        "masterplot": {
+          "A": {
+            "clause": 2,
+            "label": "已婚的人",
+            "summary": "程砚清与顾曼青结婚，他把夫妻忠诚视作不可破的约定；顾曼青却与程砚清那位生意更成功的旧友陆秉文私奔。"
+          },
+          "B": {
+            "clause": 12,
+            "label": "因感情中的不忠而陷入厄运",
+            "summary": "程砚清与顾曼青结婚，他把夫妻忠诚视作不可破的约定；顾曼青却与程砚清那位生意更成功的旧友陆秉文私奔。\n\n程砚清追查妻子下落时，从陆家旧仆交出的出生文书和照片中确认：顾曼青正是陆秉文之子陆念安的生母，二人早有私情；他此前为陆秉文担保的债务随之爆发，印务馆倒闭，程砚清由此陷入厄运。\n\n顾曼青病逝后，几名自称能通灵的人假称召来她的亡魂，借“曼青”的口吻劝程砚清把钱交给他们；程砚清先付巨款，后识破他们用暗线、口技和伪造笔迹行骗，却追不回钱款。最终他确知顾曼青曾背叛自己、也确知灵媒是骗子，但始终无法证实顾曼青临终那封未署名的悔过信是否真出自她手。",
+            "stages": [
+              {
+                "P": "549",
+                "role": "前置情节"
+              },
+              {
+                "P": "551",
+                "role": "核心情节"
+              },
+              {
+                "P": "474",
+                "role": "后续情节"
+              }
+            ]
+          },
+          "C": {
+            "clause": 13,
+            "label": "最终面对无法解释的谜团",
+            "summary": "顾曼青病逝后，几名自称能通灵的人假称召来她的亡魂，借“曼青”的口吻劝程砚清把钱交给他们；程砚清先付巨款，后识破他们用暗线、口技和伪造笔迹行骗，却追不回钱款。最终他确知顾曼青曾背叛自己、也确知灵媒是骗子，但始终无法证实顾曼青临终那封未署名的悔过信是否真出自她手。"
+          }
+        },
+        "characters": [
+          {
+            "symbols": [
+              "A"
+            ],
+            "name": "程砚清",
+            "role": "主人公，已婚的印务馆经营者，把夫妻忠诚视为理想"
+          },
+          {
+            "symbols": [
+              "A-2"
+            ],
+            "name": "陆秉文",
+            "role": "程砚清的旧友，生意更成功的商人，与顾曼青私奔并为陆念安生父"
+          },
+          {
+            "symbols": [
+              "B"
+            ],
+            "name": "顾曼青",
+            "role": "程砚清的妻子，后与陆秉文私奔，病逝"
+          },
+          {
+            "symbols": [
+              "CH"
+            ],
+            "name": "陆念安",
+            "role": "陆秉文之子，程砚清后来发现其生母是顾曼青"
+          }
+        ],
+        "paragraphs": [
+          {
+            "function": "交代婚姻与私奔",
+            "text": "程砚清与顾曼青结婚，他把夫妻忠诚视作不可破的约定；顾曼青却与程砚清那位生意更成功的旧友陆秉文私奔。",
+            "basis": [
+              "情节落实"
+            ],
+            "abc": [
+              "A2"
+            ],
+            "P": "549",
+            "paragraph_id": "R6188-D01"
+          },
+          {
+            "function": "发现私情与厄运根源",
+            "text": "程砚清追查妻子下落时，从陆家旧仆交出的出生文书和照片中确认：顾曼青正是陆秉文之子陆念安的生母，二人早有私情；他此前为陆秉文担保的债务随之爆发，印务馆倒闭，程砚清由此陷入厄运。",
+            "basis": [
+              "情节落实",
+              "衔接补写"
+            ],
+            "abc": [
+              "B12"
+            ],
+            "P": "551",
+            "paragraph_id": "R6188-D02"
+          },
+          {
+            "function": "亡妻灵媒骗局与最终谜团",
+            "text": "顾曼青病逝后，几名自称能通灵的人假称召来她的亡魂，借“曼青”的口吻劝程砚清把钱交给他们；程砚清先付巨款，后识破他们用暗线、口技和伪造笔迹行骗，却追不回钱款。最终他确知顾曼青曾背叛自己、也确知灵媒是骗子，但始终无法证实顾曼青临终那封未署名的悔过信是否真出自她手。",
+            "basis": [
+              "情节落实",
+              "衔接补写",
+              "C13结局补写"
+            ],
+            "abc": [
+              "C13"
+            ],
+            "P": "474",
+            "paragraph_id": "R6188-D03"
+          }
+        ]
+      }
+    }
+  ],
+  "generation": {
+    "model": "deepseek-flash",
+    "response_id": "443fda73-445a-4f8b-aaa6-b0c1cfe18183",
+    "status": "completed",
+    "usage": {
+      "input_tokens": 2297,
+      "input_tokens_details": {
+        "cached_tokens": 384
+      },
+      "output_tokens": 4543,
+      "output_tokens_details": {
+        "reasoning_tokens": 3950
+      },
+      "total_tokens": 6840
+    }
+  }
+}

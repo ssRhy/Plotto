@@ -1,0 +1,168 @@
+{
+  "chain": [
+    "20a",
+    "111",
+    "628"
+  ],
+  "records": [
+    {
+      "row_number": 1536,
+      "B": 1,
+      "C": [
+        1,
+        4
+      ],
+      "stages": [
+        {
+          "P": "20a",
+          "source": 1466,
+          "ref": "20a",
+          "ref_group": "20a",
+          "ref_line": 2367,
+          "en": "A seeks to buy an object, X, from B, an object he greatly desires. B will not sell · A and B, while engaged in a commercial transaction, fall in love",
+          "zh": "A 想从 B 手里买下自己非常中意的物件 X，B 却不肯卖 · A 和 B，同时从事商业交易，坠入爱河。",
+          "reviewed": true
+        },
+        {
+          "P": "111",
+          "source": 2367,
+          "en": "A, in love with B, is required by F-B, father of B, to secure a certain amount of money before he will be seriously considered as a son-in-law",
+          "zh": "A 爱上了 B。B 的父亲 F-B 要求 A 先弄到一笔数目确定的钱，才肯认真考虑让他做女婿。",
+          "reviewed": true
+        },
+        {
+          "P": "628",
+          "source": 7279,
+          "ref": "628",
+          "ref_group": "628",
+          "ref_line": 2370,
+          "en": "A, in need of money to finance an enterprise, holds up a stage · A, robbing a stage, discovers that B, who knows and recognizes him, is one of the passengers",
+          "zh": "A 为一项计划筹钱，拦路抢劫一辆驿车 · A 在抢劫驿车时发现，乘客中有认识并认出了他的 B。",
+          "reviewed": true
+        }
+      ],
+      "outline": {
+        "title": "驿车劫",
+        "target_C": 1,
+        "adaptation_constraints": [
+          "P20a 保留求购珍爱物件被拒和交易中相爱。P111 给出明确筹资数额、意在获得婚事考虑的许诺和 A 为此采取的筹款行动。",
+          "P628 因筹款受挫拦抢驿车或承担相同功能的交通工具，在乘客中发现认出他的 B。写清行动反噬和已经兑现的严重后果。",
+          "独立选取人名、职业与场景。关键角色和情节按有效原文。A1、B1、C1 各在最能提供直接证据的大纲条目中标一次。"
+        ],
+        "masterplot": {
+          "A": {
+            "clause": 1,
+            "label": "恋爱中的人",
+            "origin": "A1-B1-C1 原书链清单的写作设定",
+            "summary": "沈砚舟屡次登门，想出高价买下陆清漪手中那支祖传白玉簪，陆清漪执意不卖；两人却在为文具店盘货、议价的往来中互生情意。"
+          },
+          "B": {
+            "clause": 1,
+            "label": "为获得许诺的奖赏而着手一项艰难的行动",
+            "origin": "对照页核心 B",
+            "summary": "沈砚舟屡次登门，想出高价买下陆清漪手中那支祖传白玉簪，陆清漪执意不卖；两人却在为文具店盘货、议价的往来中互生情意。\n\n沈砚舟爱上陆清漪，陆伯衡放话：他若能在三个月内弄到五千银元存入银行，才肯认真考虑婚嫁；沈砚舟挪借无果、赌债又起，暗中筹划劫驿车筹款。\n\n沈砚舟蒙面拦下开往省城的驿车，翻开车帘却见陆清漪坐在乘客中，她一眼认出他的声音和手上旧疤；行动败露，沈砚舟当场被捕，陆伯衡以“劫匪”为由彻底断婚约，陆清漪携簪远走，沈砚舟被判十年苦役、家产充公。",
+            "stages": [
+              {
+                "P": "20a",
+                "role": "前置情节"
+              },
+              {
+                "P": "111",
+                "role": "核心情节"
+              },
+              {
+                "P": "628",
+                "role": "后续情节"
+              }
+            ]
+          },
+          "C": {
+            "clause": 1,
+            "label": "在一项不幸的事业中付出惨重代价",
+            "origin": "从对照页结局索引选定",
+            "summary": "沈砚舟蒙面拦下开往省城的驿车，翻开车帘却见陆清漪坐在乘客中，她一眼认出他的声音和手上旧疤；行动败露，沈砚舟当场被捕，陆伯衡以“劫匪”为由彻底断婚约，陆清漪携簪远走，沈砚舟被判十年苦役、家产充公。"
+          }
+        },
+        "characters": [
+          {
+            "symbols": [
+              "A"
+            ],
+            "name": "沈砚舟",
+            "role": "洋行小开，恋爱中的主人公；为娶陆清漪而筹款，最终动手抢劫驿车"
+          },
+          {
+            "symbols": [
+              "B"
+            ],
+            "name": "陆清漪",
+            "role": "陆家女儿，沈砚舟所爱之人；持有沈砚舟求购的祖传玉簪"
+          },
+          {
+            "symbols": [
+              "F-B"
+            ],
+            "name": "陆伯衡",
+            "role": "陆清漪的父亲，提出以五千银元存款作为准女婿条件的商人"
+          }
+        ],
+        "paragraphs": [
+          {
+            "P": "20a",
+            "function": "前置情节：求购被拒、交易生情",
+            "text": "沈砚舟屡次登门，想出高价买下陆清漪手中那支祖传白玉簪，陆清漪执意不卖；两人却在为文具店盘货、议价的往来中互生情意。",
+            "basis": [
+              "情节落实"
+            ],
+            "abc": [
+              "A1"
+            ],
+            "paragraph_id": "R1536-D01"
+          },
+          {
+            "P": "111",
+            "function": "核心情节：婚事条件与筹款行动",
+            "text": "沈砚舟爱上陆清漪，陆伯衡放话：他若能在三个月内弄到五千银元存入银行，才肯认真考虑婚嫁；沈砚舟挪借无果、赌债又起，暗中筹划劫驿车筹款。",
+            "basis": [
+              "情节落实",
+              "衔接补写"
+            ],
+            "abc": [
+              "B1"
+            ],
+            "paragraph_id": "R1536-D02"
+          },
+          {
+            "P": "628",
+            "function": "后续情节：劫车败露、代价兑现",
+            "text": "沈砚舟蒙面拦下开往省城的驿车，翻开车帘却见陆清漪坐在乘客中，她一眼认出他的声音和手上旧疤；行动败露，沈砚舟当场被捕，陆伯衡以“劫匪”为由彻底断婚约，陆清漪携簪远走，沈砚舟被判十年苦役、家产充公。",
+            "basis": [
+              "情节落实",
+              "C1代价补写"
+            ],
+            "abc": [
+              "C1"
+            ],
+            "paragraph_id": "R1536-D03"
+          }
+        ]
+      }
+    }
+  ],
+  "generation": {
+    "model": "deepseek-flash",
+    "response_id": "22b84dea-22c1-47e3-b55f-858a2fd521b7",
+    "status": "completed",
+    "usage": {
+      "input_tokens": 2001,
+      "input_tokens_details": {
+        "cached_tokens": 1280
+      },
+      "output_tokens": 511,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 2512
+    }
+  }
+}

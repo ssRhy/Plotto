@@ -1,0 +1,38 @@
+{
+  "families_proposed": 3,
+  "neighbors_reviewed": 21,
+  "direct_candidate_pairs_reviewed": 25,
+  "protected_P": 22,
+  "scanned_routes": 25916,
+  "route_assignments": {
+    "quarantine_related_only": 748,
+    "unknown_test": 80,
+    "available_outside_pilot_embargo": 25058,
+    "unknown_dev": 30
+  },
+  "strict_routes_excluded": 400,
+  "strict_routes_available_outside_embargo": 8985,
+  "known_B_anchors": {
+    "50": 5,
+    "2": 2
+  },
+  "core_B_reviews_in_pilot": 16,
+  "core_B_reviews_not_previously_graded": 3,
+  "route_B_reviews_in_pilot": 18,
+  "route_B_reviews_not_previously_graded": 12,
+  "reviewed_B_contrasts": {
+    "outline_pilot_needs_small_bridge": 2,
+    "outline_pilot_needs_shared_C_check": 1,
+    "defer_shared_misidentification": 1,
+    "defer_shared_judgment": 1,
+    "defer_contradicted_B39": 1,
+    "defer_missing_B56_consequence": 1,
+    "defer_shared_obligation": 1
+  },
+  "pilot_pairs": {
+    "C": 2,
+    "chain": 2,
+    "B": 3
+  },
+  "human_confirmed": 0
+}

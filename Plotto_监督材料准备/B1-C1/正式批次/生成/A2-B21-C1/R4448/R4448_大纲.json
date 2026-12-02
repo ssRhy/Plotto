@@ -1,0 +1,183 @@
+{
+  "chain": [
+    "836",
+    "385b",
+    "576b"
+  ],
+  "records": [
+    {
+      "row_number": 4448,
+      "B": 21,
+      "C": [
+        1
+      ],
+      "stages": [
+        {
+          "P": "836",
+          "source": 9194,
+          "ref": "836 ch A to B & A-2 to B-2",
+          "ref_group": "836 ch A to B & A-2 to B-2",
+          "ref_line": 4954,
+          "operations": [
+            {
+              "type": "change",
+              "changes": [
+                {
+                  "from": "A",
+                  "to": "B",
+                  "last": false
+                },
+                {
+                  "from": "A-2",
+                  "to": "B-2",
+                  "last": false
+                }
+              ]
+            }
+          ],
+          "en": "B meets with unhappy experiences when he tries to help his friend, B-2, who has fallen into misfortune",
+          "zh": "B 在试图帮助陷入不幸的朋友 B-2 时遇到了不愉快的经历。",
+          "reviewed": true
+        },
+        {
+          "P": "385b",
+          "source": 4954,
+          "en": "A is asked by B-2 a friend of his deceased wife, B, for a bundle of love letters which B-2 had given to B for safe-keeping · A, husband of B, suspects B of receiving love letters—and discovers that the letters were merely being held by B for B-2 for safe-keeping",
+          "zh": "B-2 是 A 已故妻子 B 的朋友，曾把一捆情书交给 B 保管，如今来找 A 讨回这些信 · B 的丈夫 A 本以为 B 收到了情书，后来发现她只是在替 B-2 保管。",
+          "reviewed": true
+        },
+        {
+          "P": "576b",
+          "source": 6787,
+          "ref": "576a, b",
+          "ref_group": "576a, b",
+          "ref_line": 4959,
+          "en": "A, mistakenly supposing his beloved wife, B, is dead, kills himself · B, discovering that her husband, A, is dead, commits suicide",
+          "zh": "A，误以为深爱的妻子 B 已死，自杀身亡 · B，发现丈夫 A 已死，自杀身亡。",
+          "reviewed": true
+        }
+      ],
+      "outline": {
+        "title": "一束旧信",
+        "target_C": 1,
+        "adaptation_constraints": [
+          "在前置或核心情节交代原书证据中的已婚人物、其配偶及婚姻状态。原书证据：A, husband of",
+          "写清谁基于什么线索误判了什么，及这个判断怎样推动了造成厄运的行动。",
+          "结尾写清因该行动而已经付出的具体、严重代价。",
+          "采用原书选段和换角关系；如需补足前因后果，以简短、明确的事件承接，注明依据。"
+        ],
+        "masterplot": {
+          "A": {
+            "clause": 2,
+            "label": "已婚的人",
+            "summary": "苏曼卿的旧友陆仲平因替人作保背债、又染肺病，被债主追索，便把一束会牵累他人的旧情书托苏曼卿代藏；苏曼卿念旧谊收进妆奁。丈夫沈砚清撞见陌生男子笔迹的厚札和妻子闪避的神色，误判妻子私藏情书、与人私通，冷言相向，并借口养病把她送上了开往苏州的夜航船。"
+          },
+          "B": {
+            "clause": 21,
+            "label": "因判断错误而陷入厄运",
+            "summary": "苏曼卿的旧友陆仲平因替人作保背债、又染肺病，被债主追索，便把一束会牵累他人的旧情书托苏曼卿代藏；苏曼卿念旧谊收进妆奁。丈夫沈砚清撞见陌生男子笔迹的厚札和妻子闪避的神色，误判妻子私藏情书、与人私通，冷言相向，并借口养病把她送上了开往苏州的夜航船。\n\n陆仲平登门讨回那束信，沈砚清当面拆看，才知信是陆仲平与旁人的多年旧札，苏曼卿只是替人保管。误会当场解开，沈砚清悔恨交加赶去码头，船已离岸。\n\n夜航船半途失火沉没，报上登出女客遇难名单，沈砚清凭一只要交给妻子的玉镯认定苏曼卿已死，痛悔之下服毒自尽。苏曼卿当日因故误了船期、被人救起，归来只见丈夫尸身，遂投河殉死；一束代藏的信与一场误判，最终夺去夫妻两条性命。",
+            "stages": [
+              {
+                "P": "836",
+                "role": "前置情节"
+              },
+              {
+                "P": "385b",
+                "role": "核心情节"
+              },
+              {
+                "P": "576b",
+                "role": "后续情节"
+              }
+            ]
+          },
+          "C": {
+            "clause": 1,
+            "label": "在一项不幸的事业中付出惨重代价",
+            "summary": "夜航船半途失火沉没，报上登出女客遇难名单，沈砚清凭一只要交给妻子的玉镯认定苏曼卿已死，痛悔之下服毒自尽。苏曼卿当日因故误了船期、被人救起，归来只见丈夫尸身，遂投河殉死；一束代藏的信与一场误判，最终夺去夫妻两条性命。"
+          }
+        },
+        "characters": [
+          {
+            "symbols": [
+              "A"
+            ],
+            "name": "沈砚清",
+            "role": "苏曼卿的丈夫，印书局协理，因多疑而误判妻子不忠"
+          },
+          {
+            "symbols": [
+              "B"
+            ],
+            "name": "苏曼卿",
+            "role": "沈砚清之妻，为旧友代藏信札，酿成误会"
+          },
+          {
+            "symbols": [
+              "B-2"
+            ],
+            "name": "陆仲平",
+            "role": "苏曼卿的旧友，作保背债、染病的落难琴师，把一束旧信札寄存在苏曼卿处"
+          }
+        ],
+        "paragraphs": [
+          {
+            "function": "交代婚姻状况并埋下误判",
+            "text": "苏曼卿的旧友陆仲平因替人作保背债、又染肺病，被债主追索，便把一束会牵累他人的旧情书托苏曼卿代藏；苏曼卿念旧谊收进妆奁。丈夫沈砚清撞见陌生男子笔迹的厚札和妻子闪避的神色，误判妻子私藏情书、与人私通，冷言相向，并借口养病把她送上了开往苏州的夜航船。",
+            "basis": [
+              "情节落实",
+              "衔接补写"
+            ],
+            "abc": [
+              "A2"
+            ],
+            "P": "836",
+            "paragraph_id": "R4448-D01"
+          },
+          {
+            "function": "核心情节·当面拆信识破误会",
+            "text": "陆仲平登门讨回那束信，沈砚清当面拆看，才知信是陆仲平与旁人的多年旧札，苏曼卿只是替人保管。误会当场解开，沈砚清悔恨交加赶去码头，船已离岸。",
+            "basis": [
+              "情节落实"
+            ],
+            "abc": [
+              "B21"
+            ],
+            "P": "385b",
+            "paragraph_id": "R4448-D02"
+          },
+          {
+            "function": "误认死讯·夫妻双双殉命",
+            "text": "夜航船半途失火沉没，报上登出女客遇难名单，沈砚清凭一只要交给妻子的玉镯认定苏曼卿已死，痛悔之下服毒自尽。苏曼卿当日因故误了船期、被人救起，归来只见丈夫尸身，遂投河殉死；一束代藏的信与一场误判，最终夺去夫妻两条性命。",
+            "basis": [
+              "情节落实",
+              "衔接补写",
+              "C1代价补写"
+            ],
+            "abc": [
+              "C1"
+            ],
+            "P": "576b",
+            "paragraph_id": "R4448-D03"
+          }
+        ]
+      }
+    }
+  ],
+  "generation": {
+    "model": "deepseek-flash",
+    "response_id": "052cf57a-5a39-4b6c-bc93-92fa222cdce7",
+    "status": "completed",
+    "usage": {
+      "input_tokens": 2394,
+      "input_tokens_details": {
+        "cached_tokens": 384
+      },
+      "output_tokens": 3469,
+      "output_tokens_details": {
+        "reasoning_tokens": 2973
+      },
+      "total_tokens": 5863
+    }
+  }
+}

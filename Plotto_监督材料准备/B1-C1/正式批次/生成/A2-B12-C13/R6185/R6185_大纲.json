@@ -1,0 +1,185 @@
+{
+  "chain": [
+    "397",
+    "551",
+    "474"
+  ],
+  "records": [
+    {
+      "row_number": 6185,
+      "B": 12,
+      "C": [
+        1,
+        13
+      ],
+      "stages": [
+        {
+          "P": "397",
+          "source": 5065,
+          "ref": "397 ch A-3 to A-2",
+          "ref_group": "397 ch A-3 to A-2",
+          "ref_line": 6509,
+          "operations": [
+            {
+              "type": "change",
+              "changes": [
+                {
+                  "from": "A-3",
+                  "to": "A-2",
+                  "last": false
+                }
+              ]
+            }
+          ],
+          "en": "B, married to A, has a flirtation with A-2, unmarried · Married B is away with unmarried A-2 when A-2 suddenly dies",
+          "zh": "B，与 A 结婚，与 A-2 调情，未婚 · 已婚的 B 和未婚的 A-2 一起外出时，A-2 突然死去。",
+          "reviewed": true
+        },
+        {
+          "P": "551",
+          "source": 6509,
+          "en": "A discovers that his wife, B, is the mother of A-2’s son, CH",
+          "zh": "A 发现他的妻子 B 是 A-2 儿子 CH 的母亲。",
+          "reviewed": true
+        },
+        {
+          "P": "474",
+          "source": 5750,
+          "ref": "474",
+          "ref_group": "474",
+          "ref_line": 6511,
+          "en": "A’s wife, B, dies · Tricky so-called spiritualists pretend to materialize the spirit of deceased B in order to influence A to give them money by advice of the supposed B",
+          "zh": "A 的配偶 B 去世 · 几个自称能通灵的骗子假装召来了亡者 B，让 A 以为是 B 在劝自己给这些人钱。原书换角后的英文仍把 B 写作 A 的妻子。",
+          "reviewed": true
+        }
+      ],
+      "outline": {
+        "title": "亡妻的低语",
+        "target_C": 13,
+        "adaptation_constraints": [
+          "在前置或核心情节交代原书证据中的已婚人物、其配偶及婚姻状态。原书证据：A discovers that his wife",
+          "写清谁违背了什么感情承诺、这一事实如何被发现或造成厄运。",
+          "结尾写清已经知道了什么，以及哪一件关键事实到最后仍无法证实或解释。",
+          "采用原书选段和换角关系；如需补足前因后果，以简短、明确的事件承接，注明依据。"
+        ],
+        "masterplot": {
+          "A": {
+            "clause": 2,
+            "label": "已婚的人",
+            "summary": "已婚的顾承澜忙于生意，其妻苏蔓却与未婚青年陆启暗中调情；苏蔓随陆启外出时，陆启突然死去。"
+          },
+          "B": {
+            "clause": 12,
+            "label": "因感情中的不忠而陷入厄运",
+            "summary": "已婚的顾承澜忙于生意，其妻苏蔓却与未婚青年陆启暗中调情；苏蔓随陆启外出时，陆启突然死去。\n\n顾承澜在陆启遗物里发现陆念的出生证明与苏蔓旧照，核对医院出生记录后确认妻子苏蔓正是陆念的生母，证实她违背婚姻承诺、与陆启育有一子；顾承澜由此陷入被欺骗和名誉受损的厄运。\n\n苏蔓随后病逝，几名通灵骗子假称召来她的亡魂，借“亡妻劝告”诱使顾承澜给他们钱。顾承澜最终在付出一笔钱后识破骗局，已经确知苏蔓与陆启的私情及陆念的身世，却始终无法证实陆启当年猝死是否与苏蔓有关。",
+            "stages": [
+              {
+                "P": "397",
+                "role": "前置情节"
+              },
+              {
+                "P": "551",
+                "role": "核心情节"
+              },
+              {
+                "P": "474",
+                "role": "后续情节"
+              }
+            ]
+          },
+          "C": {
+            "clause": 13,
+            "label": "最终面对无法解释的谜团",
+            "summary": "苏蔓随后病逝，几名通灵骗子假称召来她的亡魂，借“亡妻劝告”诱使顾承澜给他们钱。顾承澜最终在付出一笔钱后识破骗局，已经确知苏蔓与陆启的私情及陆念的身世，却始终无法证实陆启当年猝死是否与苏蔓有关。"
+          }
+        },
+        "characters": [
+          {
+            "symbols": [
+              "A"
+            ],
+            "name": "顾承澜",
+            "role": "已婚的丈夫，苏蔓之夫；后发现妻子私情并遭通灵骗局"
+          },
+          {
+            "symbols": [
+              "A-2"
+            ],
+            "name": "陆启",
+            "role": "未婚青年，苏蔓的情人，陆念生父；与苏蔓外出时猝死"
+          },
+          {
+            "symbols": [
+              "B"
+            ],
+            "name": "苏蔓",
+            "role": "已婚女子，顾承澜之妻，陆念生母；与陆启有私情，后病逝"
+          },
+          {
+            "symbols": [
+              "CH"
+            ],
+            "name": "陆念",
+            "role": "陆启之子，苏蔓的亲生儿子，成为顾承澜发现私情的关键"
+          }
+        ],
+        "paragraphs": [
+          {
+            "function": "前置情节：私情与猝死",
+            "text": "已婚的顾承澜忙于生意，其妻苏蔓却与未婚青年陆启暗中调情；苏蔓随陆启外出时，陆启突然死去。",
+            "basis": [
+              "情节落实"
+            ],
+            "abc": [
+              "A2"
+            ],
+            "P": "397",
+            "paragraph_id": "R6185-D01"
+          },
+          {
+            "function": "核心情节：私情败露",
+            "text": "顾承澜在陆启遗物里发现陆念的出生证明与苏蔓旧照，核对医院出生记录后确认妻子苏蔓正是陆念的生母，证实她违背婚姻承诺、与陆启育有一子；顾承澜由此陷入被欺骗和名誉受损的厄运。",
+            "basis": [
+              "情节落实",
+              "衔接补写"
+            ],
+            "abc": [
+              "B12"
+            ],
+            "P": "551",
+            "paragraph_id": "R6185-D02"
+          },
+          {
+            "function": "后续情节：亡妻与骗局",
+            "text": "苏蔓随后病逝，几名通灵骗子假称召来她的亡魂，借“亡妻劝告”诱使顾承澜给他们钱。顾承澜最终在付出一笔钱后识破骗局，已经确知苏蔓与陆启的私情及陆念的身世，却始终无法证实陆启当年猝死是否与苏蔓有关。",
+            "basis": [
+              "情节落实",
+              "C13结局补写"
+            ],
+            "abc": [
+              "C13"
+            ],
+            "P": "474",
+            "paragraph_id": "R6185-D03"
+          }
+        ]
+      }
+    }
+  ],
+  "generation": {
+    "model": "deepseek-flash",
+    "response_id": "0a122ad0-964b-4f77-a647-299db0d2eda5",
+    "status": "completed",
+    "usage": {
+      "input_tokens": 2356,
+      "input_tokens_details": {
+        "cached_tokens": 384
+      },
+      "output_tokens": 4043,
+      "output_tokens_details": {
+        "reasoning_tokens": 3609
+      },
+      "total_tokens": 6399
+    }
+  }
+}

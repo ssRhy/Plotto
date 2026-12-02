@@ -1,0 +1,179 @@
+{
+  "chain": [
+    "667",
+    "535",
+    "557b"
+  ],
+  "records": [
+    {
+      "row_number": 6024,
+      "B": 41,
+      "C": [
+        4,
+        6
+      ],
+      "stages": [
+        {
+          "P": "667",
+          "source": 7621,
+          "ref": "667",
+          "ref_group": "667",
+          "ref_line": 6349,
+          "en": "B, unless she conceals a personal delinquency, will seriously compromise herself · B, unless she reveals a personal delinquency, will cause an innocent man, A, to suffer for transgression",
+          "zh": "B 如果不隐瞒自己的过错，就会严重危及自己的处境 · 可如果她不说出自己的过错，无辜的 A 就会替人受罚。",
+          "reviewed": true
+        },
+        {
+          "P": "535",
+          "source": 6349,
+          "en": "B, wife of A, saves A-3, a supposed transgressor, from the law by a public confession of her delinquency · A, because of his great love for his wife, B, forgives her delinquency and glories in her moral courage in making a confession of it",
+          "zh": "A 的妻子 B 公开承认自己的过错，使受到怀疑的 A-3 免遭法律追究 · A 深爱妻子 B，原谅了她的过错，并为她勇于承认过错而感到骄傲。",
+          "reviewed": true
+        },
+        {
+          "P": "557b",
+          "source": 6569,
+          "ref": "557b ch A-2 to A-3",
+          "ref_group": "557b ch A-2 to A-3",
+          "ref_line": 6353,
+          "operations": [
+            {
+              "type": "change",
+              "changes": [
+                {
+                  "from": "A-2",
+                  "to": "A-3",
+                  "last": false
+                }
+              ]
+            }
+          ],
+          "en": "B, wife of A, elopes with A’s friend, A-3 · B, wife of A, and A-3 with whom B is eloping, meet death in an automobile accident",
+          "zh": "A 的妻子 B 和 A 的朋友 A-3 私奔 · B 与正在同她私奔的 A-3 双双死于一场汽车事故。",
+          "reviewed": true
+        }
+      ],
+      "outline": {
+        "title": "原谅的代价",
+        "target_C": 4,
+        "adaptation_constraints": [
+          "在前置或核心情节交代原书证据中的已婚人物、其配偶及婚姻状态。原书证据：A, because of his great love for his wife",
+          "写清谁负有什么义务，又有什么意愿或急迫需要，以及二者如何迫使其采取行动。",
+          "结尾写清源于该行动的灾难怎样实际发生，以及它落在谁身上。",
+          "采用原书选段和换角关系；如需补足前因后果，以简短、明确的事件承接，注明依据。"
+        ],
+        "masterplot": {
+          "A": {
+            "clause": 2,
+            "label": "已婚的人",
+            "summary": "法官沈砚舟的妻子苏念真曾私自挪走事务所一笔款项替弟弟还债，账目痕迹却全指向沈砚舟的老友陆敬安，检方已对陆敬安立案。苏念真若不隐瞒自己的过错，自首便要毁掉婚姻与丈夫的法官前程；若继续沉默，无辜的陆敬安就要替她受审。"
+          },
+          "B": {
+            "clause": 41,
+            "label": "发现所负义务与抱负、意愿或现实需要冲突",
+            "summary": "法官沈砚舟的妻子苏念真曾私自挪走事务所一笔款项替弟弟还债，账目痕迹却全指向沈砚舟的老友陆敬安，检方已对陆敬安立案。苏念真若不隐瞒自己的过错，自首便要毁掉婚姻与丈夫的法官前程；若继续沉默，无辜的陆敬安就要替她受审。\n\n开庭前一日，苏念真当庭公开承认那笔款项是她挪用的，陆敬安由此免于追究。沈砚舟清楚自己身为法官本应回避并主张依法追究妻子，却在震动中选择了原谅，还当众称赞她认错的勇气。\n\n半年后，苏念真与陆敬安私奔出城，途中车辆失控，两人当场身亡。沈砚舟半夜被叫去警局认领遗物，才知道妻子的背叛——他当日的原谅与纵容，正是这场灾难的入口，而代价最终落在他自己身上。",
+            "stages": [
+              {
+                "P": "667",
+                "role": "前置情节"
+              },
+              {
+                "P": "535",
+                "role": "核心情节"
+              },
+              {
+                "P": "557b",
+                "role": "后续情节"
+              }
+            ]
+          },
+          "C": {
+            "clause": 4,
+            "label": "采取使自己或相关人物走向灾难的行动",
+            "summary": "半年后，苏念真与陆敬安私奔出城，途中车辆失控，两人当场身亡。沈砚舟半夜被叫去警局认领遗物，才知道妻子的背叛——他当日的原谅与纵容，正是这场灾难的入口，而代价最终落在他自己身上。"
+          }
+        },
+        "characters": [
+          {
+            "symbols": [
+              "A"
+            ],
+            "name": "沈砚舟",
+            "role": "主人公，刑庭法官，苏念真的丈夫；因深爱妻子而在职责与私情间失守"
+          },
+          {
+            "symbols": [
+              "B"
+            ],
+            "name": "苏念真",
+            "role": "沈砚舟的妻子，私自挪用款项者；当庭认错救下陆敬安，后与他私奔并死于车祸"
+          },
+          {
+            "symbols": [
+              "A-3"
+            ],
+            "name": "陆敬安",
+            "role": "沈砚舟的老友，被误认为挪用款项的嫌疑人，因苏念真的公开认罪免于追究；后与苏念真私奔并死于车祸"
+          }
+        ],
+        "paragraphs": [
+          {
+            "function": "交代处境，埋下两难",
+            "text": "法官沈砚舟的妻子苏念真曾私自挪走事务所一笔款项替弟弟还债，账目痕迹却全指向沈砚舟的老友陆敬安，检方已对陆敬安立案。苏念真若不隐瞒自己的过错，自首便要毁掉婚姻与丈夫的法官前程；若继续沉默，无辜的陆敬安就要替她受审。",
+            "basis": [
+              "情节落实",
+              "衔接补写"
+            ],
+            "abc": [
+              "A2"
+            ],
+            "P": "667",
+            "paragraph_id": "R6024-D01"
+          },
+          {
+            "function": "公开认错与私下原谅",
+            "text": "开庭前一日，苏念真当庭公开承认那笔款项是她挪用的，陆敬安由此免于追究。沈砚舟清楚自己身为法官本应回避并主张依法追究妻子，却在震动中选择了原谅，还当众称赞她认错的勇气。",
+            "basis": [
+              "情节落实",
+              "衔接补写"
+            ],
+            "abc": [
+              "B41"
+            ],
+            "P": "535",
+            "paragraph_id": "R6024-D02"
+          },
+          {
+            "function": "背叛与灾难收尾",
+            "text": "半年后，苏念真与陆敬安私奔出城，途中车辆失控，两人当场身亡。沈砚舟半夜被叫去警局认领遗物，才知道妻子的背叛——他当日的原谅与纵容，正是这场灾难的入口，而代价最终落在他自己身上。",
+            "basis": [
+              "情节落实",
+              "C4结局补写"
+            ],
+            "abc": [
+              "C4"
+            ],
+            "P": "557b",
+            "paragraph_id": "R6024-D03"
+          }
+        ]
+      }
+    }
+  ],
+  "generation": {
+    "model": "deepseek-flash",
+    "response_id": "66a805e9-e9fc-45b9-b879-196c27935672",
+    "status": "completed",
+    "usage": {
+      "input_tokens": 2394,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 2072,
+      "output_tokens_details": {
+        "reasoning_tokens": 1510
+      },
+      "total_tokens": 4466
+    }
+  }
+}

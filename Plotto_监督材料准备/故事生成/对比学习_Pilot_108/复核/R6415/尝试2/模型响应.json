@@ -1,0 +1,135 @@
+{
+  "id": "23d826ba-f438-4c2e-9e55-039d64a592f8",
+  "object": "response",
+  "created_at": 1796190424,
+  "status": "completed",
+  "background": false,
+  "completed_at": 1796190435,
+  "content_filters": null,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "incomplete_details": null,
+  "instructions": "输出严格、独立的逐篇语义审阅 JSON。",
+  "max_output_tokens": 8192,
+  "max_tool_calls": null,
+  "model": "deepseek-flash",
+  "moderation": null,
+  "output": [
+    {
+      "type": "message",
+      "id": "51a7c155-6ada-4964-868e-240c009c92b7",
+      "status": "completed",
+      "content": [
+        {
+          "type": "output_text",
+          "annotations": [],
+          "logprobs": [],
+          "text": "{\"reviews\":[{\"id\":\"R6415_古代\",\"checks\":[{\"name\":\"A\",\"verdict\":\"pass\",\"paragraph_id\":\"D01\",\"quote\":\"柳氏坐在灶前，把最后一把米刮进锅里，手抖得厉害。\",\"reason\":\"主人公沈砚舟为已婚布商，妻子柳氏因急需本钱被诱骗；A2“已婚者”与开场属性成立，虽首段聚焦B，但人物表与D02明确A身份。\"},{\"name\":\"B\",\"verdict\":\"pass\",\"paragraph_id\":\"D02\",\"quote\":\"沈砚舟攥着拳头要冲进去，被巡街的兵丁拦下，说贺军需官是上面的人，闹事者按通敌论。\",\"reason\":\"全篇主冲突为妻子被贺奎凌辱后自尽、丈夫寻仇，符合B46“为真实或想象的重错寻求报复”与原书核心条件。\"},{\"name\":\"C\",\"verdict\":\"pass\",\"paragraph_id\":\"D03\",\"quote\":\"沈砚舟站了很久，终于把青瓷枕重新包好，转身走了。\",\"reason\":\"最终放弃向无辜遗孀揭破真相，归因为不愿毁掉她心中干净念想，对应C8精神胜利。\"},{\"name\":\"P:583b\",\"verdict\":\"pass\",\"paragraph_id\":\"D01\",\"quote\":\"他让你去他公馆里当面说，才好写条子支银子。\",\"reason\":\"妻子急需钱，被曾拒绝的追求者以帮助为名邀至公馆，关键行动、主体、机制与后果均对应583b。\"},{\"name\":\"P:567\",\"verdict\":\"pass\",\"paragraph_id\":\"D02\",\"quote\":\"她断断续续说了贺奎如何灌酒、如何锁门。\",\"reason\":\"妻子被贺奎凌辱并自尽，丈夫寻仇，主体与后果对应567；贺奎为敌方军需官，战乱背景成立。\"},{\"name\":\"P:1323a\",\"verdict\":\"pass\",\"paragraph_id\":\"D03\",\"quote\":\"只要他走过去，把柳氏的事说一遍，这女人心里那座干干净净的坟就会塌掉。\",\"reason\":\"A寻仇发现对方已死，遗孀珍视亡夫记忆；A可揭破而选择放弃，机制与精神胜利后果对应1323a。\"},{\"name\":\"因果\",\"verdict\":\"pass\",\"paragraph_id\":\"D02\",\"quote\":\"柳氏躺了三日，第四日趁人不备，用一根麻绳悬了梁。\",\"reason\":\"急需钱→受诱→被辱→自尽→寻仇→仇人已死→面对遗孀放弃，事件顺序与结局闭合。\"},{\"name\":\"题材\",\"verdict\":\"pass\",\"paragraph_id\":\"D01\",\"quote\":\"小叔子沈砚舟的布庄在战乱中烧了大半，如今要重开，缺一笔不小的本钱。\",\"reason\":\"古代背景明确，战乱与布庄生计实际推动借贷与寻仇情节。\"},{\"name\":\"人物\",\"verdict\":\"pass\",\"paragraph_id\":\"D03\",\"quote\":\"他女人贺门秦氏守着寡，每日在灵前供一碗清水。\",\"reason\":\"A沈砚舟、B柳氏、A-3贺奎、B-3贺门秦氏身份与行动连贯，无角色错置。\"},{\"name\":\"标注\",\"verdict\":\"pass\",\"paragraph_id\":\"D01\",\"quote\":\"柳氏坐在灶前，把最后一把米刮进锅里，手抖得厉害。\",\"reason\":\"A2引文体现已婚者B的窘迫，B46引文体现加害者身份；人物指代B/A/A-3均正确。\"}],\"id\":\"R6415_古代\"},{\"id\":\"R6415_现代\",\"checks\":[{\"name\":\"A\",\"verdict\":\"pass\",\"paragraph_id\":\"D01\",\"quote\":\"周晓芸在超市理货时接到儿子班主任的电话，说下学期的借读费要提前交，八千块，下周一之前。\",\"reason\":\"主人公陈建国为已婚退伍军人，妻子周晓芸因儿子借读费急需钱，A2已婚者与开场属性成立。\"},{\"name\":\"B\",\"verdict\":\"pass\",\"paragraph_id\":\"D02\",\"quote\":\"陈建国气得浑身发抖，抄起擀面杖就要出门，被周晓芸死死抱住。他咬着牙说，这仇不报，我陈建国白活。\",\"reason\":\"妻子被刘德胜凌辱，丈夫立志报复，符合B46与原书核心条件。\"},{\"name\":\"C\",\"verdict\":\"pass\",\"paragraph_id\":\"D05\",\"quote\":\"陈建国把日记合上，放回铁盒，说德胜是个实在人，在工地上肯下力气。\",\"reason\":\"最终未揭破真相、安慰遗孀并回家承担，归因为不忍毁掉林秀芬的念想，对应C8精神胜利。\"},{\"name\":\"P:583b\",\"verdict\":\"pass\",\"paragraph_id\":\"D01\",\"quote\":\"电话拨过去，刘德胜的声音热络得过分，说钱不是问题，但得当面聊，让她晚上去他城东的公寓。\",\"reason\":\"妻子急需钱，被曾拒绝的追求者以帮助为名邀至公寓，关键行动与机制对应583b。\"},{\"name\":\"P:567\",\"verdict\":\"pass\",\"paragraph_id\":\"D02\",\"quote\":\"周晓芸挣开要走，刘德胜反锁了门，把她摁在沙发上。\",\"reason\":\"妻子被刘德胜凌辱，丈夫寻仇，主体与后果对应567；刘德胜已故在D03交代。\"},{\"name\":\"P:1323a\",\"verdict\":\"pass\",\"paragraph_id\":\"D05\",\"quote\":\"他只要说一句“你男人是个强奸犯”，林秀芬眼里的光就会灭掉\",\"reason\":\"A寻仇发现对方已死，遗孀珍视亡夫；A可揭破而选择放弃，机制与精神胜利后果对应1323a。\"},{\"name\":\"因果\",\"verdict\":\"pass\",\"paragraph_id\":\"D03\",\"quote\":\"刘德胜去年冬天出车祸没了，老婆林秀芬带着孩子住在老柴油机厂家属院。\",\"reason\":\"急需钱→受诱→被辱→丈夫寻仇→仇人已死→面对遗孀放弃，事件顺序与结局闭合。\"},{\"name\":\"题材\",\"verdict\":\"pass\",\"paragraph_id\":\"D01\",\"quote\":\"周晓芸在超市理货时接到儿子班主任的电话\",\"reason\":\"现代都市背景明确，借读费、超市、驾校等实际参与情节推动。\"},{\"name\":\"人物\",\"verdict\":\"pass\",\"paragraph_id\":\"D04\",\"quote\":\"林秀芬红着眼圈说，德胜走之前那半年，天天念叨对不起一个人\",\"reason\":\"A陈建国、B周晓芸、A-3刘德胜、B-3林秀芬身份与行动连贯，无角色错置。\"},{\"name\":\"标注\",\"verdict\":\"pass\",\"paragraph_id\":\"D02\",\"quote\":\"陈建国气得浑身发抖，抄起擀面杖就要出门，被周晓芸死死抱住。他咬着牙说，这仇不报，我陈建国白活。\",\"reason\":\"A2引文体现已婚者处境，B46引文体现报复动机；人物指代B/A-3/A均正确。\"}],\"id\":\"R6415_现代\"},{\"id\":\"R6415_科幻\",\"checks\":[{\"name\":\"A\",\"verdict\":\"pass\",\"paragraph_id\":\"D01\",\"quote\":\"林昭在诊所的储物间里数了三遍信用点，还差两千。\",\"reason\":\"主人公陈默为已婚前数据修复师，妻子林昭因女儿手术费急需钱，A2已婚者与开场属性成立。\"},{\"name\":\"B\",\"verdict\":\"pass\",\"paragraph_id\":\"D02\",\"quote\":\"陈默把档案合上，对林昭说：“这个人死了，但他的事没完。”\",\"reason\":\"妻子被赵世坤以记忆校准为名侵害并伪造记忆，丈夫寻仇，符合B46与原书核心条件。\"},{\"name\":\"C\",\"verdict\":\"pass\",\"paragraph_id\":\"D03\",\"quote\":\"陈默把芯片从口袋里掏出来，握在手心，然后站起来说：“嫂子，遗物送到了，我走了。”\",\"reason\":\"最终未揭破真相、掰断芯片离开，归因为不忍毁掉苏婉的念想，对应C8精神胜利。\"},{\"name\":\"P:583b\",\"verdict\":\"pass\",\"paragraph_id\":\"D01\",\"quote\":\"现在她发了一条消息，对方几乎秒回：来我公寓详谈，地址发你。\",\"reason\":\"妻子急需钱，被旧日追求者以帮助为名邀至公寓，关键行动与机制对应583b。\"},{\"name\":\"P:567\",\"verdict\":\"pass\",\"paragraph_id\":\"D02\",\"quote\":\"他替林昭清理神经接口缓存时，系统弹出一条外部写入记录，来源是赵世坤的终端。\",\"reason\":\"妻子被赵世坤侵害并伪造记忆，丈夫寻仇，主体与后果对应567；赵世坤已故在D02交代。\"},{\"name\":\"P:1323a\",\"verdict\":\"pass\",\"paragraph_id\":\"D03\",\"quote\":\"他只要把芯片插进苏婉家的投影仪，三秒钟，这个女人的世界就会塌。\",\"reason\":\"A寻仇发现对方已死，遗孀珍视亡夫；A可揭破而选择放弃，机制与精神胜利后果对应1323a。\"},{\"name\":\"因果\",\"verdict\":\"pass\",\"paragraph_id\":\"D02\",\"quote\":\"门卫说赵世坤两个月前就死了，战时旧伤，心脏骤停。\",\"reason\":\"急需钱→受诱→被侵害→丈夫寻仇→仇人已死→面对遗孀放弃，事件顺序与结局闭合。\"},{\"name\":\"题材\",\"verdict\":\"pass\",\"paragraph_id\":\"D01\",\"quote\":\"赵世坤的公寓在城东记忆税局后面，客厅里摆着一台老式神经投影仪\",\"reason\":\"科幻背景明确，记忆税、神经接口与投影仪实际参与情节推动。\"},{\"name\":\"人物\",\"verdict\":\"pass\",\"paragraph_id\":\"D03\",\"quote\":\"苏婉开门时手里还攥着粉笔，指缝里全是白灰。\",\"reason\":\"A陈默、B林昭、A-3赵世坤、B-3苏婉身份与行动连贯，无角色错置。\"},{\"name\":\"标注\",\"verdict\":\"pass\",\"paragraph_id\":\"D03\",\"quote\":\"他只要把芯片插进苏婉家的投影仪，三秒钟，这个女人的世界就会塌。\",\"reason\":\"A2引文体现已婚者处境，B46引文体现报复动机，C8引文体现放弃揭破；人物指代A/B-3/A-3均正确。\"}],\"id\":\"R6415_科幻\"}]}"
+        }
+      ],
+      "phase": "final_answer",
+      "role": "assistant"
+    }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": null,
+  "reasoning": {
+    "effort": "none",
+    "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "store": false,
+  "temperature": 0.0,
+  "text": {
+    "format": {
+      "type": "json_schema",
+      "name": "pilot_review",
+      "schema": {
+        "type": "object",
+        "properties": {
+          "reviews": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "checks": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "name": {
+                        "type": "string"
+                      },
+                      "verdict": {
+                        "type": "string",
+                        "enum": [
+                          "pass",
+                          "fail",
+                          "uncertain"
+                        ]
+                      },
+                      "paragraph_id": {
+                        "type": "string"
+                      },
+                      "quote": {
+                        "type": "string"
+                      },
+                      "reason": {
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "name",
+                      "verdict",
+                      "paragraph_id",
+                      "quote",
+                      "reason"
+                    ],
+                    "additionalProperties": false
+                  }
+                }
+              },
+              "required": [
+                "id",
+                "checks"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        "required": [
+          "reviews"
+        ],
+        "additionalProperties": false
+      },
+      "description": null,
+      "strict": null
+    },
+    "verbosity": null
+  },
+  "tool_choice": "auto",
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+    "input_tokens": 5437,
+    "input_tokens_details": {
+      "cached_tokens": 256
+    },
+    "output_tokens": 2299,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 7736
+  },
+  "user": null,
+  "metadata": {}
+}

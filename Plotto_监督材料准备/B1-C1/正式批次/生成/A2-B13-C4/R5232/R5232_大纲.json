@@ -1,0 +1,163 @@
+{
+  "chain": [
+    "691",
+    "458b",
+    "436"
+  ],
+  "records": [
+    {
+      "row_number": 5232,
+      "B": 13,
+      "C": [
+        4
+      ],
+      "stages": [
+        {
+          "P": "691",
+          "source": 7836,
+          "ref": "691 add B",
+          "ref_group": "691 add B",
+          "ref_line": 5627,
+          "operations": [
+            {
+              "type": "add",
+              "value": "B"
+            }
+          ],
+          "en": "A, an explorer, loses his way in a trackless wilderness",
+          "zh": "A，一位探险家，在无路可走的荒野中迷失了方向。",
+          "reviewed": true
+        },
+        {
+          "P": "458b",
+          "source": 5627,
+          "en": "A and B, married, find themselves cast away among a strange, half-barbarian people · A, finding the beauty of his wife, B, a source of danger to himself, seeks to avoid the danger by a stratagem",
+          "zh": "A 和 B 结婚后，发现自己被抛弃在一个陌生的半野蛮民族中 · A 发现妻子 B 的美丽对自己构成了危险，他想用计谋避开危险。",
+          "reviewed": true
+        },
+        {
+          "P": "436",
+          "source": 5421,
+          "ref": "436",
+          "ref_group": "436",
+          "ref_line": 5631,
+          "en": "A, husband of B, a very beautiful woman, persuades B to pretend that she is his sister · A fears that he will be killed by some admirer of his wife, B, so that the admirer may marry B",
+          "zh": "B 十分美丽，她的丈夫 A 劝她假装是自己的妹妹 · A 害怕妻子 B 的某个爱慕者会为了与 B 结婚而杀死他。",
+          "reviewed": true
+        }
+      ],
+      "outline": {
+        "title": "荒岛藏妻",
+        "target_C": 4,
+        "adaptation_constraints": [
+          "在前置或核心情节交代原书证据中的已婚人物、其配偶及婚姻状态。原书证据：A, finding the beauty of his wife",
+          "写清谁在用什么计谋摆脱哪种厄运，并交代计谋如何改变局势。",
+          "结尾写清源于该行动的灾难怎样实际发生，以及它落在谁身上。",
+          "采用原书选段和换角关系；如需补足前因后果，以简短、明确的事件承接，注明依据。"
+        ],
+        "masterplot": {
+          "A": {
+            "clause": 2,
+            "label": "已婚的人",
+            "summary": "探险家沈砚舟在无路可走的荒野中迷失方向，与妻子柳如烟流落至一个陌生的半野蛮部落。"
+          },
+          "B": {
+            "clause": 13,
+            "label": "试图用计谋摆脱厄运",
+            "summary": "探险家沈砚舟在无路可走的荒野中迷失方向，与妻子柳如烟流落至一个陌生的半野蛮部落。\n\n沈砚舟与柳如烟已婚，二人被部落收留后，沈砚舟发现妻子的美貌引起当地人觊觎，自己因此面临被杀的危险；他决定用计谋避开这场灾祸。\n\n沈砚舟劝柳如烟假扮成他的妹妹，声称她尚未婚配，试图以此消除当地追求者为了娶她而杀害他的动机。",
+            "stages": [
+              {
+                "P": "691",
+                "role": "前置情节"
+              },
+              {
+                "P": "458b",
+                "role": "核心情节"
+              },
+              {
+                "P": "436",
+                "role": "后续情节"
+              }
+            ]
+          },
+          "C": {
+            "clause": 4,
+            "label": "采取使自己或相关人物走向灾难的行动",
+            "summary": "沈砚舟劝柳如烟假扮成他的妹妹，声称她尚未婚配，试图以此消除当地追求者为了娶她而杀害他的动机。"
+          }
+        },
+        "characters": [
+          {
+            "symbols": [
+              "A"
+            ],
+            "name": "沈砚舟",
+            "role": "探险家，与柳如烟成婚的丈夫；因妻子美貌而恐惧被当地人杀害"
+          },
+          {
+            "symbols": [
+              "B"
+            ],
+            "name": "柳如烟",
+            "role": "沈砚舟的妻子，容貌极美；被丈夫要求假扮其妹妹以避祸"
+          }
+        ],
+        "paragraphs": [
+          {
+            "P": "691",
+            "function": "迷途荒野",
+            "text": "探险家沈砚舟在无路可走的荒野中迷失方向，与妻子柳如烟流落至一个陌生的半野蛮部落。",
+            "basis": [
+              "情节落实"
+            ],
+            "abc": [
+              "A2"
+            ],
+            "paragraph_id": "R5232-D01"
+          },
+          {
+            "P": "458b",
+            "function": "生险起意",
+            "text": "沈砚舟与柳如烟已婚，二人被部落收留后，沈砚舟发现妻子的美貌引起当地人觊觎，自己因此面临被杀的危险；他决定用计谋避开这场灾祸。",
+            "basis": [
+              "情节落实"
+            ],
+            "abc": [
+              "B13"
+            ],
+            "paragraph_id": "R5232-D02"
+          },
+          {
+            "P": "436",
+            "function": "托妹避祸",
+            "text": "沈砚舟劝柳如烟假扮成他的妹妹，声称她尚未婚配，试图以此消除当地追求者为了娶她而杀害他的动机。",
+            "basis": [
+              "情节落实",
+              "衔接补写"
+            ],
+            "abc": [
+              "C4"
+            ],
+            "paragraph_id": "R5232-D03"
+          }
+        ]
+      }
+    }
+  ],
+  "generation": {
+    "model": "deepseek-flash",
+    "response_id": "b053db98-eeca-4a73-bdef-cba1975cfaf4",
+    "status": "completed",
+    "usage": {
+      "input_tokens": 1956,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 360,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 2316
+    }
+  }
+}

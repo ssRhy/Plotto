@@ -1,0 +1,172 @@
+{
+  "chain": [
+    "461",
+    "525",
+    "556"
+  ],
+  "records": [
+    {
+      "row_number": 5928,
+      "B": 41,
+      "C": [
+        1,
+        4
+      ],
+      "stages": [
+        {
+          "P": "461",
+          "source": 5649,
+          "ref": "461",
+          "ref_group": "461",
+          "ref_line": 6260,
+          "en": "A is deeply in love with his wife, B · A faces failure in business —a failure which, he knows, will bring disaster to his married happiness",
+          "zh": "A 深深地爱着他的妻子 B · A 面临生意失败——他知道，这次失败会给他的婚姻幸福带来灾难。",
+          "reviewed": true
+        },
+        {
+          "P": "525",
+          "source": 6260,
+          "en": "A, married to B, attempts to carry out an infamous project in spite of family obligations",
+          "zh": "A，与 B 结婚，不顾家庭义务，试图实施一个臭名昭著的项目。",
+          "reviewed": true
+        },
+        {
+          "P": "556",
+          "source": 6554,
+          "ref": "556",
+          "ref_group": "556",
+          "ref_line": 6262,
+          "en": "A, married to B, pretends to be single in making love to B-8 · A, husband of B, is killed in an accident while on the way to elope with B-3",
+          "zh": "A 已和 B 结婚，却在向 B-8 求爱时假装自己是单身 · B 的丈夫 A 在去与 B-3 私奔的路上意外身亡。",
+          "reviewed": true
+        }
+      ],
+      "outline": {
+        "title": "单身的名义",
+        "target_C": 4,
+        "adaptation_constraints": [
+          "在前置或核心情节交代原书证据中的已婚人物、其配偶及婚姻状态。原书证据：A is deeply in love with his wife；A, married",
+          "写清谁负有什么义务，又有什么意愿或急迫需要，以及二者如何迫使其采取行动。",
+          "结尾写清源于该行动的灾难怎样实际发生，以及它落在谁身上。",
+          "采用原书选段和换角关系；如需补足前因后果，以简短、明确的事件承接，注明依据。"
+        ],
+        "masterplot": {
+          "A": {
+            "clause": 2,
+            "label": "已婚的人",
+            "summary": "程砚舟深爱妻子苏晚，两人结婚三年。他公司垫资的市政大单被合作方卷款带走，破产在即，他清楚这会把他的婚姻一起拖垮。"
+          },
+          "B": {
+            "clause": 41,
+            "label": "发现所负义务与抱负、意愿或现实需要冲突",
+            "summary": "程砚舟深爱妻子苏晚，两人结婚三年。他公司垫资的市政大单被合作方卷款带走，破产在即，他清楚这会把他的婚姻一起拖垮。\n\n为补上资金窟窿，程砚舟不顾对苏晚和家庭应负的义务，执意接下替走私商洗白货款的工程分包，把公司和自己都押了上去。\n\n工程被查，他转而向投资人独女何蔓隐瞒已婚身份，以单身名义追求求婚，想套取注资。钱没到手，他约旧情人柳如烟连夜私奔，赶路途中车祸身亡，苏晚与何蔓双双被留在债务和丑闻里。",
+            "stages": [
+              {
+                "P": "461",
+                "role": "前置情节"
+              },
+              {
+                "P": "525",
+                "role": "核心情节"
+              },
+              {
+                "P": "556",
+                "role": "后续情节"
+              }
+            ]
+          },
+          "C": {
+            "clause": 4,
+            "label": "采取使自己或相关人物走向灾难的行动",
+            "summary": "工程被查，他转而向投资人独女何蔓隐瞒已婚身份，以单身名义追求求婚，想套取注资。钱没到手，他约旧情人柳如烟连夜私奔，赶路途中车祸身亡，苏晚与何蔓双双被留在债务和丑闻里。"
+          }
+        },
+        "characters": [
+          {
+            "symbols": [
+              "A"
+            ],
+            "name": "程砚舟",
+            "role": "已婚的建材公司老板，深爱妻子苏晚，因生意即将崩盘而铤而走险"
+          },
+          {
+            "symbols": [
+              "B"
+            ],
+            "name": "苏晚",
+            "role": "程砚舟的妻子，与他共同生活的合法配偶"
+          },
+          {
+            "symbols": [
+              "B-3"
+            ],
+            "name": "柳如烟",
+            "role": "程砚舟的旧情人，与他约定连夜私奔的女人"
+          },
+          {
+            "symbols": [
+              "B-8"
+            ],
+            "name": "何蔓",
+            "role": "投资人独女，被程砚舟以单身身份追求并求婚的对象"
+          }
+        ],
+        "paragraphs": [
+          {
+            "function": "交代处境与危机",
+            "text": "程砚舟深爱妻子苏晚，两人结婚三年。他公司垫资的市政大单被合作方卷款带走，破产在即，他清楚这会把他的婚姻一起拖垮。",
+            "basis": [
+              "情节落实"
+            ],
+            "abc": [
+              "A2"
+            ],
+            "P": "461",
+            "paragraph_id": "R5928-D01"
+          },
+          {
+            "function": "越界承接工程",
+            "text": "为补上资金窟窿，程砚舟不顾对苏晚和家庭应负的义务，执意接下替走私商洗白货款的工程分包，把公司和自己都押了上去。",
+            "basis": [
+              "情节落实"
+            ],
+            "abc": [
+              "B41"
+            ],
+            "P": "525",
+            "paragraph_id": "R5928-D02"
+          },
+          {
+            "function": "骗婚与私奔，灾难落地",
+            "text": "工程被查，他转而向投资人独女何蔓隐瞒已婚身份，以单身名义追求求婚，想套取注资。钱没到手，他约旧情人柳如烟连夜私奔，赶路途中车祸身亡，苏晚与何蔓双双被留在债务和丑闻里。",
+            "basis": [
+              "情节落实",
+              "C4结局补写"
+            ],
+            "abc": [
+              "C4"
+            ],
+            "P": "556",
+            "paragraph_id": "R5928-D03"
+          }
+        ]
+      }
+    }
+  ],
+  "generation": {
+    "model": "deepseek-flash",
+    "response_id": "cab6fd75-ecc3-4cc6-a20d-100d5f424a59",
+    "status": "completed",
+    "usage": {
+      "input_tokens": 2280,
+      "input_tokens_details": {
+        "cached_tokens": 384
+      },
+      "output_tokens": 1783,
+      "output_tokens_details": {
+        "reasoning_tokens": 1371
+      },
+      "total_tokens": 4063
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{"item_type": "holdout_family", "id": "p_ce69be31201b", "proposed_split": "unknown_dev", "P": ["9a", "9b"], "all_protected_P": ["9a", "9b", "99", "9c"], "example_route_ids": ["r_4167b793cb1294b5aca6", "r_17ce5b841d217d7b0584"], "review_focus_zh": "双方开始共同事业，合意用契约排除恋爱的可能，约束失败，两人仍产生感情。", "decision": null}
+{"item_type": "holdout_family", "id": "p_1ad2f79f31e6", "proposed_split": "unknown_test", "P": ["1a", "1b"], "all_protected_P": ["1a", "1b", "232", "2f", "1c", "1d", "1e", "1f", "1g", "1h", "2g", "358"], "example_route_ids": ["r_474c2868ecbbf0e53219", "r_fd56001ba87d86280caf"], "review_focus_zh": "经济或出身居下的求爱者已经爱上地位较高的对象，因阶层差距主动假冒财富或高社会地位，以争取这位对象。", "decision": null}
+{"item_type": "holdout_family", "id": "p_6bb0491d625e", "proposed_split": "unknown_test", "P": ["16a", "3b"], "all_protected_P": ["16a", "3b", "10a", "986", "3a", "16b"], "example_route_ids": ["r_bd542b9ab35b95014f26", "r_ee8f8daa456b9640dc66"], "review_focus_zh": "侦探因职责押送自己逮捕的对象回到案发地受审，在这段职务行动中爱上该对象。", "decision": null}
+{"item_type": "relevant_neighbor", "id": "p_ce69be31201b:99", "P": "99", "review_focus_zh": "同为未婚合作伙伴以双方约定排除恋爱，但 99 停在立约，未写约定如何失效。训练隔离，保留为局部前段。", "decision": null}
+{"item_type": "relevant_neighbor", "id": "p_1ad2f79f31e6:1g", "P": "1g", "review_focus_zh": "为特定女性争爱而扮英雄，目的相同但冒充属性和社会障碍不同。同编号。", "decision": null}
+{"item_type": "relevant_neighbor", "id": "p_1ad2f79f31e6:232", "P": "232", "review_focus_zh": "同为消除阶层恋爱障碍而隐瞒本阶层，232 是富有贵族装成工人，方向恰好反过来。隔离为相邻实现。", "decision": null}
+{"item_type": "relevant_neighbor", "id": "p_1ad2f79f31e6:2f", "P": "2f", "review_focus_zh": "女方因浪漫幻想先扮有钱，随后才偶遇并爱上富人。阶层伪装非常相近，但动机和先后相反，留作隔离边。", "decision": null}
+{"item_type": "relevant_neighbor", "id": "p_6bb0491d625e:10a", "P": "10a", "review_focus_zh": "侦探与正在押送的女囚共享类型，10a 的主行动是女囚主动利用魅力逃脱。保留为留出内困难负例；同一场景避免进入训练。", "decision": null}
+{"item_type": "relevant_neighbor", "id": "p_6bb0491d625e:3a", "P": "3a", "review_focus_zh": "法官爱上以富人身份躲避追捕者。司法者与犯罪者的恋爱相近，但没有由他逮捕和押送的责任。", "decision": null}
+{"item_type": "relevant_neighbor", "id": "p_6bb0491d625e:986", "P": "986", "review_focus_zh": "重复侦探把同一类犯人押回案发地受审的情境，主行动是女囚改变品性后获释；没有侦探爱上她。", "decision": null}
+{"item_type": "outline_pair", "id": "T4-C01", "review_focus_zh": "391 被索引至 C1、C2，此处按文本最终复合选 C2。写作时接实 542 的错判怎样导致 386 的离弃。", "decision": null}
+{"item_type": "outline_pair", "id": "T4-C02", "review_focus_zh": "尾段的正负结果清楚。两篇需同样保留对妻嫉妒的错判作为 539a 主线。", "decision": null}
+{"item_type": "outline_pair", "id": "T5-P01", "review_focus_zh": "同 B 的原因是两条都有具体误判引发纠葛，核心分别错判行善动机和妻嫉妒导致不成名。局部 P 需保留各错判对象。", "decision": null}
+{"item_type": "outline_pair", "id": "T5-P02", "review_focus_zh": "同一个末段兑现代价，在正文里需分别从两个核心误判导向离开原配。", "decision": null}
+{"item_type": "outline_pair", "id": "B03-01", "review_focus_zh": "左让妻子根据流言做决定以落实猜疑的实际效力。右交代不辞而别与在自家地窖遇袭的时间先后；例如确已离家后因同一谋职线索短暂返家，原书没有该返家桥段。两篇都保持 571 的谜团结果。", "decision": null}
+{"item_type": "outline_pair", "id": "B03-02", "review_focus_zh": "保留离群居住和最终失踪。左叙事的主事件是调查触发的房屋异常消失。右使主动 调查锁门房间成为过程线，保持异常失踪的原因悬而未决。左也有查谜动作，两个 B 可部分共存。", "decision": null}
+{"item_type": "outline_pair", "id": "B03-03", "review_focus_zh": "分别写清长期求学劳作与荒野求生导致何种品格改变。保留同样的起点、可检验的改变标准和末段变化。918b 只说品格变好，未具体给改变方向、彻底性和持续性。", "decision": null}

@@ -1,0 +1,23 @@
+{
+  "pairs_scored": {
+    "cross_b": 1563761,
+    "same_b": 150265
+  },
+  "model_sha256": {
+    "model.onnx": "b941bf19f1f1283680f449fa6a7336bb5600bdcd5f84d10ddc5cd72218a0fd21",
+    "tokenizer.json": "be50c3628f2bf5bb5e3a7f17b1f74611b2561a3a27eeab05e5aa30f411572037"
+  },
+  "thresholds": {
+    "tfidf": 0.6,
+    "embedding": 0.8
+  },
+  "candidate_count": {
+    "same_b": 2556,
+    "cross_b": 2770
+  },
+  "seconds": 19.46,
+  "source_sha256": "ddf221ebdd58e28cc4624d0912a711bfe4ec5bdd3e1c1b9d2df46431942b8369",
+  "book_sha256": "3374394e1f8b5ff5c8c74d78d494f2e592332a24d901e8d68ec9f4d095a8cf20",
+  "chains_sha256": "fbb2a6a53c2bbda2b4392e7a288d8c90a68229f214b31f58baa348d69b448db0",
+  "retrieval_helpers_sha256": "619054732f8bb991b77eca9b10cbba1b251bff91677cbc04edfd5759c3e4a3ff"
+}

@@ -1,0 +1,178 @@
+{
+  "chain": [
+    "503b",
+    "466b",
+    "524b"
+  ],
+  "records": [
+    {
+      "row_number": 5311,
+      "B": 13,
+      "C": [
+        4
+      ],
+      "stages": [
+        {
+          "P": "503b",
+          "source": 6053,
+          "ref": "503b ch A-3 to A-7",
+          "ref_group": "503b ch A-3 to A-7",
+          "ref_line": 5688,
+          "operations": [
+            {
+              "type": "change",
+              "changes": [
+                {
+                  "from": "A-3",
+                  "to": "A-7",
+                  "last": false
+                }
+              ]
+            }
+          ],
+          "en": "B discovers that her husband, A, is seeking the life of her lover, A-7 · B seeks desperately to save her lover, A-7, from the vengeance of her husband, A",
+          "zh": "B 发现丈夫 A 想杀死自己的情人 A-7 · B 拼命想救 A-7，使他免遭丈夫 A 的报复。",
+          "reviewed": true
+        },
+        {
+          "P": "466b",
+          "source": 5688,
+          "en": "B, young wife of elderly A, has an intrigue with a servant of A’s, A-7 · A is ill and about to die; B, his wife, could save him, but she will not",
+          "zh": "年迈的 A 娶了年轻的 B，B 却和 A 的仆人 A-7 有了私情 · A 病重将死； B，他的妻子，可以救他，但她不会。",
+          "reviewed": true
+        },
+        {
+          "P": "524b",
+          "source": 6252,
+          "ref": "524b",
+          "ref_group": "524b",
+          "ref_line": 5691,
+          "en": "A, elderly husband of youthful B, will die if a limb is not amputated · A refuses to have a limb amputated, preferring “to die in one piece.” B, his wife, upholds him in his determination",
+          "zh": "A 是年轻女子 B 的年迈丈夫，如果不截肢就会死 · A 拒绝截肢，宁愿「保全身体而死」。妻子 B 支持 A 的决定。",
+          "reviewed": true
+        }
+      ],
+      "outline": {
+        "title": "不救",
+        "target_C": 4,
+        "adaptation_constraints": [
+          "在前置或核心情节交代原书证据中的已婚人物、其配偶及婚姻状态。原书证据：A is ill and about to die; B, his wife",
+          "写清谁在用什么计谋摆脱哪种厄运，并交代计谋如何改变局势。",
+          "结尾写清源于该行动的灾难怎样实际发生，以及它落在谁身上。",
+          "采用原书选段和换角关系；如需补足前因后果，以简短、明确的事件承接，注明依据。"
+        ],
+        "masterplot": {
+          "A": {
+            "clause": 2,
+            "label": "已婚的人",
+            "summary": "苏婉是绸缎庄东家沈鹤年的续弦妻子，入门三年。她从账房老仆口中得知，卧病的沈鹤年已暗中许下重金，要取年轻仆役陆青的性命；她连夜要陆青辞工远走，替他筹措盘缠并烧掉账房里可供追查的字据。"
+          },
+          "B": {
+            "clause": 13,
+            "label": "试图用计谋摆脱厄运",
+            "summary": "苏婉是绸缎庄东家沈鹤年的续弦妻子，入门三年。她从账房老仆口中得知，卧病的沈鹤年已暗中许下重金，要取年轻仆役陆青的性命；她连夜要陆青辞工远走，替他筹措盘缠并烧掉账房里可供追查的字据。\n\n年迈的沈鹤年娶了年轻的苏婉，苏婉却与他的仆人陆青有了私情。沈鹤年腿疮入骨、病重将死，本可由苏婉照方煎药、延医相救，她却故意撤了药、挡了医生，一心等他自然病死——丈夫一死，既解了她的婚姻，也再无人追究陆青。\n\n医生断言须截去烂腿方能保命，沈鹤年宁愿“保全身体而死”，苏婉当众附和，替他挡下族人劝说，只盼他早死。三日后沈鹤年咽气，临终前已将苏婉与陆青的私情连同证物交给族老：陆青被送官问成死罪，苏婉被休逐出门，家产尽归族中。",
+            "stages": [
+              {
+                "P": "503b",
+                "role": "前置情节"
+              },
+              {
+                "P": "466b",
+                "role": "核心情节"
+              },
+              {
+                "P": "524b",
+                "role": "后续情节"
+              }
+            ]
+          },
+          "C": {
+            "clause": 4,
+            "label": "采取使自己或相关人物走向灾难的行动",
+            "summary": "医生断言须截去烂腿方能保命，沈鹤年宁愿“保全身体而死”，苏婉当众附和，替他挡下族人劝说，只盼他早死。三日后沈鹤年咽气，临终前已将苏婉与陆青的私情连同证物交给族老：陆青被送官问成死罪，苏婉被休逐出门，家产尽归族中。"
+          }
+        },
+        "characters": [
+          {
+            "symbols": [
+              "A"
+            ],
+            "name": "沈鹤年",
+            "role": "年过六旬的绸缎庄东家，苏婉的丈夫，腿疮溃烂、病重将死，已察觉妻子与仆人的私情"
+          },
+          {
+            "symbols": [
+              "B"
+            ],
+            "name": "苏婉",
+            "role": "沈鹤年的续弦少妻，与仆人陆青私通，为保住情人而设计让丈夫自然病死"
+          },
+          {
+            "symbols": [
+              "A-7"
+            ],
+            "name": "陆青",
+            "role": "沈家年轻仆役，苏婉的情人，被东家视为要除掉的人"
+          }
+        ],
+        "paragraphs": [
+          {
+            "function": "发现危机，引出求生之计",
+            "text": "苏婉是绸缎庄东家沈鹤年的续弦妻子，入门三年。她从账房老仆口中得知，卧病的沈鹤年已暗中许下重金，要取年轻仆役陆青的性命；她连夜要陆青辞工远走，替他筹措盘缠并烧掉账房里可供追查的字据。",
+            "basis": [
+              "情节落实",
+              "衔接补写"
+            ],
+            "abc": [
+              "A2"
+            ],
+            "P": "503b",
+            "paragraph_id": "R5311-D01"
+          },
+          {
+            "function": "交代私情与不救之计",
+            "text": "年迈的沈鹤年娶了年轻的苏婉，苏婉却与他的仆人陆青有了私情。沈鹤年腿疮入骨、病重将死，本可由苏婉照方煎药、延医相救，她却故意撤了药、挡了医生，一心等他自然病死——丈夫一死，既解了她的婚姻，也再无人追究陆青。",
+            "basis": [
+              "情节落实"
+            ],
+            "abc": [
+              "B13"
+            ],
+            "P": "466b",
+            "paragraph_id": "R5311-D02"
+          },
+          {
+            "function": "结局：计谋成而灾难临头",
+            "text": "医生断言须截去烂腿方能保命，沈鹤年宁愿“保全身体而死”，苏婉当众附和，替他挡下族人劝说，只盼他早死。三日后沈鹤年咽气，临终前已将苏婉与陆青的私情连同证物交给族老：陆青被送官问成死罪，苏婉被休逐出门，家产尽归族中。",
+            "basis": [
+              "情节落实",
+              "衔接补写",
+              "C4结局补写"
+            ],
+            "abc": [
+              "C4"
+            ],
+            "P": "524b",
+            "paragraph_id": "R5311-D03"
+          }
+        ]
+      }
+    }
+  ],
+  "generation": {
+    "model": "deepseek-flash",
+    "response_id": "7f6c8375-913d-446f-b189-056e0a6123ce",
+    "status": "completed",
+    "usage": {
+      "input_tokens": 2398,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 2464,
+      "output_tokens_details": {
+        "reasoning_tokens": 1944
+      },
+      "total_tokens": 4862
+    }
+  }
+}

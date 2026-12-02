@@ -1,0 +1,11 @@
+
+generate_outline.py · 退出码 0
+/Users/hy/Desktop/plotto/Plotto_监督材料准备/B1-C1/正式批次/生成/A2-B21-C1/R4428/R4428_大纲提示词.txt
+/Users/hy/Desktop/plotto/Plotto_监督材料准备/B1-C1/正式批次/生成/A2-B21-C1/R4428/R4428_大纲.json
+/Users/hy/Desktop/plotto/Plotto_监督材料准备/B1-C1/正式批次/生成/A2-B21-C1/R4428/R4428_大纲_阅读版.md
+
+generate_story.py · 退出码 0
+/Users/hy/Desktop/plotto/Plotto_监督材料准备/B1-C1/正式批次/生成/A2-B21-C1/R4428/R4428_正文提示词.txt
+/Users/hy/Desktop/plotto/Plotto_监督材料准备/B1-C1/正式批次/生成/A2-B21-C1/R4428/R4428_正文配置.json
+/Users/hy/Desktop/plotto/Plotto_监督材料准备/B1-C1/正式批次/生成/A2-B21-C1/R4428/R4428_正文.json
+/Users/hy/Desktop/plotto/Plotto_监督材料准备/B1-C1/正式批次/生成/A2-B21-C1/R4428/R4428_正文.txt

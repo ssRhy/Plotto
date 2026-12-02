@@ -1,0 +1,166 @@
+{
+  "chain": [
+    "466b",
+    "524b",
+    "403"
+  ],
+  "records": [
+    {
+      "row_number": 5906,
+      "B": 41,
+      "C": [
+        4
+      ],
+      "stages": [
+        {
+          "P": "466b",
+          "source": 5688,
+          "ref": "466b",
+          "ref_group": "466b",
+          "ref_line": 6252,
+          "en": "B, young wife of elderly A, has an intrigue with a servant of A’s, A-7 · A is ill and about to die; B, his wife, could save him, but she will not",
+          "zh": "年迈的 A 娶了年轻的 B，B 却和 A 的仆人 A-7 有了私情 · A 病重将死； B，他的妻子，可以救他，但她不会。",
+          "reviewed": true
+        },
+        {
+          "P": "524b",
+          "source": 6252,
+          "en": "A, elderly husband of youthful B, will die if a limb is not amputated · A refuses to have a limb amputated, preferring “to die in one piece.” B, his wife, upholds him in his determination",
+          "zh": "A 是年轻女子 B 的年迈丈夫，如果不截肢就会死 · A 拒绝截肢，宁愿「保全身体而死」。妻子 B 支持 A 的决定。",
+          "reviewed": true
+        },
+        {
+          "P": "403",
+          "source": 5119,
+          "ref": "403",
+          "ref_group": "403",
+          "ref_line": 6256,
+          "en": "B’s husband, A, is brutal and tyrannical · Goaded beyond her powers of endurance, B puts poison in a glass and gives it to A · B, giving her husband, A, poison, flees before the poison has time to take effect",
+          "zh": "B 的丈夫 A 残暴而专横 · B 被逼得再也无法忍受，便把毒药放进杯中，递给 A · B 给丈夫 A 下毒，毒药还没生效就逃跑了。",
+          "reviewed": true
+        }
+      ],
+      "outline": {
+        "title": "一剂参汤",
+        "target_C": 4,
+        "adaptation_constraints": [
+          "在前置或核心情节交代原书证据中的已婚人物、其配偶及婚姻状态。原书证据：A is ill and about to die; B, his wife",
+          "写清谁负有什么义务，又有什么意愿或急迫需要，以及二者如何迫使其采取行动。",
+          "结尾写清源于该行动的灾难怎样实际发生，以及它落在谁身上。",
+          "采用原书选段和换角关系；如需补足前因后果，以简短、明确的事件承接，注明依据。"
+        ],
+        "masterplot": {
+          "A": {
+            "clause": 2,
+            "label": "已婚的人",
+            "summary": "清末江南，药铺东家陆文渊年过六旬，续娶了二十二岁的苏晚棠；陆文渊疽毒入骨、病重将死，苏晚棠却与家中长工陈九暗通私情。郎中私下交代：只要及时请人施治，陆文渊尚有生机——苏晚棠听得清清楚楚，却把这句救命的话咽了下去，只盼他早些断气。"
+          },
+          "B": {
+            "clause": 41,
+            "label": "发现所负义务与抱负、意愿或现实需要冲突",
+            "summary": "清末江南，药铺东家陆文渊年过六旬，续娶了二十二岁的苏晚棠；陆文渊疽毒入骨、病重将死，苏晚棠却与家中长工陈九暗通私情。郎中私下交代：只要及时请人施治，陆文渊尚有生机——苏晚棠听得清清楚楚，却把这句救命的话咽了下去，只盼他早些断气。\n\n陆文渊清醒时断然拒绝截去左腿，宁肯“保全身体而死”；苏晚棠当众赞成他的决定，说老爷体面要紧，替他挡回郎中与族亲的再三劝说。她一面是妻子救人的义务，一面是与陈九远走的盘算，最终把私心藏进“顺从夫意”里，替丈夫把死路走实。\n\n陆文渊残暴专横，动辄鞭打仆役、当众羞辱苏晚棠；被逼得再不能忍的苏晚棠把砒霜搅进参汤，亲手端给丈夫，未等药性发作便连夜出逃。她逃到渡口，却撞上奉命追她的陈九——陈九为自保当场将她供出，天一亮族亲便把她押回宅中；陆文渊虽死于疽毒，她投毒之事却已成人证物证俱全的铁案，被送官问成死罪，秋后处决。",
+            "stages": [
+              {
+                "P": "466b",
+                "role": "前置情节"
+              },
+              {
+                "P": "524b",
+                "role": "核心情节"
+              },
+              {
+                "P": "403",
+                "role": "后续情节"
+              }
+            ]
+          },
+          "C": {
+            "clause": 4,
+            "label": "采取使自己或相关人物走向灾难的行动",
+            "summary": "陆文渊残暴专横，动辄鞭打仆役、当众羞辱苏晚棠；被逼得再不能忍的苏晚棠把砒霜搅进参汤，亲手端给丈夫，未等药性发作便连夜出逃。她逃到渡口，却撞上奉命追她的陈九——陈九为自保当场将她供出，天一亮族亲便把她押回宅中；陆文渊虽死于疽毒，她投毒之事却已成人证物证俱全的铁案，被送官问成死罪，秋后处决。"
+          }
+        },
+        "characters": [
+          {
+            "symbols": [
+              "A"
+            ],
+            "name": "陆文渊",
+            "role": "年过六旬的药铺东家，苏晚棠的年迈丈夫，病重将死却死守体面"
+          },
+          {
+            "symbols": [
+              "A-7"
+            ],
+            "name": "陈九",
+            "role": "陆家扛药晒药的长工，苏晚棠的私情对象，事后为自保反口"
+          },
+          {
+            "symbols": [
+              "B"
+            ],
+            "name": "苏晚棠",
+            "role": "陆文渊续娶的年轻妻子，负有照护丈夫的义务，却盼他早死以便脱身"
+          }
+        ],
+        "paragraphs": [
+          {
+            "function": "交代婚姻处境与私情，立起义务与私欲的裂缝",
+            "text": "清末江南，药铺东家陆文渊年过六旬，续娶了二十二岁的苏晚棠；陆文渊疽毒入骨、病重将死，苏晚棠却与家中长工陈九暗通私情。郎中私下交代：只要及时请人施治，陆文渊尚有生机——苏晚棠听得清清楚楚，却把这句救命的话咽了下去，只盼他早些断气。",
+            "basis": [
+              "情节落实",
+              "衔接补写"
+            ],
+            "abc": [
+              "A2"
+            ],
+            "P": "466b",
+            "paragraph_id": "R5906-D01"
+          },
+          {
+            "function": "主冲突爆发：妻子以顺从之名断掉丈夫的生路",
+            "text": "陆文渊清醒时断然拒绝截去左腿，宁肯“保全身体而死”；苏晚棠当众赞成他的决定，说老爷体面要紧，替他挡回郎中与族亲的再三劝说。她一面是妻子救人的义务，一面是与陈九远走的盘算，最终把私心藏进“顺从夫意”里，替丈夫把死路走实。",
+            "basis": [
+              "情节落实",
+              "衔接补写"
+            ],
+            "abc": [
+              "B41"
+            ],
+            "P": "524b",
+            "paragraph_id": "R5906-D02"
+          },
+          {
+            "function": "下毒出逃，灾难反落自身",
+            "text": "陆文渊残暴专横，动辄鞭打仆役、当众羞辱苏晚棠；被逼得再不能忍的苏晚棠把砒霜搅进参汤，亲手端给丈夫，未等药性发作便连夜出逃。她逃到渡口，却撞上奉命追她的陈九——陈九为自保当场将她供出，天一亮族亲便把她押回宅中；陆文渊虽死于疽毒，她投毒之事却已成人证物证俱全的铁案，被送官问成死罪，秋后处决。",
+            "basis": [
+              "情节落实",
+              "C4结局补写"
+            ],
+            "abc": [
+              "C4"
+            ],
+            "P": "403",
+            "paragraph_id": "R5906-D03"
+          }
+        ]
+      }
+    }
+  ],
+  "generation": {
+    "model": "deepseek-flash",
+    "response_id": "c3968810-c51d-442c-8cbe-8ee0c4a59429",
+    "status": "completed",
+    "usage": {
+      "input_tokens": 2358,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 1818,
+      "output_tokens_details": {
+        "reasoning_tokens": 1227
+      },
+      "total_tokens": 4176
+    }
+  }
+}

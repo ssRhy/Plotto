@@ -1,0 +1,161 @@
+{
+  "chain": [
+    "423b",
+    "458b",
+    "436"
+  ],
+  "records": [
+    {
+      "row_number": 5224,
+      "B": 13,
+      "C": [
+        4
+      ],
+      "stages": [
+        {
+          "P": "423b",
+          "source": 5293,
+          "ref": "423b-2",
+          "ref_group": "423b-2",
+          "ref_line": 5627,
+          "options": [
+            2
+          ],
+          "en": "A and B, man and wife, are wealthy and socially popular · A and B are so occupied with social engagements that they have no time for the enjoyment of each other’s society · A and B seek solitude where they can be alone together · A and B find the solitude they crave in on a desert island or",
+          "zh": "A 和 B 夫妇，富有且受社会欢迎 · A 和 B 忙于应酬，没有时间好好相处 · A 和 B 寻求可以独处的地方 · A 和 B 在荒岛上获得了渴望的独处。",
+          "reviewed": true
+        },
+        {
+          "P": "458b",
+          "source": 5627,
+          "en": "A and B, married, find themselves cast away among a strange, half-barbarian people · A, finding the beauty of his wife, B, a source of danger to himself, seeks to avoid the danger by a stratagem",
+          "zh": "A 和 B 结婚后，发现自己被抛弃在一个陌生的半野蛮民族中 · A 发现妻子 B 的美丽对自己构成了危险，他想用计谋避开危险。",
+          "reviewed": true
+        },
+        {
+          "P": "436",
+          "source": 5421,
+          "ref": "436",
+          "ref_group": "436",
+          "ref_line": 5631,
+          "en": "A, husband of B, a very beautiful woman, persuades B to pretend that she is his sister · A fears that he will be killed by some admirer of his wife, B, so that the admirer may marry B",
+          "zh": "B 十分美丽，她的丈夫 A 劝她假装是自己的妹妹 · A 害怕妻子 B 的某个爱慕者会为了与 B 结婚而杀死他。",
+          "reviewed": true
+        }
+      ],
+      "outline": {
+        "title": "荒岛上的“妹妹”",
+        "target_C": 4,
+        "adaptation_constraints": [
+          "在前置或核心情节交代原书证据中的已婚人物、其配偶及婚姻状态。原书证据：A and B, man and wife；A, finding the beauty of his wife",
+          "写清谁在用什么计谋摆脱哪种厄运，并交代计谋如何改变局势。",
+          "结尾写清源于该行动的灾难怎样实际发生，以及它落在谁身上。",
+          "采用原书选段和换角关系；如需补足前因后果，以简短、明确的事件承接，注明依据。"
+        ],
+        "masterplot": {
+          "A": {
+            "clause": 2,
+            "label": "已婚的人",
+            "summary": "富商沈望川与妻子苏婉成婚两年，家资丰厚、应酬不断，夫妻几乎无暇相对；为求独处，二人乘自家游艇出海，途中遭风浪，被冲到一座无名荒岛。"
+          },
+          "B": {
+            "clause": 13,
+            "label": "试图用计谋摆脱厄运",
+            "summary": "富商沈望川与妻子苏婉成婚两年，家资丰厚、应酬不断，夫妻几乎无暇相对；为求独处，二人乘自家游艇出海，途中遭风浪，被冲到一座无名荒岛。\n\n岛上住着一群半开化的岛民，其酋长卡诺收留二人，却屡屡以目光追随苏婉。沈望川看出妻子的美貌已使自己成为被除掉的对象，决意用一个不露声色的计谋避开这场杀身之祸。\n\n沈望川劝苏婉对岛民假称是他的妹妹，以免有人为夺妻而先杀他。卡诺听说“妹妹”尚未许人，即按族规登门求娶；沈望川以兄长身份推托并密谋携妻夜逃，事泄后被卡诺当众处死，苏婉被强留岛上——他为避祸而设的计谋，最终把杀身之祸落到了自己身上。",
+            "stages": [
+              {
+                "P": "423b",
+                "role": "前置情节"
+              },
+              {
+                "P": "458b",
+                "role": "核心情节"
+              },
+              {
+                "P": "436",
+                "role": "后续情节"
+              }
+            ]
+          },
+          "C": {
+            "clause": 4,
+            "label": "采取使自己或相关人物走向灾难的行动",
+            "summary": "沈望川劝苏婉对岛民假称是他的妹妹，以免有人为夺妻而先杀他。卡诺听说“妹妹”尚未许人，即按族规登门求娶；沈望川以兄长身份推托并密谋携妻夜逃，事泄后被卡诺当众处死，苏婉被强留岛上——他为避祸而设的计谋，最终把杀身之祸落到了自己身上。"
+          }
+        },
+        "characters": [
+          {
+            "symbols": [
+              "A"
+            ],
+            "name": "沈望川",
+            "role": "苏婉的丈夫，经营南洋航线的富商；婚后与妻子周旋于交际场，为求独处携妻出海，遇险后成为用计避祸、也承担计谋后果的人"
+          },
+          {
+            "symbols": [
+              "B"
+            ],
+            "name": "苏婉",
+            "role": "沈望川的妻子，容貌极美；随夫漂流荒岛，被丈夫要求对外假称是其妹妹，美貌成为祸端，也成为岛酋求娶的对象"
+          }
+        ],
+        "paragraphs": [
+          {
+            "function": "交代婚姻与初始处境",
+            "text": "富商沈望川与妻子苏婉成婚两年，家资丰厚、应酬不断，夫妻几乎无暇相对；为求独处，二人乘自家游艇出海，途中遭风浪，被冲到一座无名荒岛。",
+            "basis": [
+              "情节落实"
+            ],
+            "abc": [
+              "A2"
+            ],
+            "P": "423b",
+            "paragraph_id": "R5224-D01"
+          },
+          {
+            "function": "危机显现与定计",
+            "text": "岛上住着一群半开化的岛民，其酋长卡诺收留二人，却屡屡以目光追随苏婉。沈望川看出妻子的美貌已使自己成为被除掉的对象，决意用一个不露声色的计谋避开这场杀身之祸。",
+            "basis": [
+              "情节落实",
+              "衔接补写"
+            ],
+            "abc": [
+              "B13"
+            ],
+            "P": "458b",
+            "paragraph_id": "R5224-D02"
+          },
+          {
+            "function": "计谋反噬、灾难落地",
+            "text": "沈望川劝苏婉对岛民假称是他的妹妹，以免有人为夺妻而先杀他。卡诺听说“妹妹”尚未许人，即按族规登门求娶；沈望川以兄长身份推托并密谋携妻夜逃，事泄后被卡诺当众处死，苏婉被强留岛上——他为避祸而设的计谋，最终把杀身之祸落到了自己身上。",
+            "basis": [
+              "情节落实",
+              "C4结局补写"
+            ],
+            "abc": [
+              "C4"
+            ],
+            "P": "436",
+            "paragraph_id": "R5224-D03"
+          }
+        ]
+      }
+    }
+  ],
+  "generation": {
+    "model": "deepseek-flash",
+    "response_id": "69850efd-4cb4-4cea-85e3-7d2e0cdc4b19",
+    "status": "completed",
+    "usage": {
+      "input_tokens": 2346,
+      "input_tokens_details": {
+        "cached_tokens": 384
+      },
+      "output_tokens": 1510,
+      "output_tokens_details": {
+        "reasoning_tokens": 982
+      },
+      "total_tokens": 3856
+    }
+  }
+}

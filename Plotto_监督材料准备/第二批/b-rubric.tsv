@@ -1,0 +1,62 @@
+B	conditions_zh	cue_patterns
+1	艰难事务｜许诺奖赏｜因许诺承担任务	difficult|dangerous|arduous|great enterprise;promise|reward|shall marry|hand in marriage|condition|provided;[Tt]o win|[Tt]o earn|[Ii]n order to|undertake|carr(?:y|ies) out
+2	产生爱情｜既有义务或约束禁止爱情	fall\w* in love|in love|lov(?:es|ed)|affection;married|wife|husband|betroth|engag\w* to marry|vows?|duty|obligation|arrest\w*|prisoner
+3	有爱情或忠诚｜以勇气检验这种感情	lov(?:e|es|er)|devotion;test|pro(?:ve|ving)|daring|danger|courage
+4	爱情中作了判断｜判断错误｜过度想象引发误判	lov\w*|sweetheart|engag\w* to marry;mistak\w*|unaware|false|discover\w*|thinks|believes;fancy|imagina\w*|romantic|imagin\w*
+5	恋情无望｜试图应对或让处境变好	hopeless|reject\w*|unrequited|estrang\w*|no longer lov|does not lov|will not|refus\w*;seek\w*|resign\w*|tries|philosoph\w*|make the best|penance
+6	追求爱情｜不可轻易跨越的族群文化界限｜主动挑战	lov\w*|marry;race|alien|white|Indian|caste|custom;defy|refus\w*|resolv\w*|persist\w*|determined
+7	有恋情｜出现意料之外的阻碍	lov\w*|marry|sweetheart;unexpected\w*|obstacle|mistak\w*|but|intercept\w*|disappear\w*|estrang\w*
+8	爱情中的行动｜财富是筹码｜财富取决于该行动	lov\w*|marry|engag\w*|betroth\w*;inherit\w*|wealth|fortune|rich|money;condition|if|provided|unless
+9	被置于考验｜取舍涉及物质所得｜取舍涉及失去爱情	test|tempt\w*|offer|chosen|choice;wealth|fortune|rich|money|inherit;lov\w*|marry|sweetheart
+10	误判｜因误判而失和或分离	mistak\w*|wrong|misjudg\w*|fals\w*|unaware|misunderstand|think\w*|believ\w*;estrang\w*|separat\w*|leave\w*|break\w*|divor\w*|quarrel\w*
+11	严重危险或重大损失｜必须以勇气或奉献应对｜受助者是所爱之人	danger|threat\w*|peril\w*|death|drown\w*|save|distress|defeat;courage|brave\w*|dare\w*|hero\w*|devot\w*|sacrific\w*|rescu\w*|risk\w*;beloved|lov\w*|sweetheart|wife|husband
+12	爱情中的不忠或负心｜由此招致不幸	unfaithful\w*|disloyal\w*|jilt\w*|betray\w*|desert\w*|elop\w*|faithless;misfortune|remorse|unhapp\w*|misery|dies|killed|suffer\w*|ruin\w*|disaster
+13	面临不幸｜有意以计谋逃离	danger|misfortune|disaster|prison\w*|trap|death|expos\w*|loss|arrest;craft\w*|stratagem|trick\w*|pretend\w*|disguis\w*|clever\w*|conceal\w*|escape\w*
+14	有他人蓄意设局｜因此陷入不幸	craft\w*|wiles|trick\w*|scheme\w*|lure\w*|deceiv\w*|maneu?ver\w*|manoeuv\w*|confederate;misfortune|disaster|complication|falls|ruin\w*|injur\w*|forced|victim|trap
+15	处于逆境｜从人、关系或其他来源得到足以支撑自己的力量	misfortune|distress|unfortunate|hardship|friendless|lonel\w*|poverty|need\w*|penniless|death|ill\w*;sustain\w*|support\w*|courage|bear\w*|befriend\w*|aid\w*|help\w*|forgiv\w*|home|lov\w*|friend
+16	陷入不幸｜有人私下坦承过错秘密｜坦承带来解脱	misfortune|disgrace|danger|trouble;confess\w*|secret|reveal\w*|confiden\w*;deliver\w*|rescu\w*|save\w*|free\w*|escape\w*
+17	遭受不幸｜耐心忍受｜仍正当地追求珍视的目标	misfortune|struggle\w*|hardship|adverse|loss|poor|difficulty;patient\w*|bear\w*|endur\w*|suffer\w*|persever\w*;honor\w*|honest\w*|worth\w*|ideal|cherish\w*|seek\w*
+18	某力量束缚个人能力｜主动反抗	subject\w*|control\w*|power|rule\w*|dominat\w*|bound|under the influence;rebel\w*|resist\w*|defy|revolt\w*|overthrow|escape\w*
+19	遭遇现实不幸｜被困偏远隔绝原始环境	cast away|castaway|shipwreck|lost|prison\w*|attack\w*|misfortune;isolated|island|desert|primitive|savage|jungle|lost city|strange people
+20	卷入某一情境｜情境具体指向不幸或危险	involve\w*|engag\w*|undertak\w*|enter\w*|discover\w*|meet\w*|find\w*|thinks|seeks|marry|married;danger|threat\w*|misfortune|unfortun\w*|notorious|risk\w*|trouble|lost|trap\w*|death|evidence|arrest|accident|victim|illness|desperat\w*|secret|unsuspect\w*|unaware
+21	角色对事实或处境作了错判｜错判造成不幸	mistak\w*|misjudg\w*|err\w*|fals\w*|thinks|believes|suppos\w*|unaware|impulsiv\w*|rash\w*|folly;misfortune|disaster|unhappy|estrang\w*|loss|suffer\w*|dies|killed|ruin\w*|captur\w*|arrest\w*|fail\w*|penalty
+22	可辨认的错误判断｜当事人受其影响采取错误路线	mistak\w*|wrong|misjudg\w*|fals\w*|thinks|believes|suppos\w*|unaware;course|undertak\w*|follow\w*|leav\w*|refus\w*|act\w*|seek\w*|engag\w*
+23	具体误判或猜疑及其对象｜由此产生的纠葛、行动或关系张力	mistak\w*|suspic\w*|misjudg\w*|fals\w*|believes|thinks|suppos\w*|unaware|misunderst\w*|self-deception;complication|quarrel\w*|estrang\w*|lov\w*|jelous\w*|jealous\w*|discover\w*|refus\w*|warn\w*|leave\w*|deceiv\w*|doubt\w*
+24	推进一项事务｜成为误判的受害者	enterpris\w*|undertak\w*|plans?|pursu\w*|carrying out;mistaken|fals\w*|unaware|misjudg\w*|believes|thinks|accus\w*|suspect\w*
+25	有人遭到过错或罪行指控｜试图保护被指控者	accus\w*|charg\w*|arrest\w*|convict\w*|suspect\w*|wrongfully|trial;save\w*|rescu\w*|protect\w*|defen\w*|prove\w*|establish\w*|innocen\w*
+26	他人处于危险｜暗中行动保护	danger|threat\w*|persecut\w*|help\w*|protect\w*|rescu\w*|victim;secret\w*|unknown|without telling|anonym\w*|conceal\w*
+27	知道他人秘密｜拒绝泄露｜因而遭迫害且承担压力	secret|confiden\w*|reveal\w*|betray\w*;refus\w*|keep\w*|silent|withhold\w*;persecut\w*|threat\w*|endure\w*|unjust\w*|prison\w*
+28	受助人受到尊敬｜该人陷入不幸｜需要有胆量且审慎的援助	respect\w*|esteem\w*|admir\w*|friend|honor\w*;misfortune|endanger\w*|danger|distress|ruin\w*|unfortunate;courage|brave\w*|daring|sagacious|craft\w*|secret|rescu\w*|protect\w*
+29	他人有事关重大的秘密｜主动帮其向外界隐瞒	secret|disgrace|shame|discredit|confiden\w*;conceal\w*|withhold\w*|hide\w*|suppress\w*|help\w*|save\w*|cover
+30	有人切实需要援助｜投入服务并给出重要帮助	needy|need|poor|helpless|unfortunate|destitute|distress|unconscious|starv\w*;help\w*|save\w*|aid\w*|serv\w*|rescu\w*|sacrific\w*
+31	长期孤独冷清｜寻找伴侣或友谊	lonel\w*|cheerless|friendless|alone|neglected|isolat\w*;seek\w*|desir\w*|yearn\w*|wish\w*|friendship|companion\w*
+32	崇高理想或正当道义｜因此隐藏自身真实身份	ideal\w*|noble|worth\w*|altru\w*|duty|rehabilitat\w*|conscien\w*;incognito|unknown|conceal\w*|disguis\w*|alias|changes? his name|hidden identity
+33	收到被认为不当的命令｜暗中违抗｜出于正当动机	order\w*|command\w*|mandate|discredit\w*|disgrace\w*|superior\w*|unjust;resist\w*|disobey\w*|refus\w*|defy|secret\w*|conceal\w*;honor\w*|ideal|conscien\w*|altru\w*|noble|duty
+34	主动反抗或发起抗争｜意图改变被视为有害的处境	revolt\w*|insurrect\w*|resist\w*|rebel\w*|defy|overthrow;evil|unjust\w*|ameliorat\w*|improv\w*|contentment|discontent\w*|oppress\w*|change
+35	抱持某项深信理念｜具体事件挑战其价值	ideal\w*|cherish\w*|conviction|faith|principle\w*;challeng\w*|mistak\w*|disappoint\w*|discredit\w*|reveal\w*|misfortune|does not exist
+36	经历事件｜该经历导致显著性格变化	experience\w*|tragic|misfortune|happen\w*|undergo\w*;transfor\w*|character change|change\w*|become\w*|reform\w*|better|convert\w*
+37	具体珍视的理想｜受阻｜仍主动追求	ideal\w*|cherish\w*|ambition|aim;obstacle|difficulty|misfortune|oppos\w*|resist\w*|unfortunate;seek\w*|striv\w*|struggl\w*|persist\w*|endeavor\w*
+38	犯下严重错误｜暗中处理｜试图挽回其恶果	transgress\w*|grievous|mistak\w*|wrong|disgrace;secret\w*|conceal\w*|unknown|anonym\w*;live down|remed\w*|aton\w*|restitut\w*|repair\w*|hide\w*|seek\w*
+39	主动舍弃｜目的是履行义务｜被放弃的是重要愿望	renounc\w*|abandon\w*|give\w* up|forsak\w*|sacrific\w*;duty|obligation|honor\w*|pledge\w*|promise\w*;ambition|cherish\w*|marry|love|goal|career|profession
+40	两个具体且互相冲突的义务｜行动或取舍显示两者不可兼得	obligation|bound|duty|promise|pledge|vow\w*|honor\w*|responsib\w*;choose|either|or else|if|sacrific\w*|between|oppos\w*|counter-obligation|against|but
+41	一项现实义务｜它与欲望、志业或现实需要冲突	obligation|duty|responsib\w*|compell\w*|forc\w*|vows?|command\w*|promise\w*;wishes|desir\w*|ambition|necessity|want\w*|love|hope\w*|prefer\w*|interest
+42	以正当方式履行义务｜执行中招致不幸	duty|obligation|promise\w*|pledge\w*|bound|honor\w*;misfortune|suffer\w*|fail\w*|lose\w*|loss|unhappy|danger|death|ruin\w*
+43	有具体个人局限｜主动试图克服局限｜为推进一项事务	coward\w*|timid\w*|weak\w*|limitation\w*|handicap\w*|ill\w*|inefficien\w*|fear\w*|inexperien\w*;overcom\w*|endeavor\w*|seek\w*|develop\w*|conquer\w*|learn\w*|persever\w*;enterpris\w*|task|work|undertak\w*|ambition|career
+44	有个人局限｜用不寻常方法克服	limitation\w*|fear\w*|weak\w*|coward\w*|ill\w*|handicap\w*|inabil\w*;unusual|strange|stratagem|deliberat\w*|invent\w*|method|trick\w*|pretend\w*
+45	主动推动一项事务｜障碍来自亲属｜亲属反对或阻拦	seek\w*|undertak\w*|engag\w*|marry|business|ambition|enterpris\w*;father|mother|parent\w*|family|son|daughter|uncle|relati\w*;oppo\w*|object\w*|forbid\w*|disapprov\w*|refus\w*|interfere\w*
+46	认定受到严重伤害｜试图报复	wrong\w*|injur\w*|harm\w*|kill\w*|rejected|betray\w*|rob\w*|revenge|reprisal;reveng\w*|reprisal|retaliat\w*|avenge\w*|retribution
+47	非常渴求一个对象｜找到并至少表面获得	desir\w*|covet\w*|long\w*|wishes|want\w*;find\w*|obtain\w*|secur\w*|recov\w*|possess\w*|acquir\w*
+48	假身份指向罪犯｜有意假扮｜所做事务实际正派	criminal|crook|outlaw|criminals|thief;pretend\w*|poses?|posing|assum\w*|disguis\w*|impersonat\w*;honest|worthy|right\w*|justice|prevent\w*|protect\w*|defeat\w*|investigat\w*
+49	采用假冒身份｜借该身份展开具体事务	disguis\w*|masquerad\w*|fictitious|alias|impersonat\w*|poses?|posing|unknown|changes? his name|pretend\w*;enterpris\w*|seek\w*|undertak\w*|escap\w*|carr\w* out|investigat\w*|obtain\w*|secur\w*
+50	不寻常且具体的动机｜有计谋或隐蔽操作的行动｜动机推动行动	unusual motive|because|in order|so that|seeks? to|afraid|fears?|desir\w*|impel\w*|hopes? to|test|prove;craft\w*|stratagem|scheme\w*|pretend\w*|simulat\w*|disguis\w*|trick\w*|maneu?ver\w*|manoeuv\w*|deceiv\w*|conceal\w*|secret\w*|fake|wiles;because|in order|so that|therefore|impel\w*|to prove|to test|hopes? to
+51	打造可信的假象｜用它推进一项欲成的计划	delusion|simulate\w*|pretend\w*|invent\w*|hoax|false|fictitious|forg\w*|deceiv\w*;ambition|plan|forward|seek\w*|in order|aim|enterpris\w*
+52	识别有人将犯错｜主动设法阻止或预警	transgress\w*|threat\w*|crime|wrong|plot|kill\w*;prevent\w*|warn\w*|resist\w*|foil\w*|protect\w*|save\w*
+53	有图谋者精心设计某事｜对手主动反制	plot\w*|scheme\w*|craft\w*|trick\w*|stratagem|conspir\w*;oppo\w*|defeat\w*|foil\w*|prevent\w*|counter\w*|frustrat\w*
+54	有具体对象｜对象带神秘能力｜围绕它产生疑难事件	object|charm|jewel|image|ring|stone|mirror|box;magic\w*|power|myster\w*|occult|supernatur\w*|weird|strange|luck;complication|danger|puzzl\w*|disappear\w*|involve\w*|discover\w*
+55	卷入神秘怪异事件｜试图利用怪异经历达到目的	myster\w*|bizarre|weird|strange|occult|supernatur\w*;use\w*|turn\w*|advantage|exploit\w*|seek\w*|profit\w*|make the most
+56	来历或真实性可疑的讯息｜主动检验其可信度或效用｜招致怪异纠葛	message|communication|note|letter|warning|prophec\w*|information;test\w*|verif\w*|confirm\w*|prove\w*|disprov\w*|discover\w*;strange|myster\w*|weird|puzzl\w*|complication
+57	存在谜团｜主动寻线索查明	myster\w*|puzzl\w*|secret|suspicious|enigma;investigat\w*|unravel\w*|solv\w*|seek\w*|learn\w*|inquir\w*|search\w*
+58	投入某事务｜随后发生难以解释的失踪	enterpris\w*|undertak\w*|engag\w*|carr\w* out|task;vanish\w*|disappear\w*|missing|gone|cannot be found
+59	进入神秘事务｜遭遇神秘学或奇幻现象	myster\w*|enterpris\w*|weird|strange|undertak\w*;occult|clairvoyan\w*|supernatur\w*|magic\w*|ghost\w*|spirit\w*|vision|psychic\w*|spell\w*|hypnot\w*
+60	神秘事物引发好奇｜好奇使人进入反常事务	curio\w*|intrigu\w*|fascinat\w*|strange|queer|myster\w*;seek\w*|investigat\w*|enterpris\w*|explor\w*|discover\w*|complication|involve\w*
+61	得知重要秘密｜必须据此作出决断	secret|confiden\w*|revelation|discover\w*|learn\w*|reveal\w*;decis\w*|determin\w*|act\w*|resolv\w*|must|makes up his mind|declares|renounc\w*

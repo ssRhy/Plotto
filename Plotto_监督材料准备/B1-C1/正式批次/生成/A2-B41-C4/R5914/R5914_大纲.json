@@ -1,0 +1,173 @@
+{
+  "chain": [
+    "420",
+    "525",
+    "556"
+  ],
+  "records": [
+    {
+      "row_number": 5914,
+      "B": 41,
+      "C": [
+        1,
+        4
+      ],
+      "stages": [
+        {
+          "P": "420",
+          "source": 5254,
+          "ref": "420",
+          "ref_group": "420",
+          "ref_line": 6260,
+          "en": "A lives unhappily with his wife, B · A’s marital discontent prompts him to reckless and questionable adventures",
+          "zh": "A 和妻子 B 的婚姻生活并不愉快 · A 对婚姻的不满驱使他从事鲁莽而可疑的冒险。",
+          "reviewed": true
+        },
+        {
+          "P": "525",
+          "source": 6260,
+          "en": "A, married to B, attempts to carry out an infamous project in spite of family obligations",
+          "zh": "A，与 B 结婚，不顾家庭义务，试图实施一个臭名昭著的项目。",
+          "reviewed": true
+        },
+        {
+          "P": "556",
+          "source": 6554,
+          "ref": "556",
+          "ref_group": "556",
+          "ref_line": 6262,
+          "en": "A, married to B, pretends to be single in making love to B-8 · A, husband of B, is killed in an accident while on the way to elope with B-3",
+          "zh": "A 已和 B 结婚，却在向 B-8 求爱时假装自己是单身 · B 的丈夫 A 在去与 B-3 私奔的路上意外身亡。",
+          "reviewed": true
+        }
+      ],
+      "outline": {
+        "title": "雨夜赴约",
+        "target_C": 4,
+        "adaptation_constraints": [
+          "在前置或核心情节交代原书证据中的已婚人物、其配偶及婚姻状态。原书证据：A’s marital discontent；A, married",
+          "写清谁负有什么义务，又有什么意愿或急迫需要，以及二者如何迫使其采取行动。",
+          "结尾写清源于该行动的灾难怎样实际发生，以及它落在谁身上。",
+          "采用原书选段和换角关系；如需补足前因后果，以简短、明确的事件承接，注明依据。"
+        ],
+        "masterplot": {
+          "A": {
+            "clause": 2,
+            "label": "已婚的人",
+            "summary": "陆廷舟与顾素云的婚姻由父辈包办，两人相对无言，家中长年冷战。他不愿回家，把心思和营造厂的周转金都押在赌场、舞厅和几桩来路不明的生意上。"
+          },
+          "B": {
+            "clause": 41,
+            "label": "发现所负义务与抱负、意愿或现实需要冲突",
+            "summary": "陆廷舟与顾素云的婚姻由父辈包办，两人相对无言，家中长年冷战。他不愿回家，把心思和营造厂的周转金都押在赌场、舞厅和几桩来路不明的生意上。\n\n陆廷舟瞒着妻子，接下为帮会建造地下赌场与走私码头的工程，还挪用顾素云陪嫁的股款垫资。他明知这会毁掉岳家的名声和自己的家，却仍以“做完这一票就收手”说服自己。\n\n陆廷舟对外自称未婚，追求教会女校教员苏念卿；又与歌女白菱约好携款私奔，赴约途中汽车在雨夜翻覆，他当场身亡。丑事与债务一并落到顾素云头上。",
+            "stages": [
+              {
+                "P": "420",
+                "role": "前置情节"
+              },
+              {
+                "P": "525",
+                "role": "核心情节"
+              },
+              {
+                "P": "556",
+                "role": "后续情节"
+              }
+            ]
+          },
+          "C": {
+            "clause": 4,
+            "label": "采取使自己或相关人物走向灾难的行动",
+            "summary": "陆廷舟对外自称未婚，追求教会女校教员苏念卿；又与歌女白菱约好携款私奔，赴约途中汽车在雨夜翻覆，他当场身亡。丑事与债务一并落到顾素云头上。"
+          }
+        },
+        "characters": [
+          {
+            "symbols": [
+              "A"
+            ],
+            "name": "陆廷舟",
+            "role": "营造厂老板，顾素云的丈夫；因婚姻不睦而四处冒险，瞒着家人承接黑道工程，并冒充单身追求他人"
+          },
+          {
+            "symbols": [
+              "B"
+            ],
+            "name": "顾素云",
+            "role": "陆廷舟的法定妻子，嫁妆股款被丈夫挪用；丑事与债务最终都落到她头上"
+          },
+          {
+            "symbols": [
+              "B-3"
+            ],
+            "name": "白菱",
+            "role": "舞厅歌女，与陆廷舟约定携款私奔的对象"
+          },
+          {
+            "symbols": [
+              "B-8"
+            ],
+            "name": "苏念卿",
+            "role": "教会女校教员，被陆廷舟以单身身份追求的年轻女子"
+          }
+        ],
+        "paragraphs": [
+          {
+            "function": "交代婚姻不睦与冒险开端",
+            "text": "陆廷舟与顾素云的婚姻由父辈包办，两人相对无言，家中长年冷战。他不愿回家，把心思和营造厂的周转金都押在赌场、舞厅和几桩来路不明的生意上。",
+            "basis": [
+              "情节落实"
+            ],
+            "abc": [
+              "A2"
+            ],
+            "P": "420",
+            "paragraph_id": "R5914-D01"
+          },
+          {
+            "function": "推进义务与项目的冲突",
+            "text": "陆廷舟瞒着妻子，接下为帮会建造地下赌场与走私码头的工程，还挪用顾素云陪嫁的股款垫资。他明知这会毁掉岳家的名声和自己的家，却仍以“做完这一票就收手”说服自己。",
+            "basis": [
+              "情节落实",
+              "衔接补写"
+            ],
+            "abc": [
+              "B41"
+            ],
+            "P": "525",
+            "paragraph_id": "R5914-D02"
+          },
+          {
+            "function": "揭穿假单身与死亡结局",
+            "text": "陆廷舟对外自称未婚，追求教会女校教员苏念卿；又与歌女白菱约好携款私奔，赴约途中汽车在雨夜翻覆，他当场身亡。丑事与债务一并落到顾素云头上。",
+            "basis": [
+              "情节落实",
+              "C4结局补写"
+            ],
+            "abc": [
+              "C4"
+            ],
+            "P": "556",
+            "paragraph_id": "R5914-D03"
+          }
+        ]
+      }
+    }
+  ],
+  "generation": {
+    "model": "deepseek-flash",
+    "response_id": "ad4b4f8e-37b5-4867-8056-54c846640745",
+    "status": "completed",
+    "usage": {
+      "input_tokens": 2271,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 1413,
+      "output_tokens_details": {
+        "reasoning_tokens": 949
+      },
+      "total_tokens": 3684
+    }
+  }
+}

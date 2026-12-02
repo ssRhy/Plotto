@@ -1,0 +1,267 @@
+[
+  {
+    "left": "R373_古代",
+    "right": "R388_古代",
+    "axis": "A",
+    "dimensions": {
+      "A": "uncertain",
+      "B": "same",
+      "C": "same",
+      "P": "different",
+      "A2": "different"
+    },
+    "evidence": {
+      "left": {
+        "paragraph_id": "D03",
+        "quote": "你还没娶亲"
+      },
+      "right": {
+        "paragraph_id": "D03",
+        "quote": "忽然想起家中妻子陈素娘"
+      },
+      "reason": "恋情发生时，左侧明确未婚，右侧已有妻子。两篇都有受婚姻义务阻碍的爱情及灾难性结局。A2 属性可作正反对照，恋爱 A1 可重叠，具体链不同。"
+    }
+  },
+  {
+    "left": "R6079_科幻",
+    "right": "R6168_科幻",
+    "axis": "B",
+    "dimensions": {
+      "A": "same",
+      "B": "different",
+      "C": "same",
+      "P": "different"
+    },
+    "evidence": {
+      "left": {
+        "paragraph_id": "D02",
+        "quote": "那是两年前的团建照，但此刻在她眼里却成了证据"
+      },
+      "right": {
+        "paragraph_id": "D04",
+        "quote": "他确实签了另一张结婚证，确实在另一个女人身边生活了三个月"
+      },
+      "reason": "补充核验的宏观对照。左侧争端源于误判和私奔传言，右侧主人公虽失忆却确实另结婚约，该行为使原有关系破裂。共同为已婚卷入冲突，失踪经过仍有未解。原书链其他位置也有变化。"
+    }
+  },
+  {
+    "left": "R6057_古代",
+    "right": "R6058_古代",
+    "axis": "C",
+    "dimensions": {
+      "A": "same",
+      "B": "same",
+      "C": "different",
+      "P": "different"
+    },
+    "evidence": {
+      "left": {
+        "paragraph_id": "D07",
+        "quote": "只替人画些扇面、灯片糊口"
+      },
+      "right": {
+        "paragraph_id": "D05",
+        "quote": "闲时便教婉娘勾几笔兰草"
+      },
+      "reason": "两个原书链共享前置和核心。两篇保留共同主人公属性和误判推动的对应冲突，左篇以惨重代价收束，右篇认错并有关系恢复或困局解除的后续。"
+    }
+  },
+  {
+    "left": "R6057_科幻",
+    "right": "R6058_科幻",
+    "axis": "C",
+    "dimensions": {
+      "A": "same",
+      "B": "same",
+      "C": "different",
+      "P": "different"
+    },
+    "evidence": {
+      "left": {
+        "paragraph_id": "D07",
+        "quote": "测绘局以“学术不端”为由将他除名"
+      },
+      "right": {
+        "paragraph_id": "D06",
+        "quote": "两人一起申请了新的联合实验项目"
+      },
+      "reason": "两个原书链共享前置和核心。两篇保留共同主人公属性和误判推动的对应冲突，左篇以惨重代价收束，右篇认错并有关系恢复或困局解除的后续。"
+    }
+  },
+  {
+    "left": "R6059_古代",
+    "right": "R6060_古代",
+    "axis": "C",
+    "dimensions": {
+      "A": "same",
+      "B": "same",
+      "C": "different",
+      "P": "different"
+    },
+    "evidence": {
+      "left": {
+        "paragraph_id": "D08",
+        "quote": "他夜里失足落水"
+      },
+      "right": {
+        "paragraph_id": "D05",
+        "quote": "夫妻和好如初"
+      },
+      "reason": "两个原书链共享前置和核心。两篇保留共同主人公属性和误判推动的对应冲突，左篇以惨重代价收束，右篇认错并有关系恢复或困局解除的后续。"
+    }
+  },
+  {
+    "left": "R6059_现代",
+    "right": "R6060_现代",
+    "axis": "C",
+    "dimensions": {
+      "A": "same",
+      "B": "same",
+      "C": "different",
+      "P": "different"
+    },
+    "evidence": {
+      "left": {
+        "paragraph_id": "D05",
+        "quote": "教育局吊销了他的办学资质"
+      },
+      "right": {
+        "paragraph_id": "D07",
+        "quote": "周明远搬回了家"
+      },
+      "reason": "两个原书链共享前置和核心。两篇保留共同主人公属性和误判推动的对应冲突，左篇以惨重代价收束，右篇认错并有关系恢复或困局解除的后续。"
+    }
+  },
+  {
+    "left": "R6059_科幻",
+    "right": "R6060_科幻",
+    "axis": "C",
+    "dimensions": {
+      "A": "same",
+      "B": "same",
+      "C": "different",
+      "P": "different"
+    },
+    "evidence": {
+      "left": {
+        "paragraph_id": "D06",
+        "quote": "烧毁了加速器内壁的十二组超导磁体"
+      },
+      "right": {
+        "paragraph_id": "D08",
+        "quote": "林静帮他联系了社区科普站"
+      },
+      "reason": "两个原书链共享前置和核心。两篇保留共同主人公属性和误判推动的对应冲突，左篇以惨重代价收束，右篇认错并有关系恢复或困局解除的后续。"
+    }
+  },
+  {
+    "left": "R6101_古代",
+    "right": "R6102_古代",
+    "axis": "C",
+    "dimensions": {
+      "A": "same",
+      "B": "same",
+      "C": "different",
+      "P": "different"
+    },
+    "evidence": {
+      "left": {
+        "paragraph_id": "D03",
+        "quote": "铺子抵了，田也卖了"
+      },
+      "right": {
+        "paragraph_id": "D06",
+        "quote": "银镯子重新戴回腕上"
+      },
+      "reason": "两个原书链共享前置和核心。两篇保留共同主人公属性和误判推动的对应冲突，左篇以惨重代价收束，右篇认错并有关系恢复或困局解除的后续。"
+    }
+  },
+  {
+    "left": "R6101_现代",
+    "right": "R6102_现代",
+    "axis": "C",
+    "dimensions": {
+      "A": "same",
+      "B": "same",
+      "C": "different",
+      "P": "different"
+    },
+    "evidence": {
+      "left": {
+        "paragraph_id": "D10",
+        "quote": "执业资格吊销，还背了一笔违约金"
+      },
+      "right": {
+        "paragraph_id": "D03",
+        "quote": "明天跟我去养老院搬床"
+      },
+      "reason": "两个原书链共享前置和核心。两篇保留共同主人公属性和误判推动的对应冲突，左篇以惨重代价收束，右篇认错并有关系恢复或困局解除的后续。"
+    }
+  },
+  {
+    "left": "R4413_古代",
+    "right": "R4414_古代",
+    "axis": "C",
+    "dimensions": {
+      "A": "same",
+      "B": "same",
+      "C": "different",
+      "P": "different"
+    },
+    "evidence": {
+      "left": {
+        "paragraph_id": "D03",
+        "quote": "却再没脸回去"
+      },
+      "right": {
+        "paragraph_id": "D08",
+        "quote": "沈砚下了学便替她研墨、裁纸"
+      },
+      "reason": "两个原书链共享前置和核心。两篇保留共同主人公属性和误判推动的对应冲突，左篇以惨重代价收束，右篇认错并有关系恢复或困局解除的后续。"
+    }
+  },
+  {
+    "left": "R4413_现代",
+    "right": "R4414_现代",
+    "axis": "C",
+    "dimensions": {
+      "A": "same",
+      "B": "same",
+      "C": "different",
+      "P": "different"
+    },
+    "evidence": {
+      "left": {
+        "paragraph_id": "D06",
+        "quote": "在城郊租了一间月租八百的隔断间"
+      },
+      "right": {
+        "paragraph_id": "D05",
+        "quote": "把她连人带抱枕搂住了"
+      },
+      "reason": "两个原书链共享前置和核心。两篇保留共同主人公属性和误判推动的对应冲突，左篇以惨重代价收束，右篇认错并有关系恢复或困局解除的后续。"
+    }
+  },
+  {
+    "left": "R4413_科幻",
+    "right": "R4414_科幻",
+    "axis": "C",
+    "dimensions": {
+      "A": "same",
+      "B": "same",
+      "C": "different",
+      "P": "different"
+    },
+    "evidence": {
+      "left": {
+        "paragraph_id": "D07",
+        "quote": "林默的公司破产清算"
+      },
+      "right": {
+        "paragraph_id": "D08",
+        "quote": "李昂已经能自然地亲吻它了"
+      },
+      "reason": "两个原书链共享前置和核心。两篇保留共同主人公属性和误判推动的对应冲突，左篇以惨重代价收束，右篇认错并有关系恢复或困局解除的后续。"
+    }
+  }
+]

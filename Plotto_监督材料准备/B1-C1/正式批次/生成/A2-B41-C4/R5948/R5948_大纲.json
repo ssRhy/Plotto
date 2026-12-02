@@ -1,0 +1,157 @@
+{
+  "chain": [
+    "579b",
+    "527",
+    "593"
+  ],
+  "records": [
+    {
+      "row_number": 5948,
+      "B": 41,
+      "C": [
+        4
+      ],
+      "stages": [
+        {
+          "P": "579b",
+          "source": 6821,
+          "ref": "579b",
+          "ref_group": "579b",
+          "ref_line": 6273,
+          "en": "A’s wife, B, is racially, morally and mentally A’s inferior · B, wife of A, proves a hindrance to him socially and in a business way",
+          "zh": "原文把 A 的妻子 B 描写成在种族、品行和才智上都不及 A · B， A 的妻子，在社交和商业方面对他构成障碍。",
+          "reviewed": true
+        },
+        {
+          "P": "527",
+          "source": 6273,
+          "en": "A seeks to be loyal to his wife, B · B, wife of A, is of alien blood and inferior race",
+          "zh": "A 寻求忠于他的妻子 B · 原文以歧视性的措辞，把 A 的妻子 B 描写为有「异族血统」且属「低等种族」",
+          "reviewed": true
+        },
+        {
+          "P": "593",
+          "source": 6944,
+          "ref": "593",
+          "ref_group": "593",
+          "ref_line": 6275,
+          "en": "B secretly takes money from her husband, A, for her own use",
+          "zh": "B 偷偷拿丈夫 A 的钱给自己用。",
+          "reviewed": true
+        }
+      ],
+      "outline": {
+        "title": "商行账上的妻子",
+        "target_C": 4,
+        "adaptation_constraints": [
+          "在前置或核心情节交代原书证据中的已婚人物、其配偶及婚姻状态。原书证据：A’s wife；A seeks to be loyal to his wife",
+          "写清谁负有什么义务，又有什么意愿或急迫需要，以及二者如何迫使其采取行动。",
+          "结尾写清源于该行动的灾难怎样实际发生，以及它落在谁身上。",
+          "采用原书选段和换角关系；如需补足前因后果，以简短、明确的事件承接，注明依据。"
+        ],
+        "masterplot": {
+          "A": {
+            "clause": 2,
+            "label": "已婚的人",
+            "summary": "沈砚青是上海裕通商行的华经理，已娶罗美珍。罗美珍有异乡血统，又因贫寒出身被商行社交圈以血统、品行和见识为由轻视，她的出现常使沈砚青的商务应酬受挫。"
+          },
+          "B": {
+            "clause": 41,
+            "label": "发现所负义务与抱负、意愿或现实需要冲突",
+            "summary": "沈砚青是上海裕通商行的华经理，已娶罗美珍。罗美珍有异乡血统，又因贫寒出身被商行社交圈以血统、品行和见识为由轻视，她的出现常使沈砚青的商务应酬受挫。\n\n沈砚青想忠于妻子、维持婚姻，却发现自己对体面职位和商行股份的抱负，正与罗美珍带来的社交障碍和家庭拖累相冲突，他必须在婚姻责任与前途之间选择。\n\n罗美珍偷偷从沈砚青掌管的商行周转金中取钱供自己花用；沈砚青发现后为保婚姻与名声，伪造账目遮补，恰逢商行查账，亏空败露，他被撤职并背上债务，罗美珍也离他而去，灾难最终落在沈砚青身上。",
+            "stages": [
+              {
+                "P": "579b",
+                "role": "前置情节"
+              },
+              {
+                "P": "527",
+                "role": "核心情节"
+              },
+              {
+                "P": "593",
+                "role": "后续情节"
+              }
+            ]
+          },
+          "C": {
+            "clause": 4,
+            "label": "采取使自己或相关人物走向灾难的行动",
+            "summary": "罗美珍偷偷从沈砚青掌管的商行周转金中取钱供自己花用；沈砚青发现后为保婚姻与名声，伪造账目遮补，恰逢商行查账，亏空败露，他被撤职并背上债务，罗美珍也离他而去，灾难最终落在沈砚青身上。"
+          }
+        },
+        "characters": [
+          {
+            "symbols": [
+              "A"
+            ],
+            "name": "沈砚青",
+            "role": "上海裕通商行华经理，已婚；既要对妻子罗美珍尽责，又渴望借商行股份进入更高的商界圈层"
+          },
+          {
+            "symbols": [
+              "B"
+            ],
+            "name": "罗美珍",
+            "role": "沈砚青的妻子，有异乡血统且出身贫寒；在商行社交圈中常遭轻视，被沈砚青视为事业与体面上的拖累"
+          }
+        ],
+        "paragraphs": [
+          {
+            "function": "交代婚姻与事业障碍",
+            "text": "沈砚青是上海裕通商行的华经理，已娶罗美珍。罗美珍有异乡血统，又因贫寒出身被商行社交圈以血统、品行和见识为由轻视，她的出现常使沈砚青的商务应酬受挫。",
+            "basis": [
+              "情节落实"
+            ],
+            "abc": [
+              "A2"
+            ],
+            "P": "579b",
+            "paragraph_id": "R5948-D01"
+          },
+          {
+            "function": "展现忠诚与抱负冲突",
+            "text": "沈砚青想忠于妻子、维持婚姻，却发现自己对体面职位和商行股份的抱负，正与罗美珍带来的社交障碍和家庭拖累相冲突，他必须在婚姻责任与前途之间选择。",
+            "basis": [
+              "情节落实"
+            ],
+            "abc": [
+              "B41"
+            ],
+            "P": "527",
+            "paragraph_id": "R5948-D02"
+          },
+          {
+            "function": "私取钱款并酿成败局",
+            "text": "罗美珍偷偷从沈砚青掌管的商行周转金中取钱供自己花用；沈砚青发现后为保婚姻与名声，伪造账目遮补，恰逢商行查账，亏空败露，他被撤职并背上债务，罗美珍也离他而去，灾难最终落在沈砚青身上。",
+            "basis": [
+              "情节落实",
+              "C4结局补写"
+            ],
+            "abc": [
+              "C4"
+            ],
+            "P": "593",
+            "paragraph_id": "R5948-D03"
+          }
+        ]
+      }
+    }
+  ],
+  "generation": {
+    "model": "deepseek-flash",
+    "response_id": "bc64d4eb-647b-4e32-a2c8-5ac2cab8e1f1",
+    "status": "completed",
+    "usage": {
+      "input_tokens": 2209,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 3407,
+      "output_tokens_details": {
+        "reasoning_tokens": 3018
+      },
+      "total_tokens": 5616
+    }
+  }
+}

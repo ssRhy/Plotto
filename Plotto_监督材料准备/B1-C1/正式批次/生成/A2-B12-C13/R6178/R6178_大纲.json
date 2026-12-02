@@ -1,0 +1,166 @@
+{
+  "chain": [
+    "770a",
+    "550",
+    "571"
+  ],
+  "records": [
+    {
+      "row_number": 6178,
+      "B": 12,
+      "C": [
+        13
+      ],
+      "stages": [
+        {
+          "P": "770a",
+          "source": 8540,
+          "ref": "770a",
+          "ref_group": "770a",
+          "ref_line": 6503,
+          "en": "A is heavily in debt · A, in order to secure money to pay off his pressing obligations, leaves home to take a position at a distance; and he leaves suddenly and mysteriously without telling his creditors he is going",
+          "zh": "A 负债累累 · 为了挣钱偿还急债，A 离家到远处任职。他突然不声不响地走了，没告诉债主自己要离开。",
+          "reviewed": true
+        },
+        {
+          "P": "550",
+          "source": 6503,
+          "en": "A, married to B, after a long, mysterious absence returns to find B married to A-3",
+          "zh": "A 和 B 已婚。A 神秘失踪了很久，回来时发现 B 已经嫁给 A-3。",
+          "reviewed": true
+        },
+        {
+          "P": "571",
+          "source": 6736,
+          "ref": "571",
+          "ref_group": "571",
+          "ref_line": 6505,
+          "en": "A, mysteriously missing, returns to his home and his wife, B, in a dazed condition, unable to give any explanations",
+          "zh": "神秘失踪的 A 回到了妻子 B 身边。A 神志恍惚，无法解释发生了什么。",
+          "reviewed": true
+        }
+      ],
+      "outline": {
+        "title": "失踪者的归来",
+        "target_C": 13,
+        "adaptation_constraints": [
+          "在前置或核心情节交代原书证据中的已婚人物、其配偶及婚姻状态。原书证据：A, married",
+          "写清谁违背了什么感情承诺、这一事实如何被发现或造成厄运。",
+          "结尾写清已经知道了什么，以及哪一件关键事实到最后仍无法证实或解释。",
+          "采用原书选段和换角关系；如需补足前因后果，以简短、明确的事件承接，注明依据。"
+        ],
+        "masterplot": {
+          "A": {
+            "clause": 2,
+            "label": "已婚的人",
+            "summary": "周怀远经商失败欠下大笔急债，为了筹钱还债，他匆匆离家去外省谋职。临走时他谁也没告诉，债主们全都不知他的去向，只有妻子苏文惠以为他不久就会回来。"
+          },
+          "B": {
+            "clause": 12,
+            "label": "因感情中的不忠而陷入厄运",
+            "summary": "周怀远经商失败欠下大笔急债，为了筹钱还债，他匆匆离家去外省谋职。临走时他谁也没告诉，债主们全都不知他的去向，只有妻子苏文惠以为他不久就会回来。\n\n周怀远一去几年音信全无，苏文惠以为他早已不在人世，便改嫁给了钱世昌。周怀远忽然归来，发现妻子已经成了别人的妻子，三人当面对质。苏文惠改嫁一事成了周怀远厄运的源头，而钱世昌明知苏文惠有丈夫仍娶了她。\n\n周怀远回到苏文惠身边时神志恍惚，问他这些年去了哪里、经历了什么，他一句也答不上来。苏文惠和钱世昌只能确定他确实失踪多年又突然回来，至于他失踪期间发生了什么，到最后也没人能说清。周怀远就这样在恍惚中留在家里，日子再也回不到从前。",
+            "stages": [
+              {
+                "P": "770a",
+                "role": "前置情节"
+              },
+              {
+                "P": "550",
+                "role": "核心情节"
+              },
+              {
+                "P": "571",
+                "role": "后续情节"
+              }
+            ]
+          },
+          "C": {
+            "clause": 13,
+            "label": "最终面对无法解释的谜团",
+            "summary": "周怀远回到苏文惠身边时神志恍惚，问他这些年去了哪里、经历了什么，他一句也答不上来。苏文惠和钱世昌只能确定他确实失踪多年又突然回来，至于他失踪期间发生了什么，到最后也没人能说清。周怀远就这样在恍惚中留在家里，日子再也回不到从前。"
+          }
+        },
+        "characters": [
+          {
+            "symbols": [
+              "A"
+            ],
+            "name": "周怀远",
+            "role": "主人公，商人，因负债离家远走，后神秘归来，是苏文惠的丈夫"
+          },
+          {
+            "symbols": [
+              "B"
+            ],
+            "name": "苏文惠",
+            "role": "周怀远的妻子，在丈夫失踪后改嫁给钱世昌"
+          },
+          {
+            "symbols": [
+              "A-3"
+            ],
+            "name": "钱世昌",
+            "role": "周怀远离家后娶了苏文惠的人，周怀远归来时苏文惠的现任丈夫"
+          }
+        ],
+        "paragraphs": [
+          {
+            "function": "交代主人公身份与离家动机",
+            "text": "周怀远经商失败欠下大笔急债，为了筹钱还债，他匆匆离家去外省谋职。临走时他谁也没告诉，债主们全都不知他的去向，只有妻子苏文惠以为他不久就会回来。",
+            "basis": [
+              "情节落实",
+              "衔接补写"
+            ],
+            "abc": [
+              "A2"
+            ],
+            "P": "770a",
+            "paragraph_id": "R6178-D01"
+          },
+          {
+            "function": "揭示主冲突与婚姻变故",
+            "text": "周怀远一去几年音信全无，苏文惠以为他早已不在人世，便改嫁给了钱世昌。周怀远忽然归来，发现妻子已经成了别人的妻子，三人当面对质。苏文惠改嫁一事成了周怀远厄运的源头，而钱世昌明知苏文惠有丈夫仍娶了她。",
+            "basis": [
+              "情节落实",
+              "衔接补写"
+            ],
+            "abc": [
+              "B12"
+            ],
+            "P": "550",
+            "paragraph_id": "R6178-D02"
+          },
+          {
+            "function": "留下无法解释的谜团",
+            "text": "周怀远回到苏文惠身边时神志恍惚，问他这些年去了哪里、经历了什么，他一句也答不上来。苏文惠和钱世昌只能确定他确实失踪多年又突然回来，至于他失踪期间发生了什么，到最后也没人能说清。周怀远就这样在恍惚中留在家里，日子再也回不到从前。",
+            "basis": [
+              "情节落实",
+              "C13结局补写"
+            ],
+            "abc": [
+              "C13"
+            ],
+            "P": "571",
+            "paragraph_id": "R6178-D03"
+          }
+        ]
+      }
+    }
+  ],
+  "generation": {
+    "model": "deepseek-flash",
+    "response_id": "05f65d7e-285e-4c34-954e-d80d6775b677",
+    "status": "completed",
+    "usage": {
+      "input_tokens": 2208,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 490,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 2698
+    }
+  }
+}

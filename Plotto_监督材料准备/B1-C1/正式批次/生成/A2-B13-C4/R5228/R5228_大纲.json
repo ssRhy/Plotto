@@ -1,0 +1,163 @@
+{
+  "chain": [
+    "687",
+    "458b",
+    "436"
+  ],
+  "records": [
+    {
+      "row_number": 5228,
+      "B": 13,
+      "C": [
+        4
+      ],
+      "stages": [
+        {
+          "P": "687",
+          "source": 7807,
+          "ref": "687 add B",
+          "ref_group": "687 add B",
+          "ref_line": 5627,
+          "operations": [
+            {
+              "type": "add",
+              "value": "B"
+            }
+          ],
+          "en": "A finds himself the only white man in a tribe of half-savage natives · A, finding himself the only white man in a tribe of half-savage natives, is compelled to struggle against their primitive superstitions",
+          "zh": "A 发现自己是当地部落中唯一的白人，原文将该部落贬称为「半开化」 · A 发现自己是当地部落中唯一的白人，不得不与那里流行的迷信抗争。原文将该部落贬称为「半开化」",
+          "reviewed": true
+        },
+        {
+          "P": "458b",
+          "source": 5627,
+          "en": "A and B, married, find themselves cast away among a strange, half-barbarian people · A, finding the beauty of his wife, B, a source of danger to himself, seeks to avoid the danger by a stratagem",
+          "zh": "A 和 B 结婚后，发现自己被抛弃在一个陌生的半野蛮民族中 · A 发现妻子 B 的美丽对自己构成了危险，他想用计谋避开危险。",
+          "reviewed": true
+        },
+        {
+          "P": "436",
+          "source": 5421,
+          "ref": "436",
+          "ref_group": "436",
+          "ref_line": 5631,
+          "en": "A, husband of B, a very beautiful woman, persuades B to pretend that she is his sister · A fears that he will be killed by some admirer of his wife, B, so that the admirer may marry B",
+          "zh": "B 十分美丽，她的丈夫 A 劝她假装是自己的妹妹 · A 害怕妻子 B 的某个爱慕者会为了与 B 结婚而杀死他。",
+          "reviewed": true
+        }
+      ],
+      "outline": {
+        "title": "妹妹之名",
+        "target_C": 4,
+        "adaptation_constraints": [
+          "在前置或核心情节交代原书证据中的已婚人物、其配偶及婚姻状态。原书证据：A, finding the beauty of his wife",
+          "写清谁在用什么计谋摆脱哪种厄运，并交代计谋如何改变局势。",
+          "结尾写清源于该行动的灾难怎样实际发生，以及它落在谁身上。",
+          "采用原书选段和换角关系；如需补足前因后果，以简短、明确的事件承接，注明依据。"
+        ],
+        "masterplot": {
+          "A": {
+            "clause": 2,
+            "label": "已婚的人",
+            "summary": "白人测绘员艾礼带新婚妻子苏珊随队进入滇西山区，疫病与山洪之后队伍只剩他一人，夫妻被扎龙寨收留，他成了寨中唯一的外人。寨人把他视作冲撞祖灵的「白鬼」，限他在秋祭前自证清白，他只得处处依着寨中禁忌行事。"
+          },
+          "B": {
+            "clause": 13,
+            "label": "试图用计谋摆脱厄运",
+            "summary": "白人测绘员艾礼带新婚妻子苏珊随队进入滇西山区，疫病与山洪之后队伍只剩他一人，夫妻被扎龙寨收留，他成了寨中唯一的外人。寨人把他视作冲撞祖灵的「白鬼」，限他在秋祭前自证清白，他只得处处依着寨中禁忌行事。\n\n苏珊在寨中汲水、织布，引来许多打量；头人之子岩罕几次以「外来男人的女人该归寨中勇士」相试探。艾礼由此认定，自己的丈夫身份就是招祸的根由，便让苏珊对外只称是他的妹妹，想借兄妹名分断绝旁人夺妻的念头；他原以为这样一来，岩罕只能按寨中待客之礼相待。\n\n苏珊以「妹妹」身份示人后，岩罕立刻按寨规向「兄长」艾礼下聘求娶，艾礼既不能承认自己是丈夫，也没有拒绝「嫁妹」的理由。秋祭夜里，岩罕以「外人欺瞒祖灵」为名灌他毒酒，将他抛入山谷；苏珊被强行接入头人的竹楼，再无人替她说话。",
+            "stages": [
+              {
+                "P": "687",
+                "role": "前置情节"
+              },
+              {
+                "P": "458b",
+                "role": "核心情节"
+              },
+              {
+                "P": "436",
+                "role": "后续情节"
+              }
+            ]
+          },
+          "C": {
+            "clause": 4,
+            "label": "采取使自己或相关人物走向灾难的行动",
+            "summary": "苏珊以「妹妹」身份示人后，岩罕立刻按寨规向「兄长」艾礼下聘求娶，艾礼既不能承认自己是丈夫，也没有拒绝「嫁妹」的理由。秋祭夜里，岩罕以「外人欺瞒祖灵」为名灌他毒酒，将他抛入山谷；苏珊被强行接入头人的竹楼，再无人替她说话。"
+          }
+        },
+        "characters": [
+          {
+            "symbols": [
+              "A"
+            ],
+            "name": "艾礼",
+            "role": "白人测绘员，新婚的丈夫；因队伍覆没流落扎龙寨，成为寨中唯一的外人"
+          },
+          {
+            "symbols": [
+              "B"
+            ],
+            "name": "苏珊",
+            "role": "艾礼的妻子，容貌出众，被丈夫安排对外假称是他的妹妹"
+          }
+        ],
+        "paragraphs": [
+          {
+            "function": "交代身份与初始处境",
+            "text": "白人测绘员艾礼带新婚妻子苏珊随队进入滇西山区，疫病与山洪之后队伍只剩他一人，夫妻被扎龙寨收留，他成了寨中唯一的外人。寨人把他视作冲撞祖灵的「白鬼」，限他在秋祭前自证清白，他只得处处依着寨中禁忌行事。",
+            "basis": [
+              "情节落实"
+            ],
+            "abc": [
+              "A2"
+            ],
+            "P": "687",
+            "paragraph_id": "R5228-D01"
+          },
+          {
+            "function": "察觉危险并定下计谋",
+            "text": "苏珊在寨中汲水、织布，引来许多打量；头人之子岩罕几次以「外来男人的女人该归寨中勇士」相试探。艾礼由此认定，自己的丈夫身份就是招祸的根由，便让苏珊对外只称是他的妹妹，想借兄妹名分断绝旁人夺妻的念头；他原以为这样一来，岩罕只能按寨中待客之礼相待。",
+            "basis": [
+              "情节落实"
+            ],
+            "abc": [
+              "B13"
+            ],
+            "P": "458b",
+            "paragraph_id": "R5228-D02"
+          },
+          {
+            "function": "计谋反噬、灾难落实",
+            "text": "苏珊以「妹妹」身份示人后，岩罕立刻按寨规向「兄长」艾礼下聘求娶，艾礼既不能承认自己是丈夫，也没有拒绝「嫁妹」的理由。秋祭夜里，岩罕以「外人欺瞒祖灵」为名灌他毒酒，将他抛入山谷；苏珊被强行接入头人的竹楼，再无人替她说话。",
+            "basis": [
+              "情节落实",
+              "C4结局补写"
+            ],
+            "abc": [
+              "C4"
+            ],
+            "P": "436",
+            "paragraph_id": "R5228-D03"
+          }
+        ]
+      }
+    }
+  ],
+  "generation": {
+    "model": "deepseek-flash",
+    "response_id": "3763164c-7fb2-4d69-b49a-a3ddda296d3e",
+    "status": "completed",
+    "usage": {
+      "input_tokens": 2319,
+      "input_tokens_details": {
+        "cached_tokens": 384
+      },
+      "output_tokens": 1893,
+      "output_tokens_details": {
+        "reasoning_tokens": 1366
+      },
+      "total_tokens": 4212
+    }
+  }
+}

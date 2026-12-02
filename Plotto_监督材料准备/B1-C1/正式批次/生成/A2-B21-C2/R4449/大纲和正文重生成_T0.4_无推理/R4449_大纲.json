@@ -1,0 +1,165 @@
+{
+  "chain": [
+    "539a",
+    "386",
+    "391"
+  ],
+  "records": [
+    {
+      "row_number": 4449,
+      "B": 21,
+      "C": [
+        1,
+        2
+      ],
+      "stages": [
+        {
+          "P": "539a",
+          "source": 6394,
+          "ref": "539a",
+          "ref_group": "539a",
+          "ref_line": 4963,
+          "en": "A, husband of B, is the victim of egotistical self-deception and thinks himself a great man · A believes that he is prevented from becoming famous by the jealousy of his wife, B",
+          "zh": "B 的丈夫 A 自负而自欺，认为自己是个了不起的人 · A 认为自己未能成名，是因为妻子 B 的嫉妒。",
+          "reviewed": true
+        },
+        {
+          "P": "386",
+          "source": 4963,
+          "en": "A leaves his devoted, loving wife, B, to take up with B-3, a woman who flatters his vanity · B-3 is wealthy, but shallow; and A, in following her advice, fails miserably in all his undertakings",
+          "zh": "A 离开忠诚而深爱他的妻子 B，转而与迎合他虚荣心的 B-3 交往 · B-3 虽然富有，却很浅薄。A 听从她的建议，结果事事惨败。",
+          "reviewed": true
+        },
+        {
+          "P": "391",
+          "source": 5014,
+          "ref": "391",
+          "ref_group": "391",
+          "ref_line": 4967,
+          "en": "A, through mistaken judgment, becomes estranged from his loving wife, B · A has a foolish escapade with B-3, whereby his eyes are opened to his error and folly · A, enlightened and transformed by the revelation of his error, returns humbly to his wife, B",
+          "zh": "A 因判断错误而与深爱他的妻子 B 疏远 · A 与 B-3 做了一桩荒唐事，由此看清了自己的错误和愚蠢 · A 恍然醒悟，因认清自己的错误而发生改变，谦恭地回到妻子 B 身边。",
+          "reviewed": true
+        }
+      ],
+      "outline": {
+        "title": "虚荣的代价",
+        "target_C": 2,
+        "adaptation_constraints": [
+          "在前置或核心情节交代原书证据中的已婚人物、其配偶及婚姻状态。原书证据：A, husband of",
+          "写清谁基于什么线索误判了什么，及这个判断怎样推动了造成厄运的行动。",
+          "结尾写清严重纠葛怎样实际化解，及当事人最后得到的结果。",
+          "采用原书选段和换角关系；如需补足前因后果，以简短、明确的事件承接，注明依据。"
+        ],
+        "masterplot": {
+          "A": {
+            "clause": 2,
+            "label": "已婚的人",
+            "summary": "已婚的陈志远自负而自欺，坚信自己是个了不起的人，却始终未能成名；他把这一切归咎于妻子林淑贞的嫉妒，认为是她阻碍了自己的前程。"
+          },
+          "B": {
+            "clause": 21,
+            "label": "因判断错误而陷入厄运",
+            "summary": "已婚的陈志远自负而自欺，坚信自己是个了不起的人，却始终未能成名；他把这一切归咎于妻子林淑贞的嫉妒，认为是她阻碍了自己的前程。\n\n陈志远离开忠诚深爱他的妻子林淑贞，转而与迎合他虚荣心的富有女子苏曼丽交往；苏曼丽虽有钱却浅薄，陈志远听从她的建议，结果事事惨败。\n\n陈志远因判断错误与妻子疏远，又与苏曼丽做了一桩荒唐事，由此看清自己的错误和愚蠢；他恍然醒悟、谦恭地回到林淑贞身边，夫妻重归于好。",
+            "stages": [
+              {
+                "P": "539a",
+                "role": "前置情节"
+              },
+              {
+                "P": "386",
+                "role": "核心情节"
+              },
+              {
+                "P": "391",
+                "role": "后续情节"
+              }
+            ]
+          },
+          "C": {
+            "clause": 2,
+            "label": "从一场严重纠葛中取得圆满结果",
+            "summary": "陈志远因判断错误与妻子疏远，又与苏曼丽做了一桩荒唐事，由此看清自己的错误和愚蠢；他恍然醒悟、谦恭地回到林淑贞身边，夫妻重归于好。"
+          }
+        },
+        "characters": [
+          {
+            "symbols": [
+              "A"
+            ],
+            "name": "陈志远",
+            "role": "主人公，B的丈夫，自负而自欺的已婚男子"
+          },
+          {
+            "symbols": [
+              "B"
+            ],
+            "name": "林淑贞",
+            "role": "A忠诚而深爱的妻子"
+          },
+          {
+            "symbols": [
+              "B-3"
+            ],
+            "name": "苏曼丽",
+            "role": "富有而浅薄的女子，迎合A的虚荣心"
+          }
+        ],
+        "paragraphs": [
+          {
+            "function": "交代主人公处境与误判根源",
+            "text": "已婚的陈志远自负而自欺，坚信自己是个了不起的人，却始终未能成名；他把这一切归咎于妻子林淑贞的嫉妒，认为是她阻碍了自己的前程。",
+            "basis": [
+              "情节落实"
+            ],
+            "abc": [
+              "A2"
+            ],
+            "P": "539a",
+            "paragraph_id": "R4449-D01"
+          },
+          {
+            "function": "核心冲突爆发：离弃贤妻、误信浅薄之人",
+            "text": "陈志远离开忠诚深爱他的妻子林淑贞，转而与迎合他虚荣心的富有女子苏曼丽交往；苏曼丽虽有钱却浅薄，陈志远听从她的建议，结果事事惨败。",
+            "basis": [
+              "情节落实"
+            ],
+            "abc": [
+              "B21"
+            ],
+            "P": "386",
+            "paragraph_id": "R4449-D02"
+          },
+          {
+            "function": "醒悟与回归，纠葛圆满化解",
+            "text": "陈志远因判断错误与妻子疏远，又与苏曼丽做了一桩荒唐事，由此看清自己的错误和愚蠢；他恍然醒悟、谦恭地回到林淑贞身边，夫妻重归于好。",
+            "basis": [
+              "情节落实",
+              "C2结局补写"
+            ],
+            "abc": [
+              "C2"
+            ],
+            "P": "391",
+            "paragraph_id": "R4449-D03"
+          }
+        ]
+      }
+    }
+  ],
+  "generation": {
+    "model": "deepseek-flash",
+    "response_id": "dbbec0e0-2e8d-49af-a052-f460f0c5f827",
+    "status": "completed",
+    "usage": {
+      "input_tokens": 2322,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 395,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 2717
+    }
+  }
+}

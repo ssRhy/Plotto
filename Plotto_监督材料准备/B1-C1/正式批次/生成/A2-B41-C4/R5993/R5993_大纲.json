@@ -1,0 +1,173 @@
+{
+  "chain": [
+    "574b",
+    "531",
+    "557b"
+  ],
+  "records": [
+    {
+      "row_number": 5993,
+      "B": 41,
+      "C": [
+        4,
+        6
+      ],
+      "stages": [
+        {
+          "P": "574b",
+          "source": 6769,
+          "ref": "574b",
+          "ref_group": "574b",
+          "ref_line": 6309,
+          "en": "A, husband of B, is in dire financial straits · A, and his wife, B, are compelled to live with A’s mother, M-A, and avail themselves of her slender resources",
+          "zh": "B 的丈夫 A 陷入了严重的经济困境 · A 和妻子 B 不得不住到 A 的母亲 M-A 家里，靠她那点微薄的钱财过活。",
+          "reviewed": true
+        },
+        {
+          "P": "531",
+          "source": 6309,
+          "en": "B, wife of A, is compelled to live with A’s mother, M-A · B finds the conditions of her married life with A unpleasant",
+          "zh": "B， A 的妻子，被迫与 A 的母亲 M-A 住在一起 · B 发现她与 A 的婚姻生活条件不愉快。",
+          "reviewed": true
+        },
+        {
+          "P": "557b",
+          "source": 6569,
+          "ref": "557b",
+          "ref_group": "557b",
+          "ref_line": 6312,
+          "en": "B, wife of A, elopes with A’s friend, A-2 · B, wife of A, and A-2 with whom B is eloping, meet death in an automobile accident",
+          "zh": "A 的妻子 B 和 A 的朋友 A-2 私奔 · B 与正在同她私奔的 A-2 双双死于一场汽车事故。",
+          "reviewed": true
+        }
+      ],
+      "outline": {
+        "title": "老屋春秋",
+        "target_C": 4,
+        "adaptation_constraints": [
+          "在前置或核心情节交代原书证据中的已婚人物、其配偶及婚姻状态。原书证据：A, husband of",
+          "写清谁负有什么义务，又有什么意愿或急迫需要，以及二者如何迫使其采取行动。",
+          "结尾写清源于该行动的灾难怎样实际发生，以及它落在谁身上。",
+          "采用原书选段和换角关系；如需补足前因后果，以简短、明确的事件承接，注明依据。"
+        ],
+        "masterplot": {
+          "A": {
+            "clause": 2,
+            "label": "已婚的人",
+            "summary": "陈志远做生意赔了本，债主接连上门，他无力独撑家计，只好带着妻子林淑华搬进母亲周桂英的老屋，靠老人那点微薄退休金过活。"
+          },
+          "B": {
+            "clause": 41,
+            "label": "发现所负义务与抱负、意愿或现实需要冲突",
+            "summary": "陈志远做生意赔了本，债主接连上门，他无力独撑家计，只好带着妻子林淑华搬进母亲周桂英的老屋，靠老人那点微薄退休金过活。\n\n林淑华困在婆婆的老屋里，处处受管束，丈夫又整日为债务奔走，她越来越觉得这段婚姻生活难堪；陈志远的朋友高文彬常来走动，对她体贴殷勤，她心里渐渐生出离开的念头。\n\n林淑华与高文彬约好私奔，趁陈志远外出讨债的夜里收拾细软随他上了车；车行至郊外山路时失控翻落，两人当场身亡，陈志远次日清晨等来的只有警局认尸的通知。",
+            "stages": [
+              {
+                "P": "574b",
+                "role": "前置情节"
+              },
+              {
+                "P": "531",
+                "role": "核心情节"
+              },
+              {
+                "P": "557b",
+                "role": "后续情节"
+              }
+            ]
+          },
+          "C": {
+            "clause": 4,
+            "label": "采取使自己或相关人物走向灾难的行动",
+            "summary": "林淑华与高文彬约好私奔，趁陈志远外出讨债的夜里收拾细软随他上了车；车行至郊外山路时失控翻落，两人当场身亡，陈志远次日清晨等来的只有警局认尸的通知。"
+          }
+        },
+        "characters": [
+          {
+            "symbols": [
+              "A"
+            ],
+            "name": "陈志远",
+            "role": "林淑华的丈夫，生意失败、负债累累的中年男人"
+          },
+          {
+            "symbols": [
+              "B"
+            ],
+            "name": "林淑华",
+            "role": "陈志远的妻子，与婆婆同住，渐生去意"
+          },
+          {
+            "symbols": [
+              "M-A"
+            ],
+            "name": "周桂英",
+            "role": "陈志远的母亲，靠微薄退休金度日的老妇人"
+          },
+          {
+            "symbols": [
+              "A-2"
+            ],
+            "name": "高文彬",
+            "role": "陈志远的朋友，常出入陈家，后与林淑华私奔"
+          }
+        ],
+        "paragraphs": [
+          {
+            "function": "交代困境与已婚处境",
+            "text": "陈志远做生意赔了本，债主接连上门，他无力独撑家计，只好带着妻子林淑华搬进母亲周桂英的老屋，靠老人那点微薄退休金过活。",
+            "basis": [
+              "情节落实"
+            ],
+            "abc": [
+              "A2"
+            ],
+            "P": "574b",
+            "paragraph_id": "R5993-D01"
+          },
+          {
+            "function": "义务与意愿的冲突显现",
+            "text": "林淑华困在婆婆的老屋里，处处受管束，丈夫又整日为债务奔走，她越来越觉得这段婚姻生活难堪；陈志远的朋友高文彬常来走动，对她体贴殷勤，她心里渐渐生出离开的念头。",
+            "basis": [
+              "情节落实",
+              "衔接补写"
+            ],
+            "abc": [
+              "B41"
+            ],
+            "P": "531",
+            "paragraph_id": "R5993-D02"
+          },
+          {
+            "function": "私奔与灾难降临",
+            "text": "林淑华与高文彬约好私奔，趁陈志远外出讨债的夜里收拾细软随他上了车；车行至郊外山路时失控翻落，两人当场身亡，陈志远次日清晨等来的只有警局认尸的通知。",
+            "basis": [
+              "情节落实",
+              "C4结局补写"
+            ],
+            "abc": [
+              "C4"
+            ],
+            "P": "557b",
+            "paragraph_id": "R5993-D03"
+          }
+        ]
+      }
+    }
+  ],
+  "generation": {
+    "model": "deepseek-flash",
+    "response_id": "80932de9-b271-4e22-a4df-cfed807c3f74",
+    "status": "completed",
+    "usage": {
+      "input_tokens": 2326,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 819,
+      "output_tokens_details": {
+        "reasoning_tokens": 359
+      },
+      "total_tokens": 3145
+    }
+  }
+}

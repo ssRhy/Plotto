@@ -1,0 +1,158 @@
+{
+  "chain": [
+    "383",
+    "761b",
+    "385a"
+  ],
+  "records": [
+    {
+      "row_number": 8720,
+      "B": 21,
+      "C": [
+        1
+      ],
+      "stages": [
+        {
+          "P": "383",
+          "source": 4935,
+          "ref": "383",
+          "ref_group": "383",
+          "ref_line": 8467,
+          "en": "A’s wife, B, has a birthmark which mars her beauty · Influenced by the thought, A grows discontented, and his love begins to wane",
+          "zh": "A 的妻子 B 有胎记，有损美丽 · 这个念头使 A 越来越不满，爱意也开始消退。",
+          "reviewed": true
+        },
+        {
+          "P": "761b",
+          "source": 8467,
+          "en": "A removes a birthmark from the beautiful face of his wife, B, with chemicals · A, seeking to help B, falls into tragic error",
+          "zh": "A 用化学品去除了妻子 B 美丽脸上的胎记 · A 寻求帮助 B，却陷入了悲惨的错误。",
+          "reviewed": true
+        },
+        {
+          "P": "385a",
+          "source": 4949,
+          "ref": "385a",
+          "ref_group": "385a",
+          "ref_line": 8470,
+          "en": "A and his wife, B, have frequent and violent quarrels · B is mysteriously murdered and A, innocent, is suspected of the crime",
+          "zh": "A 与妻子 B 经常发生激烈争吵 · B 神秘遇害，清白的 A 却被怀疑是凶手。",
+          "reviewed": true
+        }
+      ],
+      "outline": {
+        "title": "去痕",
+        "target_C": 1,
+        "adaptation_constraints": [
+          "在前置或核心情节交代原书证据中的已婚人物、其配偶及婚姻状态。原书证据：A’s wife；A removes a birthmark from the beautiful face of his wife",
+          "写清谁基于什么线索误判了什么，及这个判断怎样推动了造成厄运的行动。",
+          "结尾写清因该行动而已经付出的具体、严重代价。",
+          "采用原书选段和换角关系；如需补足前因后果，以简短、明确的事件承接，注明依据。"
+        ],
+        "masterplot": {
+          "A": {
+            "clause": 2,
+            "label": "已婚的人",
+            "summary": "陈砚舟与苏婉宁成婚两年，妻子左颊一块青黑胎记有损容貌；他听多了邻里的闲话，越看越觉刺眼，言语间冷落渐生，夫妻情意一日淡似一日。"
+          },
+          "B": {
+            "clause": 21,
+            "label": "因判断错误而陷入厄运",
+            "summary": "陈砚舟与苏婉宁成婚两年，妻子左颊一块青黑胎记有损容貌；他听多了邻里的闲话，越看越觉刺眼，言语间冷落渐生，夫妻情意一日淡似一日。\n\n陈砚舟依据自己在药房小样瓶与兔皮上试过几次、并无溃烂的线索，误判自己配的除斑药水用在人脸也安全，便趁夜执意为妻子涂敷，想以此挽回她的笑颜与自己的体面；不料药性失控，反成祸端。\n\n药水烧灼使苏婉宁颊上留下更深的疤，夫妻从此频频激烈争吵；一日她被人发现死于寓所，清白的陈砚舟因毁容之争嫌疑最大而被拘押，药房查封、执照吊销，前程与名声尽毁。",
+            "stages": [
+              {
+                "P": "383",
+                "role": "前置情节"
+              },
+              {
+                "P": "761b",
+                "role": "核心情节"
+              },
+              {
+                "P": "385a",
+                "role": "后续情节"
+              }
+            ]
+          },
+          "C": {
+            "clause": 1,
+            "label": "在一项不幸的事业中付出惨重代价",
+            "summary": "药水烧灼使苏婉宁颊上留下更深的疤，夫妻从此频频激烈争吵；一日她被人发现死于寓所，清白的陈砚舟因毁容之争嫌疑最大而被拘押，药房查封、执照吊销，前程与名声尽毁。"
+          }
+        },
+        "characters": [
+          {
+            "symbols": [
+              "A"
+            ],
+            "name": "陈砚舟",
+            "role": "主人公，民国上海一间西药房的化验师，苏婉宁的丈夫，因嫌弃妻子容貌而生嫌隙"
+          },
+          {
+            "symbols": [
+              "B"
+            ],
+            "name": "苏婉宁",
+            "role": "陈砚舟的妻子，左颊有一块青色胎记，性情刚烈，与丈夫日渐失和"
+          }
+        ],
+        "paragraphs": [
+          {
+            "function": "交代婚姻状况与嫌隙起因",
+            "text": "陈砚舟与苏婉宁成婚两年，妻子左颊一块青黑胎记有损容貌；他听多了邻里的闲话，越看越觉刺眼，言语间冷落渐生，夫妻情意一日淡似一日。",
+            "basis": [
+              "情节落实"
+            ],
+            "abc": [
+              "A2"
+            ],
+            "P": "383",
+            "paragraph_id": "R8720-D01"
+          },
+          {
+            "function": "误判配方并付诸行动",
+            "text": "陈砚舟依据自己在药房小样瓶与兔皮上试过几次、并无溃烂的线索，误判自己配的除斑药水用在人脸也安全，便趁夜执意为妻子涂敷，想以此挽回她的笑颜与自己的体面；不料药性失控，反成祸端。",
+            "basis": [
+              "情节落实",
+              "衔接补写"
+            ],
+            "abc": [
+              "B21"
+            ],
+            "P": "761b",
+            "paragraph_id": "R8720-D02"
+          },
+          {
+            "function": "冲突激化与代价落定",
+            "text": "药水烧灼使苏婉宁颊上留下更深的疤，夫妻从此频频激烈争吵；一日她被人发现死于寓所，清白的陈砚舟因毁容之争嫌疑最大而被拘押，药房查封、执照吊销，前程与名声尽毁。",
+            "basis": [
+              "情节落实",
+              "C1代价补写"
+            ],
+            "abc": [
+              "C1"
+            ],
+            "P": "385a",
+            "paragraph_id": "R8720-D03"
+          }
+        ]
+      }
+    }
+  ],
+  "generation": {
+    "model": "deepseek-flash",
+    "response_id": "0f1f464b-5ce0-4128-9bf2-2cbae34cfa8f",
+    "status": "completed",
+    "usage": {
+      "input_tokens": 2219,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 1108,
+      "output_tokens_details": {
+        "reasoning_tokens": 639
+      },
+      "total_tokens": 3327
+    }
+  }
+}

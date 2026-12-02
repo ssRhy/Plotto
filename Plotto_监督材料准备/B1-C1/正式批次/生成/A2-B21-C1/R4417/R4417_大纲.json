@@ -1,0 +1,166 @@
+{
+  "chain": [
+    "148",
+    "383",
+    "386"
+  ],
+  "records": [
+    {
+      "row_number": 4417,
+      "B": 21,
+      "C": [
+        1
+      ],
+      "stages": [
+        {
+          "P": "148",
+          "source": 2682,
+          "ref": "148",
+          "ref_group": "148",
+          "ref_line": 4935,
+          "en": "A, because of his romantic surroundings, imagines himself in love with B",
+          "zh": "身处浪漫的环境，A 以为自己爱上了 B。",
+          "reviewed": true
+        },
+        {
+          "P": "383",
+          "source": 4935,
+          "en": "A’s wife, B, has a birthmark which mars her beauty · Influenced by the thought, A grows discontented, and his love begins to wane",
+          "zh": "A 的妻子 B 有胎记，有损美丽 · 这个念头使 A 越来越不满，爱意也开始消退。",
+          "reviewed": true
+        },
+        {
+          "P": "386",
+          "source": 4963,
+          "ref": "386",
+          "ref_group": "386",
+          "ref_line": 4938,
+          "en": "A leaves his devoted, loving wife, B, to take up with B-3, a woman who flatters his vanity · B-3 is wealthy, but shallow; and A, in following her advice, fails miserably in all his undertakings",
+          "zh": "A 离开忠诚而深爱他的妻子 B，转而与迎合他虚荣心的 B-3 交往 · B-3 虽然富有，却很浅薄。A 听从她的建议，结果事事惨败。",
+          "reviewed": true
+        }
+      ],
+      "outline": {
+        "title": "暗红胎记",
+        "target_C": 1,
+        "adaptation_constraints": [
+          "在前置或核心情节交代原书证据中的已婚人物、其配偶及婚姻状态。原书证据：A’s wife",
+          "写清谁基于什么线索误判了什么，及这个判断怎样推动了造成厄运的行动。",
+          "结尾写清因该行动而已经付出的具体、严重代价。",
+          "采用原书选段和换角关系；如需补足前因后果，以简短、明确的事件承接，注明依据。"
+        ],
+        "masterplot": {
+          "A": {
+            "clause": 2,
+            "label": "已婚的人",
+            "summary": "陈景和出差江南古镇，正值雨夜灯影、隔水评弹，他被这满目浪漫氛围所惑，自以为爱上了同游的苏婉宁，回城不久便与她成婚，成了有妇之夫。"
+          },
+          "B": {
+            "clause": 21,
+            "label": "因判断错误而陷入厄运",
+            "summary": "陈景和出差江南古镇，正值雨夜灯影、隔水评弹，他被这满目浪漫氛围所惑，自以为爱上了同游的苏婉宁，回城不久便与她成婚，成了有妇之夫。\n\n婚后陈景和常在灯下近看妻子，越发放不下她右颊那块暗红胎记，认定它“有损美丽”；这念头反复盘桓，他渐渐不满、挑剔，对苏婉宁的爱意一日日消退，全然不顾她依旧体贴操持、深爱着他。\n\n陈景和离开忠诚深爱他的苏婉宁，转而与富家女叶绮雯交往；叶绮雯出手阔绰却浅薄，只会顺着他的话奉承他。他听信她把全部身家投进她牵线的项目，又照她的话抵押了住房，结果项目暴雷，积蓄、房子和事务所股份尽数赔光，还背上一身追债，在业内名声扫地。",
+            "stages": [
+              {
+                "P": "148",
+                "role": "前置情节"
+              },
+              {
+                "P": "383",
+                "role": "核心情节"
+              },
+              {
+                "P": "386",
+                "role": "后续情节"
+              }
+            ]
+          },
+          "C": {
+            "clause": 1,
+            "label": "在一项不幸的事业中付出惨重代价",
+            "summary": "陈景和离开忠诚深爱他的苏婉宁，转而与富家女叶绮雯交往；叶绮雯出手阔绰却浅薄，只会顺着他的话奉承他。他听信她把全部身家投进她牵线的项目，又照她的话抵押了住房，结果项目暴雷，积蓄、房子和事务所股份尽数赔光，还背上一身追债，在业内名声扫地。"
+          }
+        },
+        "characters": [
+          {
+            "symbols": [
+              "A"
+            ],
+            "name": "陈景和",
+            "role": "已婚男子，建筑设计事务所合伙人，故事主人公"
+          },
+          {
+            "symbols": [
+              "B"
+            ],
+            "name": "苏婉宁",
+            "role": "陈景和的妻子，右颊有一块暗红胎记，忠诚体贴、深爱丈夫"
+          },
+          {
+            "symbols": [
+              "B-3"
+            ],
+            "name": "叶绮雯",
+            "role": "陈景和婚后结识的富家女，家资丰厚而性情浅薄，惯于奉承抬高他的虚荣心"
+          }
+        ],
+        "paragraphs": [
+          {
+            "function": "交代已婚处境与成婚缘由",
+            "text": "陈景和出差江南古镇，正值雨夜灯影、隔水评弹，他被这满目浪漫氛围所惑，自以为爱上了同游的苏婉宁，回城不久便与她成婚，成了有妇之夫。",
+            "basis": [
+              "情节落实",
+              "衔接补写"
+            ],
+            "abc": [
+              "A2"
+            ],
+            "P": "148",
+            "paragraph_id": "R4417-D01"
+          },
+          {
+            "function": "埋下嫌隙，写误判之始",
+            "text": "婚后陈景和常在灯下近看妻子，越发放不下她右颊那块暗红胎记，认定它“有损美丽”；这念头反复盘桓，他渐渐不满、挑剔，对苏婉宁的爱意一日日消退，全然不顾她依旧体贴操持、深爱着他。",
+            "basis": [
+              "情节落实",
+              "衔接补写"
+            ],
+            "abc": [
+              "B21"
+            ],
+            "P": "383",
+            "paragraph_id": "R4417-D02"
+          },
+          {
+            "function": "误判付诸行动并偿付代价",
+            "text": "陈景和离开忠诚深爱他的苏婉宁，转而与富家女叶绮雯交往；叶绮雯出手阔绰却浅薄，只会顺着他的话奉承他。他听信她把全部身家投进她牵线的项目，又照她的话抵押了住房，结果项目暴雷，积蓄、房子和事务所股份尽数赔光，还背上一身追债，在业内名声扫地。",
+            "basis": [
+              "情节落实",
+              "C1代价补写"
+            ],
+            "abc": [
+              "C1"
+            ],
+            "P": "386",
+            "paragraph_id": "R4417-D03"
+          }
+        ]
+      }
+    }
+  ],
+  "generation": {
+    "model": "deepseek-flash",
+    "response_id": "eb61c9e0-90ca-45f6-a0d3-f1f8b078397c",
+    "status": "completed",
+    "usage": {
+      "input_tokens": 2238,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 2159,
+      "output_tokens_details": {
+        "reasoning_tokens": 1694
+      },
+      "total_tokens": 4397
+    }
+  }
+}

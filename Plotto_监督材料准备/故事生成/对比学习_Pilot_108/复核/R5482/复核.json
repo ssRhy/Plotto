@@ -1,0 +1,248 @@
+{
+  "reviews": [
+    {
+      "id": "R5482_古代",
+      "checks": [
+        {
+          "name": "A",
+          "verdict": "pass",
+          "paragraph_id": "D01",
+          "quote": "娶她过门，用沈家的体面供养她一生，这笔亏欠便算悄悄补上了",
+          "reason": "主人公沈砚舟为已婚者，开场交代其骗取苏婉娘三千二百两后娶她以隐秘补偿，符合A2“A Married Person”及底稿382的补偿动机。"
+        },
+        {
+          "name": "B",
+          "verdict": "pass",
+          "paragraph_id": "D03",
+          "quote": "那便是柳含烟——盐商遗妾，手里攥着几处铺面和一笔厚奁，生得不算顶美，却最会说话",
+          "reason": "全篇主冲突为已婚的A移情B-3并因误信其言而偏离补偿责任，D03-D06逐步展开，符合B22“Following a wrong course through mistaken judgment”与原书核心条件。"
+        },
+        {
+          "name": "C",
+          "verdict": "pass",
+          "paragraph_id": "D08",
+          "quote": "他赔光了家业，也赔掉了那个真正待他好的人的心气",
+          "reason": "最终结果为事业惨败、家业赔光、失去B，归因于听从B-3建议与自身误判，符合C1“Pays a grim penalty in an unfortunate undertaking”。"
+        },
+        {
+          "name": "P:382",
+          "verdict": "pass",
+          "paragraph_id": "D01",
+          "quote": "三年前他假意合伙开绣坊，把这笔银子悄没声地转到了自己名下",
+          "reason": "关键行动为秘密骗取B财产后娶她以补偿而不认罪，主体、机制与后果均与382一致。"
+        },
+        {
+          "name": "P:486a",
+          "verdict": "pass",
+          "paragraph_id": "D04",
+          "quote": "此后沈砚舟往柳含烟处走得勤了",
+          "reason": "已婚的A与B-3发展私情，主体与行动符合486a。"
+        },
+        {
+          "name": "P:386",
+          "verdict": "pass",
+          "paragraph_id": "D05",
+          "quote": "柳含烟劝他：“绸缎利薄，不如改做生丝囤积，我娘家旧识在湖州有路子。”他信了",
+          "reason": "A离弃忠妻B、依B-3建议行事并接连失败，D05-D07完整呈现386的机制与后果。"
+        },
+        {
+          "name": "因果",
+          "verdict": "pass",
+          "paragraph_id": "D07",
+          "quote": "他捧着碗，忽然想起那三千二百两——当年他自以为娶她便是补偿，如今连她最后那点周转银子也赔了进去",
+          "reason": "骗取财产—娶妻补偿—移情—听信建议—事业失败—落魄回旧院，事件顺序与连接闭合，结局收束于补偿失败。"
+        },
+        {
+          "name": "题材",
+          "verdict": "pass",
+          "paragraph_id": "D01",
+          "quote": "沈砚舟坐在苏州阊门外自家绸缎庄的内堂里",
+          "reason": "古代背景设定明确，绸缎庄、绣坊、盐引、钱庄等背景元素实际参与情节推进。"
+        },
+        {
+          "name": "人物",
+          "verdict": "pass",
+          "paragraph_id": "D05",
+          "quote": "把婉娘独自撂在旧院",
+          "reason": "A沈砚舟、B苏婉娘、B3柳含烟身份与行动连贯，角色功能与底稿对应。"
+        },
+        {
+          "name": "标注",
+          "verdict": "pass",
+          "paragraph_id": "D01",
+          "quote": "娶她过门",
+          "reason": "A2引文承担已婚者语义，B22引文“何必再提什么认罪不认罪”承担误判/回避责任语义，人物指代正确。"
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "R5482_现代",
+      "checks": [
+        {
+          "name": "A",
+          "verdict": "pass",
+          "paragraph_id": "D01",
+          "quote": "他思来想去，决定求婚——结了婚，财产共有，她就不会追究了",
+          "reason": "主人公陈明远已婚，开场交代其挪用林婉如六十万后以结婚规避追究，符合A2及382补偿动机。"
+        },
+        {
+          "name": "B",
+          "verdict": "pass",
+          "paragraph_id": "D02",
+          "quote": "陈明远知道自己在往一条错路上走，可苏曼妮描绘的财富蓝图太诱人了，他停不下来",
+          "reason": "主冲突为已婚A误信B-3、偏离对B的补偿责任，符合B22与原书核心条件。"
+        },
+        {
+          "name": "C",
+          "verdict": "pass",
+          "paragraph_id": "D03",
+          "quote": "三个月后，项目方跑路，APP打不开，办公地点人去楼空",
+          "reason": "最终结果为投资被骗、积蓄归零、被B-3抛弃，归因于听从B-3建议，符合C1。"
+        },
+        {
+          "name": "P:382",
+          "verdict": "pass",
+          "paragraph_id": "D01",
+          "quote": "这是他第三次以“帮忙理财”的名义挪用林婉如的钱，累计已有六十万",
+          "reason": "秘密骗取B财产后娶她以补偿而不认罪，主体、机制与后果与382一致。"
+        },
+        {
+          "name": "P:486a",
+          "verdict": "pass",
+          "paragraph_id": "D02",
+          "quote": "年会之后，陈明远和苏曼妮的聊天记录越来越长",
+          "reason": "已婚A与B-3发展私情，符合486a。"
+        },
+        {
+          "name": "P:386",
+          "verdict": "pass",
+          "paragraph_id": "D03",
+          "quote": "陈明远把公司账上最后八十万流动资金全部投进苏曼妮推荐的新能源项目",
+          "reason": "A离弃忠妻B、依B-3建议投资并惨败，386的机制与后果完整。"
+        },
+        {
+          "name": "因果",
+          "verdict": "pass",
+          "paragraph_id": "D03",
+          "quote": "他回到公寓，发现苏曼妮已经搬走了，物业说他欠了两个月管理费",
+          "reason": "挪用—结婚—移情—离婚—听信投资—被骗—落魄，事件顺序与连接闭合。"
+        },
+        {
+          "name": "题材",
+          "verdict": "pass",
+          "paragraph_id": "D01",
+          "quote": "陈明远站在银行自助服务区的隔间里，手指在触屏上飞快地操作",
+          "reason": "现代背景明确，银行转账、新能源项目、非法集资等背景元素实际参与情节。"
+        },
+        {
+          "name": "人物",
+          "verdict": "pass",
+          "paragraph_id": "D03",
+          "quote": "林婉如轻声说：“我听说了。你爸妈那边，我先帮你瞒着。”",
+          "reason": "A陈明远、B林婉如、B-3苏曼妮身份与行动连贯，角色功能对应底稿。"
+        },
+        {
+          "name": "标注",
+          "verdict": "pass",
+          "paragraph_id": "D01",
+          "quote": "他思来想去，决定求婚——结了婚，财产共有，她就不会追究了。",
+          "reason": "A2引文承担已婚者语义，B22引文承担误判/回避责任语义，人物指代正确。"
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "R5482_科幻",
+      "checks": [
+        {
+          "name": "A",
+          "verdict": "pass",
+          "paragraph_id": "D01",
+          "quote": "他没有选择认罪，而是向林若晴提出结婚",
+          "reason": "主人公沈明远已婚，开场交代其伪造授权转移林若晴股份后以结婚逐步归还，符合A2及382补偿动机。"
+        },
+        {
+          "name": "B",
+          "verdict": "pass",
+          "paragraph_id": "D03",
+          "quote": "苏曼对他说：“你那个老婆只会让你还债，我能让你赚到十倍。”",
+          "reason": "主冲突为已婚A误信B-3、偏离对B的补偿责任并离婚，符合B22与原书核心条件。"
+        },
+        {
+          "name": "C",
+          "verdict": "pass",
+          "paragraph_id": "D04",
+          "quote": "他的积蓄归零，还背上了苏曼以他名义借的三百万债务",
+          "reason": "最终结果为积蓄归零、负债、被B-3利用抛弃，归因于听从B-3建议，符合C1。"
+        },
+        {
+          "name": "P:382",
+          "verdict": "pass",
+          "paragraph_id": "D01",
+          "quote": "他利用林若晴对他的信任，通过七份伪造的电子授权书，将她名下价值一千二百万的“若晴数据”股份秘密转移到了自己控制的离岸账户",
+          "reason": "秘密骗取B财产后娶她以补偿而不认罪，主体、机制与后果与382一致。"
+        },
+        {
+          "name": "P:486a",
+          "verdict": "pass",
+          "paragraph_id": "D03",
+          "quote": "沈明远和苏曼的关系在三个月内从合作变成了暧昧",
+          "reason": "已婚A与B-3发展私情，符合486a。"
+        },
+        {
+          "name": "P:386",
+          "verdict": "pass",
+          "paragraph_id": "D04",
+          "quote": "沈明远听从了她的建议，把全部积蓄和从苏曼那里借来的钱投入了大规模推广",
+          "reason": "A离弃忠妻B、依B-3建议行事并惨败，386的机制与后果完整。"
+        },
+        {
+          "name": "因果",
+          "verdict": "pass",
+          "paragraph_id": "D04",
+          "quote": "沈明远这才明白，苏曼从头到尾都在用他的项目给自己做信用背书",
+          "reason": "转移股份—结婚补偿—移情—离婚—听信投资—被骗—落魄，事件顺序与连接闭合。"
+        },
+        {
+          "name": "题材",
+          "verdict": "pass",
+          "paragraph_id": "D01",
+          "quote": "通过七份伪造的电子授权书，将她名下价值一千二百万的“若晴数据”股份秘密转移到了自己控制的离岸账户",
+          "reason": "科幻背景明确，电子授权、脑机接口、情绪计算等背景元素实际参与情节。"
+        },
+        {
+          "name": "人物",
+          "verdict": "pass",
+          "paragraph_id": "D05",
+          "quote": "陈律师又说：“她让我转告你，那笔钱她本来就没打算要回来，她同意结婚是因为她当时真的喜欢你。”",
+          "reason": "A沈明远、B林若晴、B-3苏曼身份与行动连贯，陈律师、赵总功能明确，角色对应底稿。"
+        },
+        {
+          "name": "标注",
+          "verdict": "pass",
+          "paragraph_id": "D01",
+          "quote": "沈明远面临刑事指控。他没有选择认罪，而是向林若晴提出结婚。",
+          "reason": "A2引文承担已婚者语义，B22引文承担误判/回避责任语义，人物指代正确。"
+        }
+      ],
+      "pass": true
+    }
+  ],
+  "latest_generation": {
+    "model": "deepseek-flash",
+    "response_id": "78ce84a1-4f44-43af-b303-be592590effa",
+    "status": "completed",
+    "usage": {
+      "input_tokens": 6164,
+      "input_tokens_details": {
+        "cached_tokens": 256
+      },
+      "output_tokens": 2111,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 8275
+    }
+  }
+}

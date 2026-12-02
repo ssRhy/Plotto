@@ -1,0 +1,4130 @@
+[
+  {
+    "key": "1f",
+    "id": 1,
+    "b": 50,
+    "line": 1147,
+    "text": "A is in love with B, who is devoted to scientific pursuits · A, who knows nothing of the sciences, pretends to be engaged in scientific research",
+    "context": {
+      "rank": "06d812faadacf5789541caea2d359c1c60895f8b92d3ecc34b605a5186a561e2",
+      "chain": [
+        "1060",
+        "1f",
+        "181c"
+      ],
+      "record": 95,
+      "b": 50,
+      "stages": [
+        {
+          "key": "1060",
+          "line": 11238,
+          "reference": "1060",
+          "group": "1060",
+          "text": "A, a young man of mediocre abilities, is happy in considering himself a very superior person · A attempts audacious enterprises, but his confidence has a way of leaving him “flat” before the enterprises are carried through to completion"
+        },
+        {
+          "key": "1f",
+          "line": 1147,
+          "reference": null,
+          "group": null,
+          "text": "A is in love with B, who is devoted to scientific pursuits · A, who knows nothing of the sciences, pretends to be engaged in scientific research"
+        },
+        {
+          "key": "181c",
+          "line": 3012,
+          "reference": "181a, b, c",
+          "group": "181a, b, c",
+          "text": "A and A-4 held prisoners in a strange lost city, escape with the help of B, a supposed goddess · A is in love with B; and B, rescuing A and A-4 from their captors, flees with them when they effect their escape"
+        }
+      ],
+      "replay": {
+        "before": {
+          "seed": 0,
+          "group": 1
+        },
+        "after": {
+          "seed": 2,
+          "group": 1
+        }
+      }
+    }
+  },
+  {
+    "key": "1g",
+    "id": 1,
+    "b": 50,
+    "line": 1152,
+    "text": "A falls in love with romantic B · A, in love with romantic B, pretends to be a hero",
+    "context": {
+      "rank": "102aa522eaf5eeb084e7a6570f76612ca2546ed2a05a933a3625173cf4317ca1",
+      "chain": [
+        "1150",
+        "1g",
+        "1227c"
+      ],
+      "record": 111,
+      "b": 50,
+      "stages": [
+        {
+          "key": "1150",
+          "line": 12038,
+          "reference": "1150",
+          "group": "1150",
+          "text": "A is a coward who seeks, by arrogant boasting, to convince everybody that he is a hero"
+        },
+        {
+          "key": "1g",
+          "line": 1152,
+          "reference": null,
+          "group": null,
+          "text": "A falls in love with romantic B · A, in love with romantic B, pretends to be a hero"
+        },
+        {
+          "key": "1227c",
+          "line": 12756,
+          "reference": "1227b, c",
+          "group": "1227b, c",
+          "text": "A hires a confederate, A-2. to abduct B · A hires A-2 to abduct B under pretense that she is to be held for ransom · A “rescues” B during a mock abduction"
+        }
+      ],
+      "replay": {
+        "before": {
+          "seed": 0,
+          "group": 2
+        },
+        "after": {
+          "seed": 1,
+          "group": 2
+        }
+      }
+    }
+  },
+  {
+    "key": "10a",
+    "id": 10,
+    "b": 50,
+    "line": 1315,
+    "text": "B is a criminal, and A is the detective who has arrested her · B, a criminal arrested by A, a detective, brings her charms to bear upon A in the hope of effecting her escape",
+    "context": {
+      "rank": "64fe9dfe2c897c20bff446b0f302b49abc6027a0bb5f6aa22c3340e39a0f99e4",
+      "chain": [
+        "665",
+        "10a",
+        "3b"
+      ],
+      "record": 269,
+      "b": 50,
+      "stages": [
+        {
+          "key": "665",
+          "line": 7600,
+          "reference": "665",
+          "group": "665",
+          "text": "B is leading an exemplary life and trying honestly to live down an unfortunate past · B, a reformed transgressor, going about doing good, has her transgression revealed by A-3, who knew her in the old days"
+        },
+        {
+          "key": "10a",
+          "line": 1315,
+          "reference": null,
+          "group": null,
+          "text": "B is a criminal, and A is the detective who has arrested her · B, a criminal arrested by A, a detective, brings her charms to bear upon A in the hope of effecting her escape"
+        },
+        {
+          "key": "3b",
+          "line": 1220,
+          "reference": "3b",
+          "group": "3b",
+          "text": "A, a detective, falls in love with B, the criminal he has arrested and is returning to the scene of her crime for trial and punishment"
+        }
+      ],
+      "replay": {
+        "before": {
+          "seed": 0,
+          "group": 0
+        },
+        "after": {
+          "seed": 0,
+          "group": 0
+        }
+      }
+    }
+  },
+  {
+    "key": "14b",
+    "id": 14,
+    "b": 15,
+    "line": 1390,
+    "text": "B finds herself in a great city, penniless and the victim of evil intrigue · B, helpless and in misfortune, meets a stranger, A, and they fall in love",
+    "context": {
+      "rank": "6575a584b13e7062f828e06e8f19d2108963383ee836e23b1612fcceb582c784",
+      "chain": [
+        "647",
+        "14b",
+        "24a"
+      ],
+      "record": 341,
+      "b": 15,
+      "stages": [
+        {
+          "key": "647",
+          "line": 7435,
+          "reference": "647",
+          "group": "647",
+          "text": "B, a respectable working girl, seeking employment, follows the advice of a supposed friend, A-5, and finds herself in an immoral dance hall where she is compelled to dance with patrons and serve drinks"
+        },
+        {
+          "key": "14b",
+          "line": 1390,
+          "reference": null,
+          "group": null,
+          "text": "B finds herself in a great city, penniless and the victim of evil intrigue · B, helpless and in misfortune, meets a stranger, A, and they fall in love"
+        },
+        {
+          "key": "24a",
+          "line": 1532,
+          "reference": "24a, d",
+          "group": "24a, d",
+          "text": "A loses his heart to B, a woman he does not know, and wishes to marry her"
+        }
+      ],
+      "replay": {
+        "before": {
+          "seed": 0,
+          "group": 1
+        },
+        "after": {
+          "seed": 0,
+          "group": 0
+        }
+      }
+    }
+  },
+  {
+    "key": "14c",
+    "id": 14,
+    "b": 15,
+    "line": 1395,
+    "text": "B, an attractive young widow, meets A, an equally attractive young widower · B, a widow, and A, a widower, meet in a cemetery where each comes with flowers for her and his lost spouse—and they fall in love",
+    "context": {
+      "rank": "1462ac5a9dab2b1aefc8b7d5fda9fd51799a8e3c1df7b8242dccdab8c37722e9",
+      "chain": [
+        "577",
+        "14c",
+        "40a"
+      ],
+      "record": 347,
+      "b": 15,
+      "stages": [
+        {
+          "key": "577",
+          "line": 6794,
+          "reference": "577 ch B to B-8",
+          "group": "577 ch B to B-8",
+          "text": "A suffers remorse and overwhelming sorrow—remorse for broken vows, and sorrow because of the death of his dearly beloved wife, B-8 · A, goaded by sorrow for the death of his wife, B-8, goes into seclusion"
+        },
+        {
+          "key": "14c",
+          "line": 1395,
+          "reference": null,
+          "group": null,
+          "text": "B, an attractive young widow, meets A, an equally attractive young widower · B, a widow, and A, a widower, meet in a cemetery where each comes with flowers for her and his lost spouse—and they fall in love"
+        },
+        {
+          "key": "40a",
+          "line": 1676,
+          "reference": "40a",
+          "group": "40a",
+          "text": "A presents his sweetheart, B, with a novel; and the story, unknown to A, contains a character described as an adventuress in terms that exactly fit B. Or, the novel which A, by mistake, wraps up and sends to B was a gift to A from a former sweetheart, her name and his on the fly leaf, and various love passages marked. Or, there is something left by chance between the pages of the book at which B takes offense. Or, some of the incidents of the story (which A has not read), approximate events in the affair of A and B with slighting references to B"
+        }
+      ],
+      "replay": {
+        "before": {
+          "seed": 0,
+          "group": 1
+        },
+        "after": {
+          "seed": 0,
+          "group": 0
+        }
+      }
+    }
+  },
+  {
+    "key": "15b",
+    "id": 15,
+    "b": 15,
+    "line": 1407,
+    "text": "B, plain and humble “slavey,” secretly adores A · A does not dream that humble B is in love with him",
+    "context": {
+      "rank": "79c4a040934530ee31d5608cfc05db6b5180aca3f8821373be739e4a5daae5bd",
+      "chain": [
+        "32",
+        "15b",
+        "87"
+      ],
+      "record": 355,
+      "b": 15,
+      "stages": [
+        {
+          "key": "32",
+          "line": 1616,
+          "reference": "32",
+          "group": "32",
+          "text": "B, desiring love, has never had a lover, and feels the misfortune keenly"
+        },
+        {
+          "key": "15b",
+          "line": 1407,
+          "reference": null,
+          "group": null,
+          "text": "B, plain and humble “slavey,” secretly adores A · A does not dream that humble B is in love with him"
+        },
+        {
+          "key": "87",
+          "line": 2147,
+          "reference": "87",
+          "group": "87",
+          "text": "B disguises herself as a boy, in order to be near A, whom she secretly adores"
+        }
+      ],
+      "replay": {
+        "before": {
+          "seed": 0,
+          "group": 1
+        },
+        "after": {
+          "seed": 0,
+          "group": 0
+        }
+      }
+    }
+  },
+  {
+    "key": "21",
+    "id": 21,
+    "b": 23,
+    "line": 1490,
+    "text": "A meets B and thinks she is a transgressor; and B, on her part, thinks A is a transgressor · A and B, each thinking the other is a transgressor, nevertheless fall in love",
+    "context": {
+      "rank": "202dbddf4131a32ee3623c92938fc1cb99abbcd76ecc826e18c58361d9b57ebf",
+      "chain": [
+        "1168",
+        "21",
+        "69"
+      ],
+      "record": 421,
+      "b": 23,
+      "stages": [
+        {
+          "key": "1168",
+          "line": 12207,
+          "reference": "1168",
+          "group": "1168",
+          "text": "A, inspired by altruistic motives, assumes the name and character of A-2, using A-2’s clothes and other belongings, and seeking to carry out an enterprise begun by A-2 · A, posing as A-2, does not know that A-2 is a transgressor"
+        },
+        {
+          "key": "21",
+          "line": 1490,
+          "reference": null,
+          "group": null,
+          "text": "A meets B and thinks she is a transgressor; and B, on her part, thinks A is a transgressor · A and B, each thinking the other is a transgressor, nevertheless fall in love"
+        },
+        {
+          "key": "69",
+          "line": 1975,
+          "reference": "69",
+          "group": "69",
+          "text": "A, in love with B and thinking B has committed a crime. declares to the police that he committed the crime himself"
+        }
+      ],
+      "replay": {
+        "before": {
+          "seed": 0,
+          "group": 2
+        },
+        "after": {
+          "seed": 0,
+          "group": 0
+        }
+      }
+    }
+  },
+  {
+    "key": "47a",
+    "id": 47,
+    "b": 21,
+    "line": 1765,
+    "text": "A asks that B allow herself to be hypnotized in order that he may learn where buried treasure has been concealed · A hypnotizes B, and B dies of psychic shock",
+    "context": {
+      "rank": "566ea4dbbaeb83dfd1b28eedd38c4c05aa44219ffe2aca9dc789f00d4d99924c",
+      "chain": [
+        "1436",
+        "47a",
+        "1262"
+      ],
+      "record": 718,
+      "b": 21,
+      "stages": [
+        {
+          "key": "1436",
+          "line": 14825,
+          "reference": "1436",
+          "group": "1436",
+          "text": "A, investigating the mysterious actions of his friend, A-2, discovers that A-2 has a strange enterprise on hand · A discovers that his friend, A-2, is seeking the recovery of a buried chest containing long-lost gold"
+        },
+        {
+          "key": "47a",
+          "line": 1765,
+          "reference": null,
+          "group": null,
+          "text": "A asks that B allow herself to be hypnotized in order that he may learn where buried treasure has been concealed · A hypnotizes B, and B dies of psychic shock"
+        },
+        {
+          "key": "1262",
+          "line": 13080,
+          "reference": "1262",
+          "group": "1262",
+          "text": "A represents guilt-masquerading-as-innocence · A is influenced to engage in an enterprise that will bring about his punishment for transgression"
+        }
+      ],
+      "replay": {
+        "before": {
+          "seed": 0,
+          "group": 1
+        },
+        "after": {
+          "seed": 0,
+          "group": 2
+        }
+      }
+    }
+  },
+  {
+    "key": "71b",
+    "id": 71,
+    "b": 50,
+    "line": 1995,
+    "text": "B, in order to escape annoying manifestations of love, resorts to simulation",
+    "context": {
+      "rank": "651adc7e96d78cb9240aade6f5fd00a442185838cb94f8dd1c1e469a073538ba",
+      "chain": [
+        "143",
+        "71b",
+        "58b"
+      ],
+      "record": 1017,
+      "b": 50,
+      "stages": [
+        {
+          "key": "143",
+          "line": 2639,
+          "reference": "143",
+          "group": "143",
+          "text": "B has so many lovers that she has no time to give to any one or anything else"
+        },
+        {
+          "key": "71b",
+          "line": 1995,
+          "reference": null,
+          "group": null,
+          "text": "B, in order to escape annoying manifestations of love, resorts to simulation"
+        },
+        {
+          "key": "58b",
+          "line": 1878,
+          "reference": "58a, b, c",
+          "group": "58a, b, c",
+          "text": "B pretends that she is engaged to be married to an imaginary lover, AX, buys herself an engagement ring, and has the betrothal announcement published in a newspaper"
+        }
+      ],
+      "replay": {
+        "before": {
+          "seed": 0,
+          "group": 0
+        },
+        "after": {
+          "seed": 1,
+          "group": 2
+        }
+      }
+    }
+  },
+  {
+    "key": "84a",
+    "id": 84,
+    "b": 50,
+    "line": 2115,
+    "text": "B, in order to be free of unwelcome lovers, invents a mechanical figure, X, which she pretends is her husband",
+    "context": {
+      "rank": "14f2b11699dcc1443fe801e8e72121c43fbca30398552b10e6752c1d4135cf34",
+      "chain": [
+        "1242a",
+        "84a",
+        "354b"
+      ],
+      "record": 1168,
+      "b": 50,
+      "stages": [
+        {
+          "key": "1242a",
+          "line": 12899,
+          "reference": "1242a",
+          "group": "1242a",
+          "text": "B, a young woman engaged in an enterprise that might cause gossip or censure, defers to public opinion by a stratagem"
+        },
+        {
+          "key": "84a",
+          "line": 2115,
+          "reference": null,
+          "group": null,
+          "text": "B, in order to be free of unwelcome lovers, invents a mechanical figure, X, which she pretends is her husband"
+        },
+        {
+          "key": "354b",
+          "line": 4607,
+          "reference": "354b",
+          "group": "354b",
+          "text": "B must be married when she reaches a certain age if she would receive a rich inheritance · B has no lovers, but a “marriage of convenience” is arranged with A, on the understanding that it is to be secret, and that A is never to see B after the marriage"
+        }
+      ],
+      "replay": {
+        "before": {
+          "seed": 0,
+          "group": 2
+        },
+        "after": {
+          "seed": 0,
+          "group": 0
+        }
+      }
+    }
+  },
+  {
+    "key": "111",
+    "id": 111,
+    "b": 1,
+    "line": 2367,
+    "text": "A, in love with B, is required by F-B, father of B, to secure a certain amount of money before he will be seriously considered as a son-in-law",
+    "context": {
+      "rank": "2a8a5e33e2f6510b9bf68205b96330e6e4499be2193ca07825a98c4c3b56f3b5",
+      "chain": [
+        "1e",
+        "111",
+        "1269"
+      ],
+      "record": 1542,
+      "b": 1,
+      "stages": [
+        {
+          "key": "1e",
+          "line": 1142,
+          "reference": "1e",
+          "group": "1e",
+          "text": "A, a crook, outlaw, gambler, pretends to be an honest man in order to forward his love affair with B"
+        },
+        {
+          "key": "111",
+          "line": 2367,
+          "reference": null,
+          "group": null,
+          "text": "A, in love with B, is required by F-B, father of B, to secure a certain amount of money before he will be seriously considered as a son-in-law"
+        },
+        {
+          "key": "1269",
+          "line": 13147,
+          "reference": "1269",
+          "group": "1269",
+          "text": "A discovers his friend, A-2’s, secret transgression · A informs the authorities of his friend, A-2’s, secret transgression and receives the reward for A-2’s capture"
+        }
+      ],
+      "replay": {
+        "before": {
+          "seed": 0,
+          "group": 2
+        },
+        "after": {
+          "seed": 0,
+          "group": 2
+        }
+      }
+    }
+  },
+  {
+    "key": "113",
+    "id": 113,
+    "b": 1,
+    "line": 2383,
+    "text": "A, in love with B, struggles to accumulate enough money to be able to marry",
+    "context": {
+      "rank": "b2bd8aa1a11e1ac45c045429dfc5a86a4c2a4cbf47c5ee7106ad220c814eab71",
+      "chain": [
+        "111",
+        "113",
+        "1028"
+      ],
+      "record": 1552,
+      "b": 1,
+      "stages": [
+        {
+          "key": "111",
+          "line": 2367,
+          "reference": "111",
+          "group": "111",
+          "text": "A, in love with B, is required by F-B, father of B, to secure a certain amount of money before he will be seriously considered as a son-in-law"
+        },
+        {
+          "key": "113",
+          "line": 2383,
+          "reference": null,
+          "group": null,
+          "text": "A, in love with B, struggles to accumulate enough money to be able to marry"
+        },
+        {
+          "key": "1028",
+          "line": 10955,
+          "reference": "1028",
+          "group": "1028",
+          "text": "A, in needy circumstances, acts as a tailor’s dummy for a young millionaire, A-9, who dislikes the annoyance of trying on his new clothes · A, for services rendered, receives the cast-off clothes of a young millionaire, A-9"
+        }
+      ],
+      "replay": {
+        "before": {
+          "seed": 0,
+          "group": 0
+        },
+        "after": {
+          "seed": 0,
+          "group": 2
+        }
+      }
+    }
+  },
+  {
+    "key": "134a",
+    "id": 134,
+    "b": 41,
+    "line": 2567,
+    "text": "A, and the woman he loves, B, are lost in the woods; and it is evident that they will have to remain in the woods all night",
+    "context": {
+      "rank": "5a3175c28612e4a560e6803b7d283a13d425ec8c715925df25ac23c444a71f31",
+      "chain": [
+        "300",
+        "134a",
+        "351b"
+      ],
+      "record": 1857,
+      "b": 41,
+      "stages": [
+        {
+          "key": "300",
+          "line": 4085,
+          "reference": "300",
+          "group": "300",
+          "text": "A is in love with B; and B is plighted to A-3—a fact which A suddenly discovers"
+        },
+        {
+          "key": "134a",
+          "line": 2567,
+          "reference": null,
+          "group": null,
+          "text": "A, and the woman he loves, B, are lost in the woods; and it is evident that they will have to remain in the woods all night"
+        },
+        {
+          "key": "351b",
+          "line": 4570,
+          "reference": "351b",
+          "group": "351b",
+          "text": "A and B, lovers, are innocently thrown into a compromising situation · A, in order to safeguard B’s good name, has a marriage ceremony performed by a wandering circuit rider, A-8"
+        }
+      ],
+      "replay": {
+        "before": {
+          "seed": 0,
+          "group": 2
+        },
+        "after": {
+          "seed": 0,
+          "group": 0
+        }
+      }
+    }
+  },
+  {
+    "key": "178",
+    "id": 178,
+    "b": 23,
+    "line": 2959,
+    "text": "B promises to meet A, her lover, at her home and introduce him to her parents. A, arriving in advance of B, is mistaken for A-7, a man who is expected to call and apply for the position of butler",
+    "context": null
+  },
+  {
+    "key": "196",
+    "id": 196,
+    "b": 20,
+    "line": 3167,
+    "text": "A, because of timidity, is unable to ask B’s hand in marriage",
+    "context": {
+      "rank": "6030bb4a7fa6db1d5d2b6454077664d25fe5826134fb81f4cdda53cdb978e503",
+      "chain": [
+        "1132",
+        "196",
+        "194a"
+      ],
+      "record": 2636,
+      "b": 20,
+      "stages": [
+        {
+          "key": "1132",
+          "line": 11855,
+          "reference": "1132",
+          "group": "1132",
+          "text": "A’s character weakness is superstition · A is so superstitious that it prevents him from winning success in his enterprises"
+        },
+        {
+          "key": "196",
+          "line": 3167,
+          "reference": null,
+          "group": null,
+          "text": "A, because of timidity, is unable to ask B’s hand in marriage"
+        },
+        {
+          "key": "194a",
+          "line": 3141,
+          "reference": "194a",
+          "group": "194a",
+          "text": "B, thinking A loves her and lacks the courage to make an avowal, proposes marriage to him after he has rescued her from a tragic accident"
+        }
+      ],
+      "replay": {
+        "before": {
+          "seed": 0,
+          "group": 1
+        },
+        "after": {
+          "seed": 0,
+          "group": 3
+        }
+      }
+    }
+  },
+  {
+    "key": "197",
+    "id": 197,
+    "b": 20,
+    "line": 3173,
+    "text": "A, threatened with death by savages, is offered his life by B, the ruler of the tribe, if he will marry her",
+    "context": {
+      "rank": "127a2614d59862fcb50386760d9b57eb57f07649a20ffec90392340c211c745b",
+      "chain": [
+        "687",
+        "197",
+        "973"
+      ],
+      "record": 2640,
+      "b": 20,
+      "stages": [
+        {
+          "key": "687",
+          "line": 7807,
+          "reference": "687",
+          "group": "687",
+          "text": "A finds himself the only white man in a tribe of half-savage natives · A, finding himself the only white man in a tribe of half-savage natives, is compelled to struggle against their primitive superstitions"
+        },
+        {
+          "key": "197",
+          "line": 3173,
+          "reference": null,
+          "group": null,
+          "text": "A, threatened with death by savages, is offered his life by B, the ruler of the tribe, if he will marry her"
+        },
+        {
+          "key": "973",
+          "line": 10453,
+          "reference": "973",
+          "group": "973",
+          "text": "A, a white man battling against the superstitious frenzy of a half-savage tribe stricken with the plague, upholds the highest ideals of the white man’s civilization"
+        }
+      ],
+      "replay": {
+        "before": {
+          "seed": 0,
+          "group": 1
+        },
+        "after": {
+          "seed": 0,
+          "group": 1
+        }
+      }
+    }
+  },
+  {
+    "key": "207",
+    "id": 207,
+    "b": 21,
+    "line": 3249,
+    "text": "A suffers remorse for telling B that he was married when he was not · A did not think that he loved B, but later finds that he does",
+    "context": null
+  },
+  {
+    "key": "282b",
+    "id": 282,
+    "b": 39,
+    "line": 3922,
+    "text": "A, an Indian, in love with B, a white girl, is commanded by his father, F-A, and by the head men of the tribe, to renounce B",
+    "context": {
+      "rank": "577f7daea94ae016401d8e6783714b6533b03d31bc5a805c1e898e19ca1abfc1",
+      "chain": [
+        "257a",
+        "282b",
+        "248"
+      ],
+      "record": 3570,
+      "b": 39,
+      "stages": [
+        {
+          "key": "257a",
+          "line": 3678,
+          "reference": "257a",
+          "group": "257a",
+          "text": "A falls in love with B; but love, in A’s case, is a transgression"
+        },
+        {
+          "key": "282b",
+          "line": 3922,
+          "reference": null,
+          "group": null,
+          "text": "A, an Indian, in love with B, a white girl, is commanded by his father, F-A, and by the head men of the tribe, to renounce B"
+        },
+        {
+          "key": "248",
+          "line": 3606,
+          "reference": "248",
+          "group": "248",
+          "text": "A, recognizing a relentless obligation, renounces B, with whom he is deeply in love"
+        }
+      ],
+      "replay": {
+        "before": {
+          "seed": 0,
+          "group": 0
+        },
+        "after": {
+          "seed": 0,
+          "group": 2
+        }
+      }
+    }
+  },
+  {
+    "key": "288",
+    "id": 288,
+    "b": 40,
+    "line": 3970,
+    "text": "A fears he has inherited the evil traits of an ancestor · A, because he fears he has inherited the evil traits of an ancestor, dares not ask B, the woman he loves, to marry him",
+    "context": {
+      "rank": "3cc8f03a732a54bb8d1ac6f4723ba129cb6963401174ec3e8012cc9d8e9e805a",
+      "chain": [
+        "720",
+        "288",
+        "705"
+      ],
+      "record": 3611,
+      "b": 40,
+      "stages": [
+        {
+          "key": "720",
+          "line": 8118,
+          "reference": "720",
+          "group": "720",
+          "text": "A’s fear that he has inherited the evil traits of an ancestor, A-8, paralyzes his will in enterprise"
+        },
+        {
+          "key": "288",
+          "line": 3970,
+          "reference": null,
+          "group": null,
+          "text": "A fears he has inherited the evil traits of an ancestor · A, because he fears he has inherited the evil traits of an ancestor, dares not ask B, the woman he loves, to marry him"
+        },
+        {
+          "key": "705",
+          "line": 7961,
+          "reference": "705",
+          "group": "705",
+          "text": "A, unable to conquer his misfortunes, seeks to escape them by committing suicide"
+        }
+      ],
+      "replay": {
+        "before": {
+          "seed": 0,
+          "group": 0
+        },
+        "after": {
+          "seed": 0,
+          "group": 2
+        }
+      }
+    }
+  },
+  {
+    "key": "294a",
+    "id": 294,
+    "b": 41,
+    "line": 4020,
+    "text": "A discovers that his friend, A-2. is cruelly fickle in his love affair with B · A, discovering that his friend, A-2, is cruelly fickle in his love affair with B, takes him to task for it",
+    "context": null
+  },
+  {
+    "key": "299",
+    "id": 299,
+    "b": 41,
+    "line": 4078,
+    "text": "A is in love with B; but F-B, father of B, orders A to keep away from the house and away from B",
+    "context": {
+      "rank": "6d0f6c87cab4f2b4fa0a08f16c5a1f77f77b9361ebf3f3fd8c6ad5ef74d987c3",
+      "chain": [
+        "276",
+        "299",
+        "352a"
+      ],
+      "record": 3714,
+      "b": 41,
+      "stages": [
+        {
+          "key": "276",
+          "line": 3851,
+          "reference": "276",
+          "group": "276",
+          "text": "A and B fall in love; but their fathers, F-A and F-B, are bitter political enemies"
+        },
+        {
+          "key": "299",
+          "line": 4078,
+          "reference": null,
+          "group": null,
+          "text": "A is in love with B; but F-B, father of B, orders A to keep away from the house and away from B"
+        },
+        {
+          "key": "352a",
+          "line": 4578,
+          "reference": "352a, b",
+          "group": "352a, b",
+          "text": "A masquerades as a servant in the household of F-B, father of B, the girl he loves · A, enacting the role of a servant, rescues B from an accident by heroic bravery not at all in the manner of a menial · A stands revealed as the lover of B whom F-B has not favored · F-B approves of A, and A and B are married"
+        }
+      ],
+      "replay": {
+        "before": {
+          "seed": 0,
+          "group": 1
+        },
+        "after": {
+          "seed": 0,
+          "group": 2
+        }
+      }
+    }
+  },
+  {
+    "key": "322a",
+    "id": 322,
+    "b": 5,
+    "line": 4270,
+    "text": "A, in love with B, finds her unresponsive, reserved and distant",
+    "context": {
+      "rank": "130e24df44676bdf67d0f8f5fc6c33fcd1409a014289311ca3bb4a9b7012d1cc",
+      "chain": [
+        "85a",
+        "322a",
+        "234b"
+      ],
+      "record": 3889,
+      "b": 5,
+      "stages": [
+        {
+          "key": "85a",
+          "line": 2126,
+          "reference": "85a",
+          "group": "85a",
+          "text": "B, in love with A, treats A harshly in an attempt to arouse his anger and spur him into proving his abilities"
+        },
+        {
+          "key": "322a",
+          "line": 4270,
+          "reference": null,
+          "group": null,
+          "text": "A, in love with B, finds her unresponsive, reserved and distant"
+        },
+        {
+          "key": "234b",
+          "line": 3488,
+          "reference": "234b",
+          "group": "234b",
+          "text": "A, an aviator, is a person of masterful character · A, an aviator, in love with B and in disfavor with B’s parents, F-B and M-B, induces B to take a ride in his airplane; and then A elopes with B along the sky lanes"
+        }
+      ],
+      "replay": {
+        "before": {
+          "seed": 0,
+          "group": 0
+        },
+        "after": {
+          "seed": 0,
+          "group": 1
+        }
+      }
+    }
+  },
+  {
+    "key": "323",
+    "id": 323,
+    "b": 5,
+    "line": 4283,
+    "text": "B, of alien blood and inferior race, is abandoned by A, a white man with whom she is in love",
+    "context": {
+      "rank": "816cb486c7086bdc8d5eae209c2ae0416f3fb7a066128b7031499bf73e11db72",
+      "chain": [
+        "23a",
+        "323",
+        "347a"
+      ],
+      "record": 3903,
+      "b": 5,
+      "stages": [
+        {
+          "key": "23a",
+          "line": 1509,
+          "reference": "23a, b",
+          "group": "23a, b",
+          "text": "B, an “inferior” person, falls in love with A, a “superior” person, and seeks to win him in marriage"
+        },
+        {
+          "key": "323",
+          "line": 4283,
+          "reference": null,
+          "group": null,
+          "text": "B, of alien blood and inferior race, is abandoned by A, a white man with whom she is in love"
+        },
+        {
+          "key": "347a",
+          "line": 4521,
+          "reference": "347a",
+          "group": "347a",
+          "text": "A, seeking to uphold a lofty conception of duty, secretly abandons B, a woman whom he loves dearly · A’s enemy, A-3, as a means of persecution, by subtlity compels A to marry B"
+        }
+      ],
+      "replay": {
+        "before": {
+          "seed": 0,
+          "group": 0
+        },
+        "after": {
+          "seed": 0,
+          "group": 1
+        }
+      }
+    }
+  },
+  {
+    "key": "333",
+    "id": 333,
+    "b": 7,
+    "line": 4376,
+    "text": "A makes a gift to B, the woman he wishes to marry—a gift of value, X, which is proved to have been stolen",
+    "context": {
+      "rank": "2c0f26dce0e0aef40d6b3027bb29470e12a42730f226651832cab28ee091ad43",
+      "chain": [
+        "236",
+        "333",
+        "267"
+      ],
+      "record": 3992,
+      "b": 7,
+      "stages": [
+        {
+          "key": "236",
+          "line": 3506,
+          "reference": "236 tr A & A-3",
+          "group": "236 tr A & A-3",
+          "text": "A-3 and A are in love with B. B is about to marry A, whom A-3 knows to be a crook · A-3 induces his rival in love, A, to send B a certain gift, X; then, after X is sent. A-3 proves that it was stolen by A"
+        },
+        {
+          "key": "333",
+          "line": 4376,
+          "reference": null,
+          "group": null,
+          "text": "A makes a gift to B, the woman he wishes to marry—a gift of value, X, which is proved to have been stolen"
+        },
+        {
+          "key": "267",
+          "line": 3784,
+          "reference": "267 tr A & A-3",
+          "group": "267 tr A & A-3",
+          "text": "B, discovering the perfidious nature of A, the man she has promised to marry, turns from him to accept A-3, by whose shrewdness A was unmasked"
+        }
+      ],
+      "replay": {
+        "before": {
+          "seed": 0,
+          "group": 1
+        },
+        "after": {
+          "seed": 0,
+          "group": 0
+        }
+      }
+    }
+  },
+  {
+    "key": "344",
+    "id": 344,
+    "b": 21,
+    "line": 4491,
+    "text": "A is estranged from his sweetheart, B, and B refuses to return money A had given her to save for him · A falls into misfortune; and his sweetheart B, from whom he is estranged returns money she has been saving for him, effects a reconciliation, and their marriage follows",
+    "context": {
+      "rank": "182d518a57ad9deb3d6073eda40f2f18b29a9be5715cb89f22f45bb6918a320d",
+      "chain": [
+        "145",
+        "344",
+        "548a"
+      ],
+      "record": 4093,
+      "b": 21,
+      "stages": [
+        {
+          "key": "145",
+          "line": 2654,
+          "reference": "145",
+          "group": "145",
+          "text": "B, an attractive girl, is so absorbed in serious pursuits that she subordinates everything else, even love, to her high ambition"
+        },
+        {
+          "key": "344",
+          "line": 4491,
+          "reference": null,
+          "group": null,
+          "text": "A is estranged from his sweetheart, B, and B refuses to return money A had given her to save for him · A falls into misfortune; and his sweetheart B, from whom he is estranged returns money she has been saving for him, effects a reconciliation, and their marriage follows"
+        },
+        {
+          "key": "548a",
+          "line": 6484,
+          "reference": "548a",
+          "group": "548a",
+          "text": "A, married to B, suffers a memory lapse and marries B-3 · A, husband of B, suffers an attack of amnesia and marries B-3; his memory returns, and he forgets B-3 and goes back to B"
+        }
+      ],
+      "replay": {
+        "before": {
+          "seed": 0,
+          "group": 0
+        },
+        "after": {
+          "seed": 0,
+          "group": 1
+        }
+      }
+    }
+  },
+  {
+    "key": "345",
+    "id": 345,
+    "b": 21,
+    "line": 4501,
+    "text": "A, his love rejected by B-3, goes to a distant part of the country and meets B. A falls in love with B · B-3, filled with remorse because she rejected A’s love, goes searching for him, finds him, and is informed by him that he is presently to marry B",
+    "context": {
+      "rank": "060e388af0c2f61dcb7feff912b617cd0f979ab2fbe5098f10889944bc2dbca5",
+      "chain": [
+        "326",
+        "345",
+        "458a"
+      ],
+      "record": 4101,
+      "b": 21,
+      "stages": [
+        {
+          "key": "326",
+          "line": 4304,
+          "reference": "326 ch B to B-3",
+          "group": "326 ch B to B-3",
+          "text": "B-3 loves A with all her heart but refuses his proposal of marriage because Option 1: she is so much older than A; Option 2: she discovers that A does not love her; Option 3: she considers A an impractical dreamer; Option 4: she feels herself under a compelling obligation"
+        },
+        {
+          "key": "345",
+          "line": 4501,
+          "reference": null,
+          "group": null,
+          "text": "A, his love rejected by B-3, goes to a distant part of the country and meets B. A falls in love with B · B-3, filled with remorse because she rejected A’s love, goes searching for him, finds him, and is informed by him that he is presently to marry B"
+        },
+        {
+          "key": "458a",
+          "line": 5621,
+          "reference": "458a",
+          "group": "458a",
+          "text": "A and B, just married, start by train on their honeymoon · B, the bride, seeks to escape annoying experiences when A, the groom, leaving the train to send a telegram, is left behind"
+        }
+      ],
+      "replay": {
+        "before": {
+          "seed": 0,
+          "group": 1
+        },
+        "after": {
+          "seed": 0,
+          "group": 1
+        }
+      }
+    }
+  },
+  {
+    "key": "391",
+    "id": 391,
+    "b": 21,
+    "line": 5014,
+    "text": "A, through mistaken judgment, becomes estranged from his loving wife, B · A has a foolish escapade with B-3, whereby his eyes are opened to his error and folly · A, enlightened and transformed by the revelation of his error, returns humbly to his wife, B",
+    "context": {
+      "rank": "2dad1b0329f66609597e366c8b86cc5fd4737b74689751b914642146c19b1300",
+      "chain": [
+        "539a",
+        "391",
+        "499a"
+      ],
+      "record": 4487,
+      "b": 21,
+      "stages": [
+        {
+          "key": "539a",
+          "line": 6394,
+          "reference": "539a",
+          "group": "539a",
+          "text": "A, husband of B, is the victim of egotistical self-deception and thinks himself a great man · A believes that he is prevented from becoming famous by the jealousy of his wife, B"
+        },
+        {
+          "key": "391",
+          "line": 5014,
+          "reference": null,
+          "group": null,
+          "text": "A, through mistaken judgment, becomes estranged from his loving wife, B · A has a foolish escapade with B-3, whereby his eyes are opened to his error and folly · A, enlightened and transformed by the revelation of his error, returns humbly to his wife, B"
+        },
+        {
+          "key": "499a",
+          "line": 6007,
+          "reference": "499a",
+          "group": "499a",
+          "text": "A and B, husband and wife, are estranged from each other · A and B, estranged, undergo a character transformation through love for their child, CH, and become reconciled"
+        }
+      ],
+      "replay": {
+        "before": {
+          "seed": 0,
+          "group": 1
+        },
+        "after": {
+          "seed": 0,
+          "group": 1
+        }
+      }
+    }
+  },
+  {
+    "key": "422b",
+    "id": 422,
+    "b": 50,
+    "line": 5277,
+    "text": "A has married B for her money · A, having secured B’s money, grows tired of her · A tells B he is a criminal, and will presently be arrested by the police · A induces B to enter into a suicide pact with him · B, carrying out a suicide pact with A, kills herself; A does not kill himself, but craftily explains that B commited suicide",
+    "context": {
+      "rank": "2f3bb80a01187147b2266847938a7930c3888cfc634884c49b7f2bd62317478c",
+      "chain": [
+        "284",
+        "422b",
+        "392"
+      ],
+      "record": 4819,
+      "b": 50,
+      "stages": [
+        {
+          "key": "284",
+          "line": 3938,
+          "reference": "284 tr A & A-3",
+          "group": "284 tr A & A-3",
+          "text": "B, in love with A-3, is compelled by her parents, F-B and M-B, to marry A"
+        },
+        {
+          "key": "422b",
+          "line": 5277,
+          "reference": null,
+          "group": null,
+          "text": "A has married B for her money · A, having secured B’s money, grows tired of her · A tells B he is a criminal, and will presently be arrested by the police · A induces B to enter into a suicide pact with him · B, carrying out a suicide pact with A, kills herself; A does not kill himself, but craftily explains that B commited suicide"
+        },
+        {
+          "key": "392",
+          "line": 5023,
+          "reference": "392",
+          "group": "392",
+          "text": "A believes he sees the apparition of his dead wife, B · A struggles to overtake the fleeing apparition of B, falls from a cliff and meets his death"
+        }
+      ],
+      "replay": {
+        "before": {
+          "seed": 0,
+          "group": 2
+        },
+        "after": {
+          "seed": 0,
+          "group": 1
+        }
+      }
+    }
+  },
+  {
+    "key": "434a",
+    "id": 434,
+    "b": 50,
+    "line": 5394,
+    "text": "A’s wife, B, seems to have an “affair” with another man, A-3 · A is manoeuvered by A-3 into gambling with money not his own, and losing it",
+    "context": {
+      "rank": "02eaed0926f236a480f990f69a50b560221bf1601f629edfda34d435a7298d46",
+      "chain": [
+        "553",
+        "434a",
+        "445a"
+      ],
+      "record": 4976,
+      "b": 50,
+      "stages": [
+        {
+          "key": "553",
+          "line": 6528,
+          "reference": "553",
+          "group": "553",
+          "text": "A believes that his wife, B, is in love with A-3"
+        },
+        {
+          "key": "434a",
+          "line": 5394,
+          "reference": null,
+          "group": null,
+          "text": "A’s wife, B, seems to have an “affair” with another man, A-3 · A is manoeuvered by A-3 into gambling with money not his own, and losing it"
+        },
+        {
+          "key": "445a",
+          "line": 5492,
+          "reference": "445a",
+          "group": "445a",
+          "text": "B, wife of A, is mistakenly supposed by A to have an “affair” with A-3 · B, wife of A, detests A-3. but calls on him at his apartment at night · B forces A-3, at the revolver point, to return to her money which he has taken craftily from A"
+        }
+      ],
+      "replay": {
+        "before": {
+          "seed": 0,
+          "group": 0
+        },
+        "after": {
+          "seed": 0,
+          "group": 1
+        }
+      }
+    }
+  },
+  {
+    "key": "435a",
+    "id": 435,
+    "b": 50,
+    "line": 5406,
+    "text": "A marries B, a woman who, unknown to A, is already married to A-3, a husband who is living and undivorced · A-2, a friend of A’s, sends A-3 to A, B’s second husband, and exposure of deceitful B follows",
+    "context": {
+      "rank": "14e566f1c89b6f0cfea3d109339e3673ea0ef019133f405900478863b7baa8e3",
+      "chain": [
+        "451",
+        "435a",
+        "738"
+      ],
+      "record": 4993,
+      "b": 50,
+      "stages": [
+        {
+          "key": "451",
+          "line": 5554,
+          "reference": "451",
+          "group": "451",
+          "text": "B, married to A and neither widowed nor divorced, pretends to be single · B, married, assumes another name and marries A-3"
+        },
+        {
+          "key": "435a",
+          "line": 5406,
+          "reference": null,
+          "group": null,
+          "text": "A marries B, a woman who, unknown to A, is already married to A-3, a husband who is living and undivorced · A-2, a friend of A’s, sends A-3 to A, B’s second husband, and exposure of deceitful B follows"
+        },
+        {
+          "key": "738",
+          "line": 8279,
+          "reference": "738",
+          "group": "738",
+          "text": "B, a victim of certain unpleasant conditions, seeks to escape them by self-destruction"
+        }
+      ],
+      "replay": {
+        "before": {
+          "seed": 0,
+          "group": 1
+        },
+        "after": {
+          "seed": 0,
+          "group": 1
+        }
+      }
+    }
+  },
+  {
+    "key": "437",
+    "id": 437,
+    "b": 50,
+    "line": 5429,
+    "text": "A, married to B, loses his identity · A assumes a fictitious identity and marries B-3",
+    "context": {
+      "rank": "6d9da689913795f2ee19030b25b1bf1f869797aa02928e0b0d026dfa8743d0f5",
+      "chain": [
+        "681b",
+        "437",
+        "548a"
+      ],
+      "record": 5005,
+      "b": 50,
+      "stages": [
+        {
+          "key": "681b",
+          "line": 7752,
+          "reference": "681b",
+          "group": "681b",
+          "text": "A undergoes a critical illness · A recovers from a critical illness but loses all remembrance of his personal identity"
+        },
+        {
+          "key": "437",
+          "line": 5429,
+          "reference": null,
+          "group": null,
+          "text": "A, married to B, loses his identity · A assumes a fictitious identity and marries B-3"
+        },
+        {
+          "key": "548a",
+          "line": 6484,
+          "reference": "548a",
+          "group": "548a",
+          "text": "A, married to B, suffers a memory lapse and marries B-3 · A, husband of B, suffers an attack of amnesia and marries B-3; his memory returns, and he forgets B-3 and goes back to B"
+        }
+      ],
+      "replay": {
+        "before": {
+          "seed": 0,
+          "group": 0
+        },
+        "after": {
+          "seed": 0,
+          "group": 1
+        }
+      }
+    }
+  },
+  {
+    "key": "508",
+    "id": 508,
+    "b": 39,
+    "line": 6114,
+    "text": "A finds his marriage to B a bar to his contentment",
+    "context": {
+      "rank": "0422b05c70e7f3697898f68c66e827d8b8e232583259de8fac11dc077cc8fce9",
+      "chain": [
+        "528",
+        "508",
+        "529b"
+      ],
+      "record": 5735,
+      "b": 39,
+      "stages": [
+        {
+          "key": "528",
+          "line": 6279,
+          "reference": "528",
+          "group": "528",
+          "text": "A is the husband of worthy B, whom he does not love · A, married to B, whom he does not love, is haunted by memories of a former sweetheart, B-3, whom he still loves"
+        },
+        {
+          "key": "508",
+          "line": 6114,
+          "reference": null,
+          "group": null,
+          "text": "A finds his marriage to B a bar to his contentment"
+        },
+        {
+          "key": "529b",
+          "line": 6292,
+          "reference": "529b",
+          "group": "529b",
+          "text": "A dominates his wife, B, a nagger and a scold, by petty tyrannies that are more masterful than any B has at her command · B, when properly subdued by her husband, A’s, pretended tyrannies, finds A gentle, kindly and considerate · A, by being cruel in order to be kind, insures the married happiness of himself and B"
+        }
+      ],
+      "replay": {
+        "before": {
+          "seed": 0,
+          "group": 3
+        },
+        "after": {
+          "seed": 0,
+          "group": 1
+        }
+      }
+    }
+  },
+  {
+    "key": "514",
+    "id": 514,
+    "b": 39,
+    "line": 6158,
+    "text": "B, married to A, her second husband, finds her domestic happiness imperiled by the obligation to care for CH, a child by her first husband",
+    "context": {
+      "rank": "1029d7c24fcec000b87453d919f79677f39f397f53c5f3e7f316f09e8304f470",
+      "chain": [
+        "581",
+        "514",
+        "594b"
+      ],
+      "record": 5797,
+      "b": 39,
+      "stages": [
+        {
+          "key": "581",
+          "line": 6835,
+          "reference": "581",
+          "group": "581",
+          "text": "B desires the love and consideration of her husband, A, which she believes she has lost"
+        },
+        {
+          "key": "514",
+          "line": 6158,
+          "reference": null,
+          "group": null,
+          "text": "B, married to A, her second husband, finds her domestic happiness imperiled by the obligation to care for CH, a child by her first husband"
+        },
+        {
+          "key": "594b",
+          "line": 6955,
+          "reference": "594b",
+          "group": "594b",
+          "text": "B, a termagant, supposes herself a widow and marries A · A-3. B’s undivorced husband, appears secretly to A, B’s present husband, and tries craftily to get A to pay him money for not claiming B as his wife"
+        }
+      ],
+      "replay": {
+        "before": {
+          "seed": 0,
+          "group": 0
+        },
+        "after": {
+          "seed": 0,
+          "group": 3
+        }
+      }
+    }
+  },
+  {
+    "key": "544",
+    "id": 544,
+    "b": 23,
+    "line": 6440,
+    "text": "B labors under the mistaken belief that her husband, A, receives all the praise for her own kindly acts",
+    "context": {
+      "rank": "3a72ecab454bceca69ccf0804b764d578b3bf5c33c4b8f7486cb938752a54d11",
+      "chain": [
+        "547",
+        "544",
+        "457"
+      ],
+      "record": 6117,
+      "b": 23,
+      "stages": [
+        {
+          "key": "547",
+          "line": 6477,
+          "reference": "547",
+          "group": "547",
+          "text": "A dearly loves his wife, B; and her love, which he does not possess, is necessary to his happiness"
+        },
+        {
+          "key": "544",
+          "line": 6440,
+          "reference": null,
+          "group": null,
+          "text": "B labors under the mistaken belief that her husband, A, receives all the praise for her own kindly acts"
+        },
+        {
+          "key": "457",
+          "line": 5606,
+          "reference": "457",
+          "group": "457",
+          "text": "A and B, married, finding they cannot live together happily, agree to the secret and honorable expedient of living apart, undivorced. [l] They have a child, CH, and, on CH’s account, refuse to seek a divorce. Option 2: Religious convictions will not allow them to seek a divorce. Option 3: Inability to reach a satisfactory settlement of their joint estate prevents a divorce. Option 4: Determination on the part of husband or wife to prevent the other’s re-marriage acts as a bar to divorce. Option 5: Fear of scandal and gossip prevents the estranged pair from seeking their legal freedom"
+        }
+      ],
+      "replay": {
+        "before": {
+          "seed": 0,
+          "group": 1
+        },
+        "after": {
+          "seed": 0,
+          "group": 0
+        }
+      }
+    }
+  },
+  {
+    "key": "566a",
+    "id": 566,
+    "b": 37,
+    "line": 6668,
+    "text": "B seeks to aid her husband, A, who is morose and discontented",
+    "context": {
+      "rank": "08463eef144fa4bd5d9467e577603d98a2f29a0390c3db327683a399abdb5b36",
+      "chain": [
+        "473",
+        "566a",
+        "481"
+      ],
+      "record": 6384,
+      "b": 37,
+      "stages": [
+        {
+          "key": "473",
+          "line": 5742,
+          "reference": "473",
+          "group": "473",
+          "text": "A becomes the second husband of B, whose first husband, A-3, had mysteriously disappeared and was supposed to be dead · After A and B are married, B’s first husband, A-3. appears secretly to A"
+        },
+        {
+          "key": "566a",
+          "line": 6668,
+          "reference": null,
+          "group": null,
+          "text": "B seeks to aid her husband, A, who is morose and discontented"
+        },
+        {
+          "key": "481",
+          "line": 5810,
+          "reference": "481",
+          "group": "481",
+          "text": "B is abandoned by A, her husband by a secret marriage · B is unable to prove her secret marriage to A; the marriage records disappear and the priest who performed the ceremony dies"
+        }
+      ],
+      "replay": {
+        "before": {
+          "seed": 0,
+          "group": 1
+        },
+        "after": {
+          "seed": 0,
+          "group": 3
+        }
+      }
+    }
+  },
+  {
+    "key": "571",
+    "id": 571,
+    "b": 20,
+    "line": 6736,
+    "text": "A, mysteriously missing, returns to his home and his wife, B, in a dazed condition, unable to give any explanations",
+    "context": {
+      "rank": "1535030c74c4832718b84b080b34ebcc3241e9f91b7018d22a4741134c6ae341",
+      "chain": [
+        "719a",
+        "571",
+        "540"
+      ],
+      "record": 6474,
+      "b": 20,
+      "stages": [
+        {
+          "key": "719a",
+          "line": 8105,
+          "reference": "719a",
+          "group": "719a",
+          "text": "A disappears mysteriously · A, set upon by mysterious persons, AX, AX, AX. in the cellar of his own home, is spirited away through a concealed passage"
+        },
+        {
+          "key": "571",
+          "line": 6736,
+          "reference": null,
+          "group": null,
+          "text": "A, mysteriously missing, returns to his home and his wife, B, in a dazed condition, unable to give any explanations"
+        },
+        {
+          "key": "540",
+          "line": 6407,
+          "reference": "540",
+          "group": "540",
+          "text": "A, husband of B, vanishes mysteriously · A, husband of B, and B-3, both vanish mysteriously at the same time · Gossip has it that A, husband of B, has eloped with B-3"
+        }
+      ],
+      "replay": {
+        "before": {
+          "seed": 0,
+          "group": 2
+        },
+        "after": {
+          "seed": 0,
+          "group": 0
+        }
+      }
+    }
+  },
+  {
+    "key": "575",
+    "id": 575,
+    "b": 20,
+    "line": 6776,
+    "text": "A becomes aware of the impending death of his wife, B",
+    "context": {
+      "rank": "205eb269a3e39577580c41adf442daa46592c87773efcff2acd15a02152f9b08",
+      "chain": [
+        "421",
+        "575",
+        "578a"
+      ],
+      "record": 6518,
+      "b": 20,
+      "stages": [
+        {
+          "key": "421",
+          "line": 5261,
+          "reference": "421",
+          "group": "421",
+          "text": "A marries B in order to emancipate himself from the evil influence of B-3 · B-3 is a heartless coquette whom A loves"
+        },
+        {
+          "key": "575",
+          "line": 6776,
+          "reference": null,
+          "group": null,
+          "text": "A becomes aware of the impending death of his wife, B"
+        },
+        {
+          "key": "578a",
+          "line": 6802,
+          "reference": "578a, b",
+          "group": "578a, b",
+          "text": "A, because of the death of his wife, B, suffers great sorrow and undergoes a character transformation"
+        }
+      ],
+      "replay": {
+        "before": {
+          "seed": 0,
+          "group": 0
+        },
+        "after": {
+          "seed": 0,
+          "group": 1
+        }
+      }
+    }
+  },
+  {
+    "key": "582",
+    "id": 582,
+    "b": 20,
+    "line": 6842,
+    "text": "B, opening a letter addressed to her husband, A, discovers that A has lied to her",
+    "context": {
+      "rank": "14f04f1722056a8cc762eb89749ea13abb37d41c7cd63a2da90ec82f7a750adb",
+      "chain": [
+        "427",
+        "582",
+        "499a"
+      ],
+      "record": 6614,
+      "b": 20,
+      "stages": [
+        {
+          "key": "427",
+          "line": 5327,
+          "reference": "427",
+          "group": "427",
+          "text": "A, married to B, is impelled by an unusual motive to furnish a suite of bachelor lodgings in another town. He does this unknown to B · A secretly retires to his bachelor apartments and lives a hermitlike existence"
+        },
+        {
+          "key": "582",
+          "line": 6842,
+          "reference": null,
+          "group": null,
+          "text": "B, opening a letter addressed to her husband, A, discovers that A has lied to her"
+        },
+        {
+          "key": "499a",
+          "line": 6007,
+          "reference": "499a",
+          "group": "499a",
+          "text": "A and B, husband and wife, are estranged from each other · A and B, estranged, undergo a character transformation through love for their child, CH, and become reconciled"
+        }
+      ],
+      "replay": {
+        "before": {
+          "seed": 0,
+          "group": 0
+        },
+        "after": {
+          "seed": 0,
+          "group": 2
+        }
+      }
+    }
+  },
+  {
+    "key": "609",
+    "id": 609,
+    "b": 21,
+    "line": 7121,
+    "text": "A, temporarily in charge of two mischievous children, CH-1 and CH-2, finds himself in more dilemmas than he can successfully manage",
+    "context": {
+      "rank": "a4237f0e26095d1190aff2e886cde950ecbc70998ff2ced45af4aae09400934b",
+      "chain": [
+        "982b",
+        "609",
+        "193"
+      ],
+      "record": 7017,
+      "b": 21,
+      "stages": [
+        {
+          "key": "982b",
+          "line": 10535,
+          "reference": "982b",
+          "group": "982b",
+          "text": "A, a bachelor, undertakes to care for CH, the child of his married sister, SR-A, while SR-A is away on a vacation"
+        },
+        {
+          "key": "609",
+          "line": 7121,
+          "reference": null,
+          "group": null,
+          "text": "A, temporarily in charge of two mischievous children, CH-1 and CH-2, finds himself in more dilemmas than he can successfully manage"
+        },
+        {
+          "key": "193",
+          "line": 3133,
+          "reference": "193",
+          "group": "193",
+          "text": "A, in love with B but too backward and diffident to propose marriage, is horrified to hear a child, CH, who knows of his passion, propose to B on his behalf. · But A is overjoyed when B accepts"
+        }
+      ],
+      "replay": {
+        "before": {
+          "seed": 0,
+          "group": 2
+        },
+        "after": {
+          "seed": 0,
+          "group": 0
+        }
+      }
+    }
+  },
+  {
+    "key": "612",
+    "id": 612,
+    "b": 21,
+    "line": 7149,
+    "text": "A receives A-5 on a forged letter of recommendation from a friend, A-2, and introduces A-5 into his own social circle · A, standing sponsor for A-5, discovers that A-5 is a crooked gambler who uses A’s sponsorship for the purpose of mulcting A’s friends",
+    "context": {
+      "rank": "00cdaaedfa0a9217acd21a3d396cc154da38cee2f4309e8d58eb9634902cf208",
+      "chain": [
+        "704",
+        "612",
+        "725"
+      ],
+      "record": 7045,
+      "b": 21,
+      "stages": [
+        {
+          "key": "704",
+          "line": 7954,
+          "reference": "704",
+          "group": "704",
+          "text": "A finds happiness in being loyal to his friends · A, because of a disturbing experience, is compelled to turn against his friend, A-2"
+        },
+        {
+          "key": "612",
+          "line": 7149,
+          "reference": null,
+          "group": null,
+          "text": "A receives A-5 on a forged letter of recommendation from a friend, A-2, and introduces A-5 into his own social circle · A, standing sponsor for A-5, discovers that A-5 is a crooked gambler who uses A’s sponsorship for the purpose of mulcting A’s friends"
+        },
+        {
+          "key": "725",
+          "line": 8156,
+          "reference": "725",
+          "group": "725",
+          "text": "A seeks to reveal to the authorities the identity of a criminal, A-5, who, so far, has been unsuspected · A, in trying to lodge information with the police against a criminal, A-5, meets with misfortune"
+        }
+      ],
+      "replay": {
+        "before": {
+          "seed": 0,
+          "group": 1
+        },
+        "after": {
+          "seed": 0,
+          "group": 1
+        }
+      }
+    }
+  },
+  {
+    "key": "630",
+    "id": 630,
+    "b": 21,
+    "line": 7295,
+    "text": "A seeks to defeat a grafter, A-5, at the grafter’s own game · A, seeking to defeat the schemes of a grafter, A-5, is betrayed by a confederate, A-2, whom A asks to help him · Through A-2, A’s confederate in an enterprise, A suffers loss",
+    "context": {
+      "rank": "0eff048b5bc1b937e075751eb92ad885c075108e5831baca3c78791ff2110b89",
+      "chain": [
+        "1226",
+        "630",
+        "1268"
+      ],
+      "record": 7310,
+      "b": 21,
+      "stages": [
+        {
+          "key": "1226",
+          "line": 12737,
+          "reference": "1226",
+          "group": "1226",
+          "text": "A learns t hat he has been cast, by A-5, for the role of victim in a confidence game · A simulates guilessness in an attempt to lure designing A-5 to his own undoing"
+        },
+        {
+          "key": "630",
+          "line": 7295,
+          "reference": null,
+          "group": null,
+          "text": "A seeks to defeat a grafter, A-5, at the grafter’s own game · A, seeking to defeat the schemes of a grafter, A-5, is betrayed by a confederate, A-2, whom A asks to help him · Through A-2, A’s confederate in an enterprise, A suffers loss"
+        },
+        {
+          "key": "1268",
+          "line": 13140,
+          "reference": "1268",
+          "group": "1268",
+          "text": "A’s plan to commit a robbery becomes known, and a trap is laid for him at the scene of the intended crime"
+        }
+      ],
+      "replay": {
+        "before": {
+          "seed": 0,
+          "group": 0
+        },
+        "after": {
+          "seed": 0,
+          "group": 0
+        }
+      }
+    }
+  },
+  {
+    "key": "650",
+    "id": 650,
+    "b": 13,
+    "line": 7461,
+    "text": "A, a white man cast away among bloodthirsty savages, has his life spared because he is a ventriloquist and supposed to be a god",
+    "context": {
+      "rank": "4603867e8e38d44def71e16d3b089c9d929f38a861518afdfedef92ddd6d025b",
+      "chain": [
+        "691",
+        "650",
+        "878a"
+      ],
+      "record": 7497,
+      "b": 13,
+      "stages": [
+        {
+          "key": "691",
+          "line": 7836,
+          "reference": "691",
+          "group": "691",
+          "text": "A, an explorer, loses his way in a trackless wilderness"
+        },
+        {
+          "key": "650",
+          "line": 7461,
+          "reference": null,
+          "group": null,
+          "text": "A, a white man cast away among bloodthirsty savages, has his life spared because he is a ventriloquist and supposed to be a god"
+        },
+        {
+          "key": "878a",
+          "line": 9572,
+          "reference": "878a",
+          "group": "878a",
+          "text": "A, a ventriloquist, is captured by savages and threatened with death · A, a ventriloquist, captured by savages and threatened with death, makes an animal talk—and is given his freedom and loaded with honors"
+        }
+      ],
+      "replay": {
+        "before": {
+          "seed": 0,
+          "group": 3
+        },
+        "after": {
+          "seed": 0,
+          "group": 2
+        }
+      }
+    }
+  },
+  {
+    "key": "658",
+    "id": 658,
+    "b": 13,
+    "line": 7536,
+    "text": "A, a man of high standing in his community, fears that through unusual conditions his character will be discredited · A seeks to safeguard his reputation, which is threatened by unusual conditions",
+    "context": {
+      "rank": "032a47a232aac865f5b5a0a349aa867ff3c6522ff963ad0ec0c9bad41a70e06c",
+      "chain": [
+        "1306",
+        "658",
+        "652b"
+      ],
+      "record": 7648,
+      "b": 13,
+      "stages": [
+        {
+          "key": "1306",
+          "line": 13552,
+          "reference": "1306",
+          "group": "1306",
+          "text": "A, a minister of the gospel, errs secretly on his human side and commits a moral transgression · A, highly placed and universally respected, protects his reputation by keeping a moral lapse a close secret"
+        },
+        {
+          "key": "658",
+          "line": 7536,
+          "reference": null,
+          "group": null,
+          "text": "A, a man of high standing in his community, fears that through unusual conditions his character will be discredited · A seeks to safeguard his reputation, which is threatened by unusual conditions"
+        },
+        {
+          "key": "652b",
+          "line": 7489,
+          "reference": "652b",
+          "group": "652b",
+          "text": "A, the idol of his people, is about to lose a wrestling match to A-3, his rival · A, wrestling in the open with A-3, a rival wrestler, prevents A-3 from winning a victory by falling from a cliff, apparently by accident, and losing his life"
+        }
+      ],
+      "replay": {
+        "before": {
+          "seed": 0,
+          "group": 5
+        },
+        "after": {
+          "seed": 0,
+          "group": 0
+        }
+      }
+    }
+  },
+  {
+    "key": "678",
+    "id": 678,
+    "b": 18,
+    "line": 7717,
+    "text": "B is compelled to live with a sister, SR-B · B rebels against the tyranny and selfishness of her sister, SR-B, which make B’s life miserable",
+    "context": {
+      "rank": "2ea058bd3691bb86e0c7051ec1700331c0ad8f19b54e8fa02c530823db368ffd",
+      "chain": [
+        "668",
+        "678",
+        "743b"
+      ],
+      "record": 7817,
+      "b": 18,
+      "stages": [
+        {
+          "key": "668",
+          "line": 7629,
+          "reference": "668 ch M-B to SR-B",
+          "group": "668 ch M-B to SR-B",
+          "text": "B’s mother, SR-B, is a drug addict · B makes a heavy personal sacrifice in order to help her mother, SR-B, hide from the world a terrible secret"
+        },
+        {
+          "key": "678",
+          "line": 7717,
+          "reference": null,
+          "group": null,
+          "text": "B is compelled to live with a sister, SR-B · B rebels against the tyranny and selfishness of her sister, SR-B, which make B’s life miserable"
+        },
+        {
+          "key": "743b",
+          "line": 8325,
+          "reference": "743b",
+          "group": "743b",
+          "text": "B commits a transgression. B, in order to escape the consequences of a transgression, flees secretly to a distant place and assumes a fictitious name"
+        }
+      ],
+      "replay": {
+        "before": {
+          "seed": 0,
+          "group": 0
+        },
+        "after": {
+          "seed": 0,
+          "group": 3
+        }
+      }
+    }
+  },
+  {
+    "key": "688",
+    "id": 688,
+    "b": 19,
+    "line": 7815,
+    "text": "A and B find themselves cast away in a desolate, primitive environment where they must fight for their very existence · A and B, strangers to each other, are together thrown into misfortune",
+    "context": {
+      "rank": "28dcb4992a830fb6a162fd126262067bd8084c59f9b9e1a495a93556118bdb47",
+      "chain": [
+        "690",
+        "688",
+        "307"
+      ],
+      "record": 7916,
+      "b": 19,
+      "stages": [
+        {
+          "key": "690",
+          "line": 7829,
+          "reference": "690 add B",
+          "group": "690 add B",
+          "text": "A takes a sea voyage in the hope of recovering his health · A, taking a sea voyage, is shipwrecked and cast away on a desert island"
+        },
+        {
+          "key": "688",
+          "line": 7815,
+          "reference": null,
+          "group": null,
+          "text": "A and B find themselves cast away in a desolate, primitive environment where they must fight for their very existence · A and B, strangers to each other, are together thrown into misfortune"
+        },
+        {
+          "key": "307",
+          "line": 4141,
+          "reference": "307",
+          "group": "307",
+          "text": "B, compelled by circumstances to be a companion of A in an isolated place, alters her rosy views of love and marriage when she discovers, through A, the selfishness of men"
+        }
+      ],
+      "replay": {
+        "before": {
+          "seed": 0,
+          "group": 1
+        },
+        "after": {
+          "seed": 0,
+          "group": 2
+        }
+      }
+    }
+  },
+  {
+    "key": "706b",
+    "id": 706,
+    "b": 20,
+    "line": 7974,
+    "text": "A, a scientist, has spent years in research work and has the result of his labors in manuscript form · A’s priceless manuscript is threatened with destruction by fire",
+    "context": {
+      "rank": "12b0c533ae4423896c55c14c2a8a45f0a765319067b559aa6f9b012491a8b630",
+      "chain": [
+        "810",
+        "706b",
+        "918b"
+      ],
+      "record": 8121,
+      "b": 20,
+      "stages": [
+        {
+          "key": "810",
+          "line": 8919,
+          "reference": "810",
+          "group": "810",
+          "text": "A is old, believes he is slipping in his work, and considers himself a failure · A’s son, SN, wins for his college in a gruelling contest; and SN tells A, who is gloomy and despairing and considers himself a failure, that his success was inspired by the thought that his father had never been beaten · A is inspired to carry on successfully in his profession because of the faith his son, SN, has in him"
+        },
+        {
+          "key": "706b",
+          "line": 7974,
+          "reference": null,
+          "group": null,
+          "text": "A, a scientist, has spent years in research work and has the result of his labors in manuscript form · A’s priceless manuscript is threatened with destruction by fire"
+        },
+        {
+          "key": "918b",
+          "line": 9946,
+          "reference": "918b",
+          "group": "918b",
+          "text": "A undergoes a tragic experience which results in a beneficial character change"
+        }
+      ],
+      "replay": {
+        "before": {
+          "seed": 0,
+          "group": 0
+        },
+        "after": {
+          "seed": 0,
+          "group": 0
+        }
+      }
+    }
+  },
+  {
+    "key": "706c",
+    "id": 706,
+    "b": 20,
+    "line": 7979,
+    "text": "A is an artist who has spent years painting a certain picture which he considers his life work · A’s life work is threatened with destruction by a mob during a political outbreak",
+    "context": {
+      "rank": "0e0ac8b867906f992192257197129573fa699ac733034d7efa442b3070ebff9b",
+      "chain": [
+        "966",
+        "706c",
+        "1233"
+      ],
+      "record": 8125,
+      "b": 20,
+      "stages": [
+        {
+          "key": "966",
+          "line": 10400,
+          "reference": "966-4",
+          "group": "966-4",
+          "text": "A has set his heart on accomplishing something beyond his powers, and his happiness depends upon his success · As painting a great picture or"
+        },
+        {
+          "key": "706c",
+          "line": 7979,
+          "reference": null,
+          "group": null,
+          "text": "A is an artist who has spent years painting a certain picture which he considers his life work · A’s life work is threatened with destruction by a mob during a political outbreak"
+        },
+        {
+          "key": "1233",
+          "line": 12802,
+          "reference": "1233 ch A to A-2",
+          "group": "1233 ch A to A-2",
+          "text": "A-2 finds himself in danger because he has innocently undertaken the custodianship 9f a mysterious package, X · A-2, in danger because he is the custodian of a mysterious package, X, contrives a dummy package, X2, exactly counterfeiting X in appearance"
+        }
+      ],
+      "replay": {
+        "before": {
+          "seed": 0,
+          "group": 1
+        },
+        "after": {
+          "seed": 0,
+          "group": 0
+        }
+      }
+    }
+  },
+  {
+    "key": "708",
+    "id": 708,
+    "b": 20,
+    "line": 7993,
+    "text": "A, after a mysterious absence of many years, returns to his old home town · A, returning as an Unknown to his native place, discovers that no one recognizes him",
+    "context": {
+      "rank": "0acf22696bb1f82e52ee7e179e8f8e5e855c6ba9947289432737a96401deeefb",
+      "chain": [
+        "770a",
+        "708",
+        "1275"
+      ],
+      "record": 8131,
+      "b": 20,
+      "stages": [
+        {
+          "key": "770a",
+          "line": 8540,
+          "reference": "770a",
+          "group": "770a",
+          "text": "A is heavily in debt · A, in order to secure money to pay off his pressing obligations, leaves home to take a position at a distance; and he leaves suddenly and mysteriously without telling his creditors he is going"
+        },
+        {
+          "key": "708",
+          "line": 7993,
+          "reference": null,
+          "group": null,
+          "text": "A, after a mysterious absence of many years, returns to his old home town · A, returning as an Unknown to his native place, discovers that no one recognizes him"
+        },
+        {
+          "key": "1275",
+          "line": 13197,
+          "reference": "1275",
+          "group": "1275",
+          "text": "A, supposed to be dead, assumes a fictitious name · A, supposed dead, discovers an imposter, A-5, using his name and pretending that he is A"
+        }
+      ],
+      "replay": {
+        "before": {
+          "seed": 0,
+          "group": 0
+        },
+        "after": {
+          "seed": 0,
+          "group": 0
+        }
+      }
+    }
+  },
+  {
+    "key": "711c",
+    "id": 711,
+    "b": 20,
+    "line": 8026,
+    "text": "A, seeking to carry out an important enterprise, meets with obstacles that defeat his plans",
+    "context": {
+      "rank": "0283679fc62304de847f12892951d3527bd493b6cd77aa75879ead2fdb9acbf4",
+      "chain": [
+        "347a",
+        "711c",
+        "866"
+      ],
+      "record": 8195,
+      "b": 20,
+      "stages": [
+        {
+          "key": "347a",
+          "line": 4521,
+          "reference": "347a",
+          "group": "347a",
+          "text": "A, seeking to uphold a lofty conception of duty, secretly abandons B, a woman whom he loves dearly · A’s enemy, A-3, as a means of persecution, by subtlity compels A to marry B"
+        },
+        {
+          "key": "711c",
+          "line": 8026,
+          "reference": null,
+          "group": null,
+          "text": "A, seeking to carry out an important enterprise, meets with obstacles that defeat his plans"
+        },
+        {
+          "key": "866",
+          "line": 9462,
+          "reference": "866",
+          "group": "866",
+          "text": "A is arrested and is being taken to prison by A-6 · A’s captor, A-6, an officer of the law, is killed in an accident, and is supposed to be A; consequently, A secures his freedom"
+        }
+      ],
+      "replay": {
+        "before": {
+          "seed": 0,
+          "group": 3
+        },
+        "after": {
+          "seed": 0,
+          "group": 4
+        }
+      }
+    }
+  },
+  {
+    "key": "718a",
+    "id": 718,
+    "b": 20,
+    "line": 8091,
+    "text": "A knows something others do not know, something that proves the greatest obstacle to his enterprising and capable nature · A, believed by all to be a white man, knows there is negro blood in his veins",
+    "context": {
+      "rank": "5a5d13cc51e7e80d2278a71e4ef52c97245ea7190c86b86e4e277904fc9379c4",
+      "chain": [
+        "255",
+        "718a",
+        "959"
+      ],
+      "record": 8264,
+      "b": 20,
+      "stages": [
+        {
+          "key": "255",
+          "line": 3662,
+          "reference": "255",
+          "group": "255",
+          "text": "A, with a taint of negro blood in his veins—known only to himself—loves and is beloved by B, a white girl"
+        },
+        {
+          "key": "718a",
+          "line": 8091,
+          "reference": null,
+          "group": null,
+          "text": "A knows something others do not know, something that proves the greatest obstacle to his enterprising and capable nature · A, believed by all to be a white man, knows there is negro blood in his veins"
+        },
+        {
+          "key": "959",
+          "line": 10332,
+          "reference": "959",
+          "group": "959",
+          "text": "A, with negro blood in his veins, aspires to all the opportunities of the white race"
+        }
+      ],
+      "replay": {
+        "before": {
+          "seed": 0,
+          "group": 0
+        },
+        "after": {
+          "seed": 0,
+          "group": 2
+        }
+      }
+    }
+  },
+  {
+    "key": "720",
+    "id": 720,
+    "b": 20,
+    "line": 8118,
+    "text": "A’s fear that he has inherited the evil traits of an ancestor, A-8, paralyzes his will in enterprise",
+    "context": {
+      "rank": "2b3e9f772b097b8e02a7731af346b520cfad9233014726a925abdff0edb9b139",
+      "chain": [
+        "288",
+        "720",
+        "862"
+      ],
+      "record": 8290,
+      "b": 20,
+      "stages": [
+        {
+          "key": "288",
+          "line": 3970,
+          "reference": "288",
+          "group": "288",
+          "text": "A fears he has inherited the evil traits of an ancestor · A, because he fears he has inherited the evil traits of an ancestor, dares not ask B, the woman he loves, to marry him"
+        },
+        {
+          "key": "720",
+          "line": 8118,
+          "reference": null,
+          "group": null,
+          "text": "A’s fear that he has inherited the evil traits of an ancestor, A-8, paralyzes his will in enterprise"
+        },
+        {
+          "key": "862",
+          "line": 9413,
+          "reference": "862",
+          "group": "862",
+          "text": "A fears he will commit a transgression · A, fearing he will commit a transgression, seeks to emancipate himself from the fear, and from the possibility of doing evil"
+        }
+      ],
+      "replay": {
+        "before": {
+          "seed": 0,
+          "group": 0
+        },
+        "after": {
+          "seed": 0,
+          "group": 0
+        }
+      }
+    }
+  },
+  {
+    "key": "725",
+    "id": 725,
+    "b": 20,
+    "line": 8156,
+    "text": "A seeks to reveal to the authorities the identity of a criminal, A-5, who, so far, has been unsuspected · A, in trying to lodge information with the police against a criminal, A-5, meets with misfortune",
+    "context": null
+  },
+  {
+    "key": "751",
+    "id": 751,
+    "b": 21,
+    "line": 8388,
+    "text": "A, informed that he has only a few months to live, undertakes an unusual enterprise Option 1: A seeks to spend all his money before he dies Option 2: A hurls himself recklessly into perilous situations in the hope of losing his life · A, told that he has only a few months to live, discovers that the doctor was in error and that he still has a long life ahead of him",
+    "context": {
+      "rank": "064db96ca73f5616d7266e21ea75687eff2226671fee0253a63f751be08f7cfe",
+      "chain": [
+        "1210",
+        "751",
+        "918b"
+      ],
+      "record": 8635,
+      "b": 21,
+      "stages": [
+        {
+          "key": "1210",
+          "line": 12574,
+          "reference": "1210",
+          "group": "1210",
+          "text": "A is told by his doctor that he has only three months to live · A, wealthy miser, told by his doctor that he has only three months to live, decides to spend all his money before he dies so none will be left for his heirs"
+        },
+        {
+          "key": "751",
+          "line": 8388,
+          "reference": null,
+          "group": null,
+          "text": "A, informed that he has only a few months to live, undertakes an unusual enterprise Option 1: A seeks to spend all his money before he dies Option 2: A hurls himself recklessly into perilous situations in the hope of losing his life · A, told that he has only a few months to live, discovers that the doctor was in error and that he still has a long life ahead of him"
+        },
+        {
+          "key": "918b",
+          "line": 9946,
+          "reference": "918b",
+          "group": "918b",
+          "text": "A undergoes a tragic experience which results in a beneficial character change"
+        }
+      ],
+      "replay": {
+        "before": {
+          "seed": 0,
+          "group": 1
+        },
+        "after": {
+          "seed": 0,
+          "group": 1
+        }
+      }
+    }
+  },
+  {
+    "key": "753",
+    "id": 753,
+    "b": 21,
+    "line": 8406,
+    "text": "A, seeking to finance himself, gambles with money not his own—and loses it",
+    "context": {
+      "rank": "3623da5a3d2fbe8e9d601d975f5ec92fca8aeab0fe2202dcf7b44f67711fd8ad",
+      "chain": [
+        "484b",
+        "753",
+        "638"
+      ],
+      "record": 8649,
+      "b": 21,
+      "stages": [
+        {
+          "key": "484b",
+          "line": 5847,
+          "reference": "484b",
+          "group": "484b",
+          "text": "A tries in vain to pay the debts incurred by his extravagant wife, B, whom he idolizes · A, facing ruin, seeks to save himself by committing a transgression"
+        },
+        {
+          "key": "753",
+          "line": 8406,
+          "reference": null,
+          "group": null,
+          "text": "A, seeking to finance himself, gambles with money not his own—and loses it"
+        },
+        {
+          "key": "638",
+          "line": 7358,
+          "reference": "638",
+          "group": "638",
+          "text": "A, ruined financially, takes to drink and “dies in his cups”"
+        }
+      ],
+      "replay": {
+        "before": {
+          "seed": 0,
+          "group": 0
+        },
+        "after": {
+          "seed": 0,
+          "group": 1
+        }
+      }
+    }
+  },
+  {
+    "key": "761b",
+    "id": 761,
+    "b": 21,
+    "line": 8467,
+    "text": "A removes a birthmark from the beautiful face of his wife, B, with chemicals · A, seeking to help B, falls into tragic error",
+    "context": {
+      "rank": "10f8001b0c2d84cb78c85b2ecda9ca2dc59ab1b663bf82cf994ba298e1e2ae4f",
+      "chain": [
+        "383",
+        "761b",
+        "416"
+      ],
+      "record": 8721,
+      "b": 21,
+      "stages": [
+        {
+          "key": "383",
+          "line": 4935,
+          "reference": "383",
+          "group": "383",
+          "text": "A’s wife, B, has a birthmark which mars her beauty · Influenced by the thought, A grows discontented, and his love begins to wane"
+        },
+        {
+          "key": "761b",
+          "line": 8467,
+          "reference": null,
+          "group": null,
+          "text": "A removes a birthmark from the beautiful face of his wife, B, with chemicals · A, seeking to help B, falls into tragic error"
+        },
+        {
+          "key": "416",
+          "line": 5222,
+          "reference": "416",
+          "group": "416",
+          "text": "B, wife of A, dies as the result of an enterprise undertaken for her supposed benefit"
+        }
+      ],
+      "replay": {
+        "before": {
+          "seed": 0,
+          "group": 0
+        },
+        "after": {
+          "seed": 0,
+          "group": 1
+        }
+      }
+    }
+  },
+  {
+    "key": "763",
+    "id": 763,
+    "b": 21,
+    "line": 8482,
+    "text": "A, a crook who has acquired wealth, in a quest for happiness returns to his native place to foregather with pals of his younger criminal day · A, a crook, discovers that his pals are all married and “going straight”",
+    "context": {
+      "rank": "343abb2c412d4dd90beae8a607bc3048c524356040c90298e48bb6b0808902a3",
+      "chain": [
+        "1146",
+        "763",
+        "963"
+      ],
+      "record": 8731,
+      "b": 21,
+      "stages": [
+        {
+          "key": "1146",
+          "line": 11996,
+          "reference": "1146",
+          "group": "1146",
+          "text": "A, a crook, in order to carry out a crafty enterprise, disguises himself as a person of wealth and social standing"
+        },
+        {
+          "key": "763",
+          "line": 8482,
+          "reference": null,
+          "group": null,
+          "text": "A, a crook who has acquired wealth, in a quest for happiness returns to his native place to foregather with pals of his younger criminal day · A, a crook, discovers that his pals are all married and “going straight”"
+        },
+        {
+          "key": "963",
+          "line": 10368,
+          "reference": "963",
+          "group": "963",
+          "text": "A discards low ideals for high ideals · A, discarding low ideals for high ideals, struggles in vain to realize his high ideals; but, although baffled in realizing his cherished ambition, he effects a beneficial change in his character"
+        }
+      ],
+      "replay": {
+        "before": {
+          "seed": 0,
+          "group": 0
+        },
+        "after": {
+          "seed": 0,
+          "group": 1
+        }
+      }
+    }
+  },
+  {
+    "key": "770b",
+    "id": 770,
+    "b": 22,
+    "line": 8546,
+    "text": "A, heavily in debt, seeks to save himself from ruin by forging the name of a friend, A-2, to a note",
+    "context": {
+      "rank": "0cbfe4321bf5a3919c4aa54918420fd7c12dcc1c782d5cba888bd76925561bfa",
+      "chain": [
+        "490b",
+        "770b",
+        "649"
+      ],
+      "record": 8778,
+      "b": 22,
+      "stages": [
+        {
+          "key": "490b",
+          "line": 5912,
+          "reference": "490b",
+          "group": "490b",
+          "text": "A, and B, man and wife, are to inherit money from a rich relative, A-2, when a child shall bless their union · A and B, childless, write a rich relative, A-2, that a son has been born to them · A-2 writes A and B that he is coming to see their child; and A and B find it necessary to resort to further simulation"
+        },
+        {
+          "key": "770b",
+          "line": 8546,
+          "reference": null,
+          "group": null,
+          "text": "A, heavily in debt, seeks to save himself from ruin by forging the name of a friend, A-2, to a note"
+        },
+        {
+          "key": "649",
+          "line": 7451,
+          "reference": "649 ch BR-B to A",
+          "group": "649 ch BR-B to A",
+          "text": "B, sister of A, in order to prevent A from bringing dishonor to their family, unintentionally causes his death"
+        }
+      ],
+      "replay": {
+        "before": {
+          "seed": 0,
+          "group": 0
+        },
+        "after": {
+          "seed": 0,
+          "group": 0
+        }
+      }
+    }
+  },
+  {
+    "key": "818a",
+    "id": 818,
+    "b": 15,
+    "line": 9010,
+    "text": "A, well-to-do and of good family, is impersonating a person who is “down and out” · A has been hired by A-4 to circulate an infamous slander against B · A, hired by A-4 to injure B, meets B, his sympathy goes out to her, and he revolts against A-4’s scheme and warns B",
+    "context": {
+      "rank": "1d4d997f57aa7fecb5ec842ac4d23e1825ee374e3713b0f16cc0a5cb5e642bb0",
+      "chain": [
+        "598",
+        "818a",
+        "828"
+      ],
+      "record": 9259,
+      "b": 15,
+      "stages": [
+        {
+          "key": "598",
+          "line": 7020,
+          "reference": "598",
+          "group": "598",
+          "text": "A, an author, impersonates the crook hero of a story he is writing for the purpose of obtaining situations and “local color” · A, a novelist, impersonates the hero of a story he is writing and becomes involved in an unpleasant complication"
+        },
+        {
+          "key": "818a",
+          "line": 9010,
+          "reference": null,
+          "group": null,
+          "text": "A, well-to-do and of good family, is impersonating a person who is “down and out” · A has been hired by A-4 to circulate an infamous slander against B · A, hired by A-4 to injure B, meets B, his sympathy goes out to her, and he revolts against A-4’s scheme and warns B"
+        },
+        {
+          "key": "828",
+          "line": 9120,
+          "reference": "828",
+          "group": "828",
+          "text": "A, working “under cover,” contrives to prove B’s innocence of a certain crime · A, proving B innocent of a certain crime, proves also the guilt of B-5, a criminal whom B physically resembles"
+        }
+      ],
+      "replay": {
+        "before": {
+          "seed": 0,
+          "group": 0
+        },
+        "after": {
+          "seed": 0,
+          "group": 1
+        }
+      }
+    }
+  },
+  {
+    "key": "833",
+    "id": 833,
+    "b": 57,
+    "line": 9165,
+    "text": "A sifts the circumstantial evidence of a crime in an attempt to discover the perpetrator",
+    "context": {
+      "rank": "73332a097bd06f3bb74e5d338750b587e424db41c57549d10d0fb90907e306f4",
+      "chain": [
+        "1334c",
+        "833",
+        "1449"
+      ],
+      "record": 9387,
+      "b": 57,
+      "stages": [
+        {
+          "key": "1334c",
+          "line": 13833,
+          "reference": "1334c",
+          "group": "1334c",
+          "text": "A’s friend, A-2, is mysteriously murdered · A seeks to discover the murderer of his friend, A-2"
+        },
+        {
+          "key": "833",
+          "line": 9165,
+          "reference": null,
+          "group": null,
+          "text": "A sifts the circumstantial evidence of a crime in an attempt to discover the perpetrator"
+        },
+        {
+          "key": "1449",
+          "line": 14987,
+          "reference": "1449",
+          "group": "1449",
+          "text": "A investigates the murder of a friend, A-2 · A, investigating the murder of a friend, A-2, is horrified to discover that all the circumstantial evidence points to himself as the murderer"
+        }
+      ],
+      "replay": {
+        "before": {
+          "seed": 0,
+          "group": 0
+        },
+        "after": {
+          "seed": 0,
+          "group": 2
+        }
+      }
+    }
+  },
+  {
+    "key": "844b",
+    "id": 844,
+    "b": 28,
+    "line": 9264,
+    "text": "B’s friend, B-2, seeks to save A, B’s fiance, from the wiles of a designing woman, B-3, and restore him to B · B’s friend, B-2, seeks to save B’s lover, A, from a designing woman, B-3, by winning A away from B-3",
+    "context": {
+      "rank": "45cbf2a0f0303aa8f2a50cb385ceed84e7ce1107cdf64136f1fc5ca83015f3e9",
+      "chain": [
+        "256",
+        "844b",
+        "243"
+      ],
+      "record": 9527,
+      "b": 28,
+      "stages": [
+        {
+          "key": "256",
+          "line": 3669,
+          "reference": "256",
+          "group": "256",
+          "text": "A, in love with B, leaves B for B-3, a woman who flatters his vanity and whose bold beauty has an appeal for him"
+        },
+        {
+          "key": "844b",
+          "line": 9264,
+          "reference": null,
+          "group": null,
+          "text": "B’s friend, B-2, seeks to save A, B’s fiance, from the wiles of a designing woman, B-3, and restore him to B · B’s friend, B-2, seeks to save B’s lover, A, from a designing woman, B-3, by winning A away from B-3"
+        },
+        {
+          "key": "243",
+          "line": 3560,
+          "reference": "243 ch B-2 to B-3",
+          "group": "243 ch B-2 to B-3",
+          "text": "B, in love with A, rejects his love when she learns that he jilted B-3 B’s dearest friend, to pay attentions to her"
+        }
+      ],
+      "replay": {
+        "before": {
+          "seed": 0,
+          "group": 0
+        },
+        "after": {
+          "seed": 0,
+          "group": 0
+        }
+      }
+    }
+  },
+  {
+    "key": "888",
+    "id": 888,
+    "b": 20,
+    "line": 9688,
+    "text": "A undergoes a strange experience among people hypnotically deluded · A, undergoing a strange experience among people weirdly deluded, discovers the secret of the delusion written in a notebook belonging to A-8, one of the victims who had died. By means of information obtained from the notebook, A succeeds in rescuing the other victims of the delusion",
+    "context": null
+  },
+  {
+    "key": "890",
+    "id": 890,
+    "b": 20,
+    "line": 9705,
+    "text": "B, engaged in carrying out a secret enterprise, finds herself in danger and calls upon a stranger, A-4, for aid",
+    "context": {
+      "rank": "107de1ddd293281cce4fbac7d3120bb9070d15ac46308c98e146fb7388cd0a17",
+      "chain": [
+        "470",
+        "890",
+        "1025"
+      ],
+      "record": 10020,
+      "b": 20,
+      "stages": [
+        {
+          "key": "470",
+          "line": 5719,
+          "reference": "470",
+          "group": "470",
+          "text": "B seeks to escape from her tyrannical husband, A, by running away"
+        },
+        {
+          "key": "890",
+          "line": 9705,
+          "reference": null,
+          "group": null,
+          "text": "B, engaged in carrying out a secret enterprise, finds herself in danger and calls upon a stranger, A-4, for aid"
+        },
+        {
+          "key": "1025",
+          "line": 10930,
+          "reference": "1025",
+          "group": "1025",
+          "text": "B is carrying out a secret enterprise and falls into danger · B, carrying out a secret enterprise and falling into danger, appeals for aid to a stranger, A-4;but A-4 is wary and refuses assistance"
+        }
+      ],
+      "replay": {
+        "before": {
+          "seed": 0,
+          "group": 1
+        },
+        "after": {
+          "seed": 0,
+          "group": 0
+        }
+      }
+    }
+  },
+  {
+    "key": "892",
+    "id": 892,
+    "b": 20,
+    "line": 9719,
+    "text": "B dies of pneumonia brought on by exposure while rescuing B-3 from an accident",
+    "context": {
+      "rank": "447ff06baa0a8a3fedefd8f51074bec219807daca05b8dfd8284353e63c72968",
+      "chain": [
+        "220",
+        "892",
+        "53"
+      ],
+      "record": 10030,
+      "b": 20,
+      "stages": [
+        {
+          "key": "220",
+          "line": 3367,
+          "reference": "220",
+          "group": "220",
+          "text": "A’s friends, A-2, A-2, believe that B, whom A is about to marry, is a woman of immoral character and that A should be restrained"
+        },
+        {
+          "key": "892",
+          "line": 9719,
+          "reference": null,
+          "group": null,
+          "text": "B dies of pneumonia brought on by exposure while rescuing B-3 from an accident"
+        },
+        {
+          "key": "53",
+          "line": 1824,
+          "reference": "53",
+          "group": "53",
+          "text": "A loves B; B dies; and A becomes demented through grief · A thinks B has merely gone away for a time, and spends years in a vain search for her"
+        }
+      ],
+      "replay": {
+        "before": {
+          "seed": 0,
+          "group": 0
+        },
+        "after": {
+          "seed": 0,
+          "group": 0
+        }
+      }
+    }
+  },
+  {
+    "key": "899",
+    "id": 899,
+    "b": 21,
+    "line": 9783,
+    "text": "A is wealthy and avaricious, and happy only when adding to his riches · A, wealthy and avaricious, loses all by grasping for trifling gains",
+    "context": {
+      "rank": "73b91f3492234d796de7495258defc15ef9c3d0eb952a6be0915ccf244845f2f",
+      "chain": [
+        "902",
+        "899",
+        "322b"
+      ],
+      "record": 10087,
+      "b": 21,
+      "stages": [
+        {
+          "key": "902",
+          "line": 9805,
+          "reference": "902",
+          "group": "902",
+          "text": "A has a passion for a certain pastime: Option 1: card games. Option 2: billiards, Option 3: tennis, Option 4: bowlling, and he becomes so absorbed in his trifling game that big events, demanding his immediate attention, are neglected with disastrous results"
+        },
+        {
+          "key": "899",
+          "line": 9783,
+          "reference": null,
+          "group": null,
+          "text": "A is wealthy and avaricious, and happy only when adding to his riches · A, wealthy and avaricious, loses all by grasping for trifling gains"
+        },
+        {
+          "key": "322b",
+          "line": 4275,
+          "reference": "322b",
+          "group": "322b",
+          "text": "A’s love is rejected by B because, as she frankly tells him. he is hard-hearted and has made money his god · B advises A to go away somewhere and try to develop the generous side of his character"
+        }
+      ],
+      "replay": {
+        "before": {
+          "seed": 0,
+          "group": 1
+        },
+        "after": {
+          "seed": 0,
+          "group": 0
+        }
+      }
+    }
+  },
+  {
+    "key": "905",
+    "id": 905,
+    "b": 21,
+    "line": 9827,
+    "text": "A’s pride will not allow him to discontinue benefactions for which his family has long been noted, although his poverty forces him to many shifts of simulation, demands pinching sacrifises, and taxes his ingenuity",
+    "context": {
+      "rank": "74254738a432e8972fdf30a05754be2ae6f34f6235cdd67e7a3d4a8200481554",
+      "chain": [
+        "768",
+        "905",
+        "628"
+      ],
+      "record": 10147,
+      "b": 21,
+      "stages": [
+        {
+          "key": "768",
+          "line": 8526,
+          "reference": "768",
+          "group": "768",
+          "text": "A, with no social distinction whatever, entertains the grandiose delusion that he will be greatly missed if he drops out of society"
+        },
+        {
+          "key": "905",
+          "line": 9827,
+          "reference": null,
+          "group": null,
+          "text": "A’s pride will not allow him to discontinue benefactions for which his family has long been noted, although his poverty forces him to many shifts of simulation, demands pinching sacrifises, and taxes his ingenuity"
+        },
+        {
+          "key": "628",
+          "line": 7279,
+          "reference": "628",
+          "group": "628",
+          "text": "A, in need of money to finance an enterprise, holds up a stage · A, robbing a stage, discovers that B, who knows and recognizes him, is one of the passengers"
+        }
+      ],
+      "replay": {
+        "before": {
+          "seed": 0,
+          "group": 1
+        },
+        "after": {
+          "seed": 0,
+          "group": 0
+        }
+      }
+    }
+  },
+  {
+    "key": "916",
+    "id": 916,
+    "b": 31,
+    "line": 9919,
+    "text": "B, her lot cast in a lonely place, craves excitement as a condition necessary to happiness",
+    "context": {
+      "rank": "4416d721d19be412b527d116179c0805182a458e59b76b69781213ef519f6eda",
+      "chain": [
+        "816b",
+        "916",
+        "694"
+      ],
+      "record": 10260,
+      "b": 31,
+      "stages": [
+        {
+          "key": "816b",
+          "line": 8995,
+          "reference": "816b",
+          "group": "816b",
+          "text": "A’s friend, B, is in a foreign country, alone, homesick and discouraged · B, in a foreign country, unexpectedly meets A, a friend from “home”"
+        },
+        {
+          "key": "916",
+          "line": 9919,
+          "reference": null,
+          "group": null,
+          "text": "B, her lot cast in a lonely place, craves excitement as a condition necessary to happiness"
+        },
+        {
+          "key": "694",
+          "line": 7857,
+          "reference": "694",
+          "group": "694",
+          "text": "B is riding alone through a wilderness country · B, riding alone through a wilderness country, is thrown from her horse and sprains her ankle. The horse runs away, and B is left helpless in an uninhabited region"
+        }
+      ],
+      "replay": {
+        "before": {
+          "seed": 0,
+          "group": 1
+        },
+        "after": {
+          "seed": 0,
+          "group": 3
+        }
+      }
+    }
+  },
+  {
+    "key": "920",
+    "id": 920,
+    "b": 32,
+    "line": 9971,
+    "text": "A, humble and supporting himself by menial tasks, loses a work of art about which there are no marks of identification. The work of art, X, is found and pronounced by connoisseurs to be the production of a master. In the public prints the unknown artist is invited to come forward and receive the honors and wealth to which his genius entitles him. But A’s ideal is “art for art’s sake,” and he will not be tempted",
+    "context": null
+  },
+  {
+    "key": "956",
+    "id": 956,
+    "b": 20,
+    "line": 10293,
+    "text": "B volunteers to nurse a sick person, A-8, when no one else will undertake the work · A-8 is ill of a disease that is contagious and deadly · B, nursing A-8, contracts a contagious disease and dies",
+    "context": null
+  },
+  {
+    "key": "971",
+    "id": 971,
+    "b": 37,
+    "line": 10437,
+    "text": "A believes solitude the greatest of human blessings · A, believing solitude to be the greatest of human blessings, encounters difficulties in his search for it",
+    "context": null
+  },
+  {
+    "key": "1014",
+    "id": 1014,
+    "b": 40,
+    "line": 10821,
+    "text": "A, a cashier responsible for the funds of the firm employing him, is ordered by A-5, junior partner of the firm, to give him secretly a large sum of the firm’s money",
+    "context": {
+      "rank": "2f9c3efc380048d54817a1bfcc7985b30d946416372db0e1dcf02f58f8677b63",
+      "chain": [
+        "171",
+        "1014",
+        "1003"
+      ],
+      "record": 11084,
+      "b": 40,
+      "stages": [
+        {
+          "key": "171",
+          "line": 2889,
+          "reference": "171 ch A-3 to A-5",
+          "group": "171 ch A-3 to A-5",
+          "text": "A, a humble lover, has a rival for the love of B—A-5 who is cultured, polished and a man of the world"
+        },
+        {
+          "key": "1014",
+          "line": 10821,
+          "reference": null,
+          "group": null,
+          "text": "A, a cashier responsible for the funds of the firm employing him, is ordered by A-5, junior partner of the firm, to give him secretly a large sum of the firm’s money"
+        },
+        {
+          "key": "1003",
+          "line": 10720,
+          "reference": "1003",
+          "group": "1003",
+          "text": "A is under an obligation to commit a crime · A, under an obligation to commit a crime, is not a criminal at heart and cannot meet the obligation"
+        }
+      ],
+      "replay": {
+        "before": {
+          "seed": 0,
+          "group": 0
+        },
+        "after": {
+          "seed": 0,
+          "group": 2
+        }
+      }
+    }
+  },
+  {
+    "key": "1050",
+    "id": 1050,
+    "b": 20,
+    "line": 11141,
+    "text": "A is disagreeably surprised when, by chance, he finds stolen jewels in the possession of B",
+    "context": {
+      "rank": "3fc867b83a67d4d8117bfec35dbe021d95b182b4ee57127cb576e49041939d20",
+      "chain": [
+        "524a",
+        "1050",
+        "566b"
+      ],
+      "record": 11392,
+      "b": 20,
+      "stages": [
+        {
+          "key": "524a",
+          "line": 6246,
+          "reference": "524a",
+          "group": "524a",
+          "text": "A, husband of B, has a dangerously reckless passion for gambling in stocks · A, husband of B, is a lawyer with trust funds in his possession; and B fears that he will be tempted to use the trust funds for gambling purposes"
+        },
+        {
+          "key": "1050",
+          "line": 11141,
+          "reference": null,
+          "group": null,
+          "text": "A is disagreeably surprised when, by chance, he finds stolen jewels in the possession of B"
+        },
+        {
+          "key": "566b",
+          "line": 6672,
+          "reference": "566b",
+          "group": "566b",
+          "text": "B, fearing her husband, A, will commit a transgression, pretends herself to commit a transgression · B pretends to be a shoplifter, but has honestly purchased the goods which her horrified husband, A, finds in her possession"
+        }
+      ],
+      "replay": {
+        "before": {
+          "seed": 0,
+          "group": 1
+        },
+        "after": {
+          "seed": 0,
+          "group": 1
+        }
+      }
+    }
+  },
+  {
+    "key": "1053",
+    "id": 1053,
+    "b": 15,
+    "line": 11175,
+    "text": "A hears by chance a familiar name, and the name solves a riddle of the past · A, hearing by chance a familiar name, finds his long-lost son, SN",
+    "context": null
+  },
+  {
+    "key": "1069",
+    "id": 1069,
+    "b": 21,
+    "line": 11311,
+    "text": "B, over the dead body of her daughter, D-B, experiences a psychic revelation that transforms her whole character",
+    "context": {
+      "rank": "85a25fdfdf39ae94383b336ca5d8a7bd3a39491f2703107a416438bfedaa6abc",
+      "chain": [
+        "378",
+        "1069",
+        "410"
+      ],
+      "record": 11552,
+      "b": 21,
+      "stages": [
+        {
+          "key": "378",
+          "line": 4895,
+          "reference": "378",
+          "group": "378",
+          "text": "A, marrying a widow, B, discovers that he has “caught a tartar” and has wedded a domestic tyrant"
+        },
+        {
+          "key": "1069",
+          "line": 11311,
+          "reference": null,
+          "group": null,
+          "text": "B, over the dead body of her daughter, D-B, experiences a psychic revelation that transforms her whole character"
+        },
+        {
+          "key": "410",
+          "line": 5168,
+          "reference": "410",
+          "group": "410",
+          "text": "B has committed a secret transgression in order to help her husband, A · B finds herself in the toils of A-5"
+        }
+      ],
+      "replay": {
+        "before": {
+          "seed": 0,
+          "group": 0
+        },
+        "after": {
+          "seed": 0,
+          "group": 1
+        }
+      }
+    }
+  },
+  {
+    "key": "1075b",
+    "id": 1075,
+    "b": 43,
+    "line": 11366,
+    "text": "A’s admiration for his friend, B, and his desire to please her, inspires him to bring out the best in his nature",
+    "context": {
+      "rank": "5377aa802e31fa957e4dc14aac5a78da8d06490a9b922c8e5ea1130eb888cf6f",
+      "chain": [
+        "857",
+        "1075b",
+        "819"
+      ],
+      "record": 11601,
+      "b": 43,
+      "stages": [
+        {
+          "key": "857",
+          "line": 9379,
+          "reference": "857",
+          "group": "857",
+          "text": "A seeks to achieve emancipation from a fear which dogs his life, shows in his face and manner, and plunges him into misfortune"
+        },
+        {
+          "key": "1075b",
+          "line": 11366,
+          "reference": null,
+          "group": null,
+          "text": "A’s admiration for his friend, B, and his desire to please her, inspires him to bring out the best in his nature"
+        },
+        {
+          "key": "819",
+          "line": 9037,
+          "reference": "819",
+          "group": "819",
+          "text": "A, a burglar, seeks to aid B, who was his friend before he “went to the bad” · A, friend of B, breaks into a building for the purpose of committing a robbery, and finds a trusted employee, A-5, B’s husband, dead at his desk, a defaulter and a suicide. A-5 has left a note explaining his guilt · A, in order to save his friend B from disgrace, destroys a letter that would have proved B’s husband, A-5, a defaulter and a suicide, “blows” a safe and pretends to have committed a robbery"
+        }
+      ],
+      "replay": {
+        "before": {
+          "seed": 0,
+          "group": 0
+        },
+        "after": {
+          "seed": 0,
+          "group": 0
+        }
+      }
+    }
+  },
+  {
+    "key": "1077",
+    "id": 1077,
+    "b": 43,
+    "line": 11383,
+    "text": "A calls at a pawnshop to redeem an object, X, pawned by his friend, A-2, who has died leaving the pledge unredeemed · A has lost the ticket of a pawned object, X. and the pawnbroker will not give up the pledge without cne ticket",
+    "context": {
+      "rank": "012432ee43a9a3fafa0e8f48d7592b9d645d383eee080d3210f886b58ca89a44",
+      "chain": [
+        "1385",
+        "1077",
+        "1384"
+      ],
+      "record": 11610,
+      "b": 43,
+      "stages": [
+        {
+          "key": "1385",
+          "line": 14337,
+          "reference": "1385",
+          "group": "1385",
+          "text": "A’s friend, A-2, has just died suddenly, and the fact is not known to any one but A · A is believed to be his dead friend, A-2, and he leaves those who suppose him to be A-2 with the statement that he “goes to keep a tryst with death”"
+        },
+        {
+          "key": "1077",
+          "line": 11383,
+          "reference": null,
+          "group": null,
+          "text": "A calls at a pawnshop to redeem an object, X, pawned by his friend, A-2, who has died leaving the pledge unredeemed · A has lost the ticket of a pawned object, X. and the pawnbroker will not give up the pledge without cne ticket"
+        },
+        {
+          "key": "1384",
+          "line": 14326,
+          "reference": "1384",
+          "group": "1384",
+          "text": "B buys an object, X, in a pawnshop · B wonders why the pawnbroker, A-9, tries to buy back from her an unredeemed pledge, X, which she bought in his pawnshop"
+        }
+      ],
+      "replay": {
+        "before": {
+          "seed": 0,
+          "group": 0
+        },
+        "after": {
+          "seed": 0,
+          "group": 1
+        }
+      }
+    }
+  },
+  {
+    "key": "1106",
+    "id": 1106,
+    "b": 44,
+    "line": 11626,
+    "text": "B, of an humble station in life, yearns for social prestige · B pretends that she is entertaining a duke, AX",
+    "context": {
+      "rank": "0ff5ab10aa805aec4c95be8983e40075dcdddd5955f638d788329df91b7125bc",
+      "chain": [
+        "766",
+        "1106",
+        "642"
+      ],
+      "record": 11846,
+      "b": 44,
+      "stages": [
+        {
+          "key": "766",
+          "line": 8506,
+          "reference": "766",
+          "group": "766",
+          "text": "B, a plain woman, believes herself surpassingly beautiful · B has a character weakness which proves a bar to many of her enterprises"
+        },
+        {
+          "key": "1106",
+          "line": 11626,
+          "reference": null,
+          "group": null,
+          "text": "B, of an humble station in life, yearns for social prestige · B pretends that she is entertaining a duke, AX"
+        },
+        {
+          "key": "642",
+          "line": 7388,
+          "reference": "642",
+          "group": "642",
+          "text": "B, as a sop to her vanity, borrows a valuable ornament from her wealthy friend, B-2 · B loses a valuable ornament she borrowed from her friend, B-2 · B, and her husband, A, poor, are compelled to labor hard and deny themselves every comfort for years in order to replace a valuable ornament B borrowed from B-2, and lost"
+        }
+      ],
+      "replay": {
+        "before": {
+          "seed": 0,
+          "group": 1
+        },
+        "after": {
+          "seed": 0,
+          "group": 1
+        }
+      }
+    }
+  },
+  {
+    "key": "1130",
+    "id": 1130,
+    "b": 20,
+    "line": 11842,
+    "text": "A a doctor, who is about to leave his office on a night emergency call, is made a prisoner by mysterious strangers, AX, AX, AX, and spirited away",
+    "context": null
+  },
+  {
+    "key": "1137b",
+    "id": 1137,
+    "b": 20,
+    "line": 11907,
+    "text": "B, in poor health, is ordered by her doctor to leave the city and live in the country · B, city bred, undergoes unpleasant experiences when she goes to the country to live",
+    "context": {
+      "rank": "bf92ca15eb85ffffe7fc8f0ef5fc5d75916bae18b30bf95f633ec637188c3be4",
+      "chain": [
+        "872",
+        "1137b",
+        "1118"
+      ],
+      "record": 12142,
+      "b": 20,
+      "stages": [
+        {
+          "key": "872",
+          "line": 9514,
+          "reference": "872",
+          "group": "872",
+          "text": "B fears she is going insane · B, fearing she is going insane, seeks emancipation from the demoralizing fear"
+        },
+        {
+          "key": "1137b",
+          "line": 11907,
+          "reference": null,
+          "group": null,
+          "text": "B, in poor health, is ordered by her doctor to leave the city and live in the country · B, city bred, undergoes unpleasant experiences when she goes to the country to live"
+        },
+        {
+          "key": "1118",
+          "line": 11729,
+          "reference": "1118",
+          "group": "1118",
+          "text": "B, a banker’s wife, trying to subscribe to the social conventions of a farming community, finds her efforts embarrassing and distasteful"
+        }
+      ],
+      "replay": {
+        "before": {
+          "seed": 0,
+          "group": 1
+        },
+        "after": {
+          "seed": 0,
+          "group": 2
+        }
+      }
+    }
+  },
+  {
+    "key": "1161",
+    "id": 1161,
+    "b": 29,
+    "line": 12130,
+    "text": "A, falling in with A-4, a stranger who has been injured in an accident, agrees to take over an enterprise which the accident prevents A-4 from finishing · A, in in order to help A-4, poses as A-4",
+    "context": {
+      "rank": "a673b6e7d30f8ae066932f7292e062dad929dbdb5d6607ca04490eb3e82b770d",
+      "chain": [
+        "707",
+        "1161",
+        "1168"
+      ],
+      "record": 12339,
+      "b": 29,
+      "stages": [
+        {
+          "key": "707",
+          "line": 7987,
+          "reference": "707 tr A & A-4",
+          "group": "707 tr A & A-4",
+          "text": "A-4 asks A, a stranger, to remove a pair of handcuffs from his wrists"
+        },
+        {
+          "key": "1161",
+          "line": 12130,
+          "reference": null,
+          "group": null,
+          "text": "A, falling in with A-4, a stranger who has been injured in an accident, agrees to take over an enterprise which the accident prevents A-4 from finishing · A, in in order to help A-4, poses as A-4"
+        },
+        {
+          "key": "1168",
+          "line": 12207,
+          "reference": "1168 ch A-2 to A-4",
+          "group": "1168 ch A-2 to A-4",
+          "text": "A, inspired by altruistic motives, assumes the name and character of A-4, using A-4’s clothes and other belongings, and seeking to carry out an enterprise begun by A-4 · A, posing as A-4, does not know that A-4 is a transgressor"
+        }
+      ],
+      "replay": {
+        "before": {
+          "seed": 0,
+          "group": 1
+        },
+        "after": {
+          "seed": 0,
+          "group": 1
+        }
+      }
+    }
+  },
+  {
+    "key": "1163c",
+    "id": 1163,
+    "b": 29,
+    "line": 12155,
+    "text": "A’s “double”, A-4, carries out an enterprise as A which A finds disastrous to his own fortunes",
+    "context": null
+  },
+  {
+    "key": "1165",
+    "id": 1165,
+    "b": 47,
+    "line": 12172,
+    "text": "A is an art collector · X1 and X2 are very rare and valuable art objects, the only two in the world · A owns an objet d’art, X1; and he buys X2, as he supposes, which is an exact duplicate of X1, from A-5, only to discover that he has repurchased X1 which the scheming A-5 had stolen from his collection",
+    "context": null
+  },
+  {
+    "key": "1205",
+    "id": 1205,
+    "b": 49,
+    "line": 12516,
+    "text": "B does not know that her brother, BR-B, is dead. She corresponds with a man, A, who pretends to be BR-B · B, after corresponding with A, whom she supposes to be her brother, BR-B, calls on A unannounced and discovers A’s deception",
+    "context": {
+      "rank": "f889a8b300f43977fda5511b61eb1ff8006c18f2ee7b66831f0c79d5be3fae59",
+      "chain": [
+        "1168",
+        "1205",
+        "31"
+      ],
+      "record": 12677,
+      "b": 49,
+      "stages": [
+        {
+          "key": "1168",
+          "line": 12207,
+          "reference": "1168 ch A-2 to BR-B",
+          "group": "1168 ch A-2 to BR-B",
+          "text": "A, inspired by altruistic motives, assumes the name and character of BR-B, using BR-B’s clothes and other belongings, and seeking to carry out an enterprise begun by BR-B · A, posing as BR-B, does not know that BR-B is a transgressor"
+        },
+        {
+          "key": "1205",
+          "line": 12516,
+          "reference": null,
+          "group": null,
+          "text": "B does not know that her brother, BR-B, is dead. She corresponds with a man, A, who pretends to be BR-B · B, after corresponding with A, whom she supposes to be her brother, BR-B, calls on A unannounced and discovers A’s deception"
+        },
+        {
+          "key": "31",
+          "line": 1608,
+          "reference": "31",
+          "group": "31",
+          "text": "B, rescued from an accident by A, whom she does net know, falls in love with him"
+        }
+      ],
+      "replay": {
+        "before": {
+          "seed": 0,
+          "group": 1
+        },
+        "after": {
+          "seed": 0,
+          "group": 1
+        }
+      }
+    }
+  },
+  {
+    "key": "1210",
+    "id": 1210,
+    "b": 50,
+    "line": 12574,
+    "text": "A is told by his doctor that he has only three months to live · A, wealthy miser, told by his doctor that he has only three months to live, decides to spend all his money before he dies so none will be left for his heirs",
+    "context": {
+      "rank": "29a1b55e1534be47093686d9d44bfe0757f6c43406eb57a108e9f7a8517e1c20",
+      "chain": [
+        "898",
+        "1210",
+        "865"
+      ],
+      "record": 12719,
+      "b": 50,
+      "stages": [
+        {
+          "key": "898",
+          "line": 9775,
+          "reference": "898",
+          "group": "898",
+          "text": "A is a selfish person, constantly looking out for “Number One” · A, selfish and miserly, finds that his methods are mistaken and that he is making no progress towards happiness"
+        },
+        {
+          "key": "1210",
+          "line": 12574,
+          "reference": null,
+          "group": null,
+          "text": "A is told by his doctor that he has only three months to live · A, wealthy miser, told by his doctor that he has only three months to live, decides to spend all his money before he dies so none will be left for his heirs"
+        },
+        {
+          "key": "865",
+          "line": 9455,
+          "reference": "865",
+          "group": "865",
+          "text": "A, about to commit an act of folly, is abducted by his friend, A-2, and held a prisoner as the only means of restraining him"
+        }
+      ],
+      "replay": {
+        "before": {
+          "seed": 0,
+          "group": 0
+        },
+        "after": {
+          "seed": 0,
+          "group": 1
+        }
+      }
+    }
+  },
+  {
+    "key": "1237a",
+    "id": 1237,
+    "b": 50,
+    "line": 12834,
+    "text": "A pretends to lead a dissipated life · A pretends that he is “going to the dogs” in order to deceive his mortal enemy, A-3, and lead A-3 to believe he is not to be feared · A, when his mortal enemy, A-3, is lulled by a false sense of security, strikes and kills",
+    "context": {
+      "rank": "0a9b00f441f7086a7daefc5ab9309ce52b1cba4e64220716d7598fccc9783104",
+      "chain": [
+        "1314",
+        "1237a",
+        "1039"
+      ],
+      "record": 12917,
+      "b": 50,
+      "stages": [
+        {
+          "key": "1314",
+          "line": 13633,
+          "reference": "1314",
+          "group": "1314",
+          "text": "A has no personal enmity against A-3, but he is caught in the toils of a family feud and his obligation requires that he kill A-3"
+        },
+        {
+          "key": "1237a",
+          "line": 12834,
+          "reference": null,
+          "group": null,
+          "text": "A pretends to lead a dissipated life · A pretends that he is “going to the dogs” in order to deceive his mortal enemy, A-3, and lead A-3 to believe he is not to be feared · A, when his mortal enemy, A-3, is lulled by a false sense of security, strikes and kills"
+        },
+        {
+          "key": "1039",
+          "line": 11042,
+          "reference": "1039",
+          "group": "1039",
+          "text": "A is seeking the life of A-3, an enemy · A, seeking the life of A-3, follows A-4 with murder in his heart; for A-4, by chance, is wearing the hat and coat of A-3"
+        }
+      ],
+      "replay": {
+        "before": {
+          "seed": 0,
+          "group": 0
+        },
+        "after": {
+          "seed": 0,
+          "group": 0
+        }
+      }
+    }
+  },
+  {
+    "key": "1278a",
+    "id": 1278,
+    "b": 51,
+    "line": 13228,
+    "text": "A, counseled by artful B, makes use of important papers belonging to A-8 in forwarding a certain enterprise",
+    "context": null
+  },
+  {
+    "key": "1282",
+    "id": 1282,
+    "b": 53,
+    "line": 13296,
+    "text": "A, a crook, commits a robbery and escapes in woman’s clothes · A had local fame as a female impersonator; and A-6, a detective, makes use of this fact as a clue in apprehending A for transgression",
+    "context": {
+      "rank": "80294d607777e85d2e256ddc9a8b18aaffd97eb24c957e4be9b402dc9c7f5d92",
+      "chain": [
+        "1093",
+        "1282",
+        "712"
+      ],
+      "record": 13274,
+      "b": 53,
+      "stages": [
+        {
+          "key": "1093",
+          "line": 11508,
+          "reference": "1093 ch A to A-6",
+          "group": "1093 ch A to A-6",
+          "text": "A-6 is considered a very inferior person intellectually · A-6, considered an inferior person intellectually, seeks to solve a mystery that has puzzled the most sagacious Option 1: A-6 cipher message in which the key word, or phrase, suggests its complement, as “abide” suggests “with me,” “silver threads” suggests “gold,” “when you and I were young” suggests “Maggie,” etc. Option 2: A-6 message written in bars of music, the music suggesting words of a song that yield the message."
+        },
+        {
+          "key": "1282",
+          "line": 13296,
+          "reference": null,
+          "group": null,
+          "text": "A, a crook, commits a robbery and escapes in woman’s clothes · A had local fame as a female impersonator; and A-6, a detective, makes use of this fact as a clue in apprehending A for transgression"
+        },
+        {
+          "key": "712",
+          "line": 8035,
+          "reference": "712",
+          "group": "712",
+          "text": "A, a doctor, is a fugitive from justice · A, a doctor who is fleeing from A-6, an officer of the law, by his skill restores sight to A-6, who is temporarily blind"
+        }
+      ],
+      "replay": {
+        "before": {
+          "seed": 0,
+          "group": 0
+        },
+        "after": {
+          "seed": 0,
+          "group": 1
+        }
+      }
+    }
+  },
+  {
+    "key": "1301",
+    "id": 1301,
+    "b": 20,
+    "line": 13519,
+    "text": "A seeks to evade the legal consequences of a crime he has committed",
+    "context": {
+      "rank": "0143514f23ac1de1ea44094e11d3525e926c17aede20aa6c4ff8c9a1515ace28",
+      "chain": [
+        "1282",
+        "1301",
+        "923"
+      ],
+      "record": 13501,
+      "b": 20,
+      "stages": [
+        {
+          "key": "1282",
+          "line": 13296,
+          "reference": "1282",
+          "group": "1282",
+          "text": "A, a crook, commits a robbery and escapes in woman’s clothes · A had local fame as a female impersonator; and A-6, a detective, makes use of this fact as a clue in apprehending A for transgression"
+        },
+        {
+          "key": "1301",
+          "line": 13519,
+          "reference": null,
+          "group": null,
+          "text": "A seeks to evade the legal consequences of a crime he has committed"
+        },
+        {
+          "key": "923",
+          "line": 10006,
+          "reference": "923",
+          "group": "923",
+          "text": "A, a crook, is trying to “go straight” · A, a crook trying to “go straight,” is compelled by A-5. the leader of his old gang, to take part in a criminal enterprise"
+        }
+      ],
+      "replay": {
+        "before": {
+          "seed": 0,
+          "group": 1
+        },
+        "after": {
+          "seed": 0,
+          "group": 3
+        }
+      }
+    }
+  },
+  {
+    "key": "1319a",
+    "id": 1319,
+    "b": 46,
+    "line": 13667,
+    "text": "A, in order to be revenged upon his enemy, A-3, manufactures an infernal machine, X · A sends an infernal machine, X, to his enemy, A-3, and it falls into the hands of A’s friend, A-2",
+    "context": {
+      "rank": "107272d2c17fe62bc58daf2713e59159586887d8e014d015945f48a90abbd24a",
+      "chain": [
+        "567",
+        "1319a",
+        "1344"
+      ],
+      "record": 13701,
+      "b": 46,
+      "stages": [
+        {
+          "key": "567",
+          "line": 6683,
+          "reference": "567 -*",
+          "group": "567 -*",
+          "text": "A’s wife, B, is dishonored (and slain?) by A-3"
+        },
+        {
+          "key": "1319a",
+          "line": 13667,
+          "reference": null,
+          "group": null,
+          "text": "A, in order to be revenged upon his enemy, A-3, manufactures an infernal machine, X · A sends an infernal machine, X, to his enemy, A-3, and it falls into the hands of A’s friend, A-2"
+        },
+        {
+          "key": "1344",
+          "line": 13927,
+          "reference": "1344",
+          "group": "1344",
+          "text": "A has a delusion that he is haunted by A-2 · A believes that the blood of A-2 is on his hands"
+        }
+      ],
+      "replay": {
+        "before": {
+          "seed": 0,
+          "group": 0
+        },
+        "after": {
+          "seed": 0,
+          "group": 1
+        }
+      }
+    }
+  },
+  {
+    "key": "1333b",
+    "id": 1333,
+    "b": 21,
+    "line": 13814,
+    "text": "A, with a hobby for collecting curios, presents B with an old, hand painted miniature · The miniature of a beautiful woman, framed in gold, containing a mechanism by which a needle, steeped in poison, is thrown out of the painted face. The minature to be worn “next the heart”",
+    "context": {
+      "rank": "3a40d1e749e808e45049bf0bece839578855ca9c691b86005fe6b75643dfd42a",
+      "chain": [
+        "1410",
+        "1333b",
+        "1438b"
+      ],
+      "record": 13816,
+      "b": 21,
+      "stages": [
+        {
+          "key": "1410",
+          "line": 14546,
+          "reference": "1410",
+          "group": "1410",
+          "text": "A, endeavoring to solve a mystery, has for his only clue, X, the portrait of a beautiful woman, painted on ivory"
+        },
+        {
+          "key": "1333b",
+          "line": 13814,
+          "reference": null,
+          "group": null,
+          "text": "A, with a hobby for collecting curios, presents B with an old, hand painted miniature · The miniature of a beautiful woman, framed in gold, containing a mechanism by which a needle, steeped in poison, is thrown out of the painted face. The minature to be worn “next the heart”"
+        },
+        {
+          "key": "1438b",
+          "line": 14849,
+          "reference": "1438b ch A to B",
+          "group": "1438b ch A to B",
+          "text": "Option 1: B, unknown to himself, has in his possession an object, X, which, at any moment, may bring disaster or death to him Option 2: B, unaware of his danger, is associating with people, or is ignorantly dealing with deadly circumstances, which may bring upon him a catastrophe at any time"
+        }
+      ],
+      "replay": {
+        "before": {
+          "seed": 0,
+          "group": 0
+        },
+        "after": {
+          "seed": 0,
+          "group": 2
+        }
+      }
+    }
+  },
+  {
+    "key": "1354a",
+    "id": 1354,
+    "b": 21,
+    "line": 14021,
+    "text": "A discovers a magic method for realizing all his wishes but at the expense of years of his life for every wish granted · A, discovering a magic method for wishing and having, makes a last wish that he shall live forever; but his magic fails him, and he dies",
+    "context": {
+      "rank": "4c08aa43166d5d3daadeb0bf1200960c27079cfca12fb643cc78ef51b55d22a7",
+      "chain": [
+        "1441a",
+        "1354a",
+        "1433b"
+      ],
+      "record": 14001,
+      "b": 21,
+      "stages": [
+        {
+          "key": "1441a",
+          "line": 14895,
+          "reference": "1441a",
+          "group": "1441a",
+          "text": "A seeks to discover the secret of Life · A, seeking to discover a great secret, uncovers an unhappy complication"
+        },
+        {
+          "key": "1354a",
+          "line": 14021,
+          "reference": null,
+          "group": null,
+          "text": "A discovers a magic method for realizing all his wishes but at the expense of years of his life for every wish granted · A, discovering a magic method for wishing and having, makes a last wish that he shall live forever; but his magic fails him, and he dies"
+        },
+        {
+          "key": "1433b",
+          "line": 14799,
+          "reference": "1433b",
+          "group": "1433b",
+          "text": "A has a dream so vivid that it seems a part of his waking experience · A has a dream which he conceives to be an actual experience"
+        }
+      ],
+      "replay": {
+        "before": {
+          "seed": 0,
+          "group": 1
+        },
+        "after": {
+          "seed": 0,
+          "group": 1
+        }
+      }
+    }
+  },
+  {
+    "key": "1369",
+    "id": 1369,
+    "b": 50,
+    "line": 14167,
+    "text": "A receives half of an important message, X, and is looking for a stranger, A-4, who has the other half. The message cannot be read until both halves are joined",
+    "context": {
+      "rank": "171a5a1b8aba6d34c8ba987dafe929cbf5f4dfb28a50484081fc4a30797747fa",
+      "chain": [
+        "1382a",
+        "1369",
+        "1286"
+      ],
+      "record": 14136,
+      "b": 50,
+      "stages": [
+        {
+          "key": "1382a",
+          "line": 14303,
+          "reference": "1382a",
+          "group": "1382a",
+          "text": "A comes innocently into possession of an object of mystery, X, highly prized by the person, or the people, who lost it or had it stolen · A suffers weird adventures and undergoes strange dangers when unknown persons seek by stealth to take from A a mysterious object, X, which has come innocently into his possession"
+        },
+        {
+          "key": "1369",
+          "line": 14167,
+          "reference": null,
+          "group": null,
+          "text": "A receives half of an important message, X, and is looking for a stranger, A-4, who has the other half. The message cannot be read until both halves are joined"
+        },
+        {
+          "key": "1286",
+          "line": 13346,
+          "reference": "1286",
+          "group": "1286",
+          "text": "A finds the fly leaf of the Bible owned by his father, F-A · A finds evidence to prove that his father, F-A, is dead"
+        }
+      ],
+      "replay": {
+        "before": {
+          "seed": 0,
+          "group": 0
+        },
+        "after": {
+          "seed": 0,
+          "group": 0
+        }
+      }
+    }
+  },
+  {
+    "key": "1372b",
+    "id": 1372,
+    "b": 50,
+    "line": 14211,
+    "text": "A, as a method of reprisal against his native land, turns traitor in time of war and joins the forces of the enemy",
+    "context": {
+      "rank": "04d17f4b8dcabb225f038185ff202f148dfbf8ea40859b5ddb499d5aa107bd3a",
+      "chain": [
+        "696",
+        "1372b",
+        "919c"
+      ],
+      "record": 14190,
+      "b": 50,
+      "stages": [
+        {
+          "key": "696",
+          "line": 7882,
+          "reference": "696",
+          "group": "696",
+          "text": "A, a patriot, but a wanderer and an outcast, is deprived of all news of his native land"
+        },
+        {
+          "key": "1372b",
+          "line": 14211,
+          "reference": null,
+          "group": null,
+          "text": "A, as a method of reprisal against his native land, turns traitor in time of war and joins the forces of the enemy"
+        },
+        {
+          "key": "919c",
+          "line": 9964,
+          "reference": "919c",
+          "group": "919c",
+          "text": "A, a soldier, is reported “a deserter under fire” · A, a soldier facing a large force of the enemy, fights against overwhelming odds until he is killed"
+        }
+      ],
+      "replay": {
+        "before": {
+          "seed": 0,
+          "group": 1
+        },
+        "after": {
+          "seed": 0,
+          "group": 0
+        }
+      }
+    }
+  },
+  {
+    "key": "1379",
+    "id": 1379,
+    "b": 54,
+    "line": 14278,
+    "text": "A is a man of adventurous nature who seeks to accomplish a dangerous enterprise · A, hearing of a mysterious and dangerous object, X, in a canyon of the lonely mountains, decides to investigate",
+    "context": null
+  },
+  {
+    "key": "1414b",
+    "id": 1414,
+    "b": 58,
+    "line": 14602,
+    "text": "A is carrying out an unusual enterprise · A vanishes mysteriously from a ship in mid-ocean",
+    "context": null
+  },
+  {
+    "key": "1438b",
+    "id": 1438,
+    "b": 20,
+    "line": 14849,
+    "text": "Option 1: A, unknown to himself, has in his possession an object, X, which, at any moment, may bring disaster or death to him Option 2: A, unaware of his danger, is associating with people, or is ignorantly dealing with deadly circumstances, which may bring upon him a catastrophe at any time",
+    "context": {
+      "rank": "0ef457b597e1da909fcaaac2498426383a49f8e8ca63e8d3f54d31b6972d50fd",
+      "chain": [
+        "798",
+        "1438b",
+        "153"
+      ],
+      "record": 14821,
+      "b": 20,
+      "stages": [
+        {
+          "key": "798",
+          "line": 8804,
+          "reference": "798",
+          "group": "798",
+          "text": "A finds an object of mystery, X, seemingly of great value · A highly prizes an object of mystery, X, carries it about with him, and is unaware of the fact that his possession of X is fraught with terrible danger"
+        },
+        {
+          "key": "1438b",
+          "line": 14849,
+          "reference": null,
+          "group": null,
+          "text": "Option 1: A, unknown to himself, has in his possession an object, X, which, at any moment, may bring disaster or death to him Option 2: A, unaware of his danger, is associating with people, or is ignorantly dealing with deadly circumstances, which may bring upon him a catastrophe at any time"
+        },
+        {
+          "key": "153",
+          "line": 2729,
+          "reference": "153",
+          "group": "153",
+          "text": "A, in love with B, has a valuable gift sent to B by a jeweler. · Through error, or by evil intent, packages are transposed; and the gift received by B, as from A, very nearly proves disastrous to A’s love affair"
+        }
+      ],
+      "replay": {
+        "before": {
+          "seed": 0,
+          "group": 1
+        },
+        "after": {
+          "seed": 0,
+          "group": 0
+        }
+      }
+    }
+  },
+  {
+    "key": "1443c",
+    "id": 1443,
+    "b": 20,
+    "line": 14926,
+    "text": "A falls into an old well that has been covered with boards and earth · A, falling into an old well, is unable to extricate himself and dies of his injuries",
+    "context": null
+  }
+]

@@ -1,0 +1,1668 @@
+[
+  {
+    "id": "T1-01",
+    "type": "T1",
+    "left": {
+      "source_row_number": 6102,
+      "route_id": "r_980e513bf0e9dabfe4ed",
+      "P": [
+        "420",
+        "542",
+        "391"
+      ],
+      "source_B": 23,
+      "indexed_C": [
+        1,
+        2
+      ],
+      "stages": [
+        {
+          "P": "420",
+          "source": 5254,
+          "position": "lead_up",
+          "en": "A lives unhappily with his wife, B · A’s marital discontent prompts him to reckless and questionable adventures",
+          "ref": "420",
+          "section": null,
+          "operations": [],
+          "option_numbers": [],
+          "notes": []
+        },
+        {
+          "P": "542",
+          "source": 6424,
+          "position": "main_conflict",
+          "en": "A labors under the mistaken belief that the altruism of his wife, B, is prompted by selfish motives"
+        },
+        {
+          "P": "391",
+          "source": 5014,
+          "position": "carry_on",
+          "en": "A, through mistaken judgment, becomes estranged from his loving wife, B · A has a foolish escapade with B-3, whereby his eyes are opened to his error and folly · A, enlightened and transformed by the revelation of his error, returns humbly to his wife, B",
+          "ref": "391",
+          "section": null,
+          "operations": [],
+          "option_numbers": [],
+          "notes": []
+        }
+      ]
+    },
+    "right": {
+      "source_row_number": 6102,
+      "route_id": "r_980e513bf0e9dabfe4ed",
+      "P": [
+        "420",
+        "542",
+        "391"
+      ],
+      "source_B": 23,
+      "indexed_C": [
+        1,
+        2
+      ],
+      "stages": [
+        {
+          "P": "420",
+          "source": 5254,
+          "position": "lead_up",
+          "en": "A lives unhappily with his wife, B · A’s marital discontent prompts him to reckless and questionable adventures",
+          "ref": "420",
+          "section": null,
+          "operations": [],
+          "option_numbers": [],
+          "notes": []
+        },
+        {
+          "P": "542",
+          "source": 6424,
+          "position": "main_conflict",
+          "en": "A labors under the mistaken belief that the altruism of his wife, B, is prompted by selfish motives"
+        },
+        {
+          "P": "391",
+          "source": 5014,
+          "position": "carry_on",
+          "en": "A, through mistaken judgment, becomes estranged from his loving wife, B · A has a foolish escapade with B-3, whereby his eyes are opened to his error and folly · A, enlightened and transformed by the revelation of his error, returns humbly to his wife, B",
+          "ref": "391",
+          "section": null,
+          "operations": [],
+          "option_numbers": [],
+          "notes": []
+        }
+      ]
+    },
+    "fixed_zh": "夫妻失和、误会妻子行善的动机、认错复合",
+    "change_and_review_zh": "左用丈夫自述，右用贴近丈夫视角的第三人称。两边让读者在同一情节位置获知妻子的真实动机。",
+    "candidate_export_record": {
+      "left_row": 6102,
+      "right_row": 6102
+    }
+  },
+  {
+    "id": "T1-02",
+    "type": "T1",
+    "left": {
+      "source_row_number": 593,
+      "route_id": "r_fc48fd6748140e944be6",
+      "P": [
+        "13a",
+        "36",
+        "58b"
+      ],
+      "source_B": 20,
+      "indexed_C": [
+        4
+      ],
+      "stages": [
+        {
+          "P": "13a",
+          "source": 1371,
+          "position": "lead_up",
+          "en": "B is discouraged regarding her romantic affairs · B, discouraged regarding her love affairs, meets with a “sign” which prophesies her marriage within a year",
+          "ref": "13a",
+          "section": null,
+          "operations": [],
+          "option_numbers": [],
+          "notes": []
+        },
+        {
+          "P": "36",
+          "source": 1643,
+          "position": "main_conflict",
+          "en": "B is attractive, but no man pays her any attention · B, attractive, and humiliated because of her lack of admirers, resorts to simulation to gain contentment"
+        },
+        {
+          "P": "58b",
+          "source": 1878,
+          "position": "carry_on",
+          "en": "B pretends that she is engaged to be married to an imaginary lover, AX, buys herself an engagement ring, and has the betrothal announcement published in a newspaper",
+          "ref": "58a, b",
+          "section": null,
+          "operations": [],
+          "option_numbers": [],
+          "notes": []
+        }
+      ]
+    },
+    "right": {
+      "source_row_number": 593,
+      "route_id": "r_fc48fd6748140e944be6",
+      "P": [
+        "13a",
+        "36",
+        "58b"
+      ],
+      "source_B": 20,
+      "indexed_C": [
+        4
+      ],
+      "stages": [
+        {
+          "P": "13a",
+          "source": 1371,
+          "position": "lead_up",
+          "en": "B is discouraged regarding her romantic affairs · B, discouraged regarding her love affairs, meets with a “sign” which prophesies her marriage within a year",
+          "ref": "13a",
+          "section": null,
+          "operations": [],
+          "option_numbers": [],
+          "notes": []
+        },
+        {
+          "P": "36",
+          "source": 1643,
+          "position": "main_conflict",
+          "en": "B is attractive, but no man pays her any attention · B, attractive, and humiliated because of her lack of admirers, resorts to simulation to gain contentment"
+        },
+        {
+          "P": "58b",
+          "source": 1878,
+          "position": "carry_on",
+          "en": "B pretends that she is engaged to be married to an imaginary lover, AX, buys herself an engagement ring, and has the betrothal announcement published in a newspaper",
+          "ref": "58a, b",
+          "section": null,
+          "operations": [],
+          "option_numbers": [],
+          "notes": []
+        }
+      ]
+    },
+    "fixed_zh": "婚姻预兆、无人追求、虚构未婚夫、自买戒指、登报",
+    "change_and_review_zh": "民国小城换成 1990 年代县城，人称保持。两版都保留报纸订婚启事和女主人公对外宣布婚约的目的。",
+    "candidate_export_record": {
+      "left_row": 593,
+      "right_row": 593
+    }
+  },
+  {
+    "id": "T2-01",
+    "type": "T2",
+    "left": {
+      "source_row_number": 380,
+      "route_id": "r_e23fd6e3b25cb933df1a",
+      "P": [
+        "462",
+        "18",
+        "557a"
+      ],
+      "source_B": 2,
+      "indexed_C": [
+        1,
+        4
+      ],
+      "stages": [
+        {
+          "P": "462",
+          "source": 5656,
+          "position": "lead_up",
+          "en": "A is unhappy with his wife, B-3 · A seeks with firmness to achieve cherished ambitions",
+          "ref": "462 ch B to B-3",
+          "section": null,
+          "operations": [
+            {
+              "type": "change",
+              "changes": [
+                {
+                  "from": "B",
+                  "to": "B-3",
+                  "last": false
+                }
+              ]
+            }
+          ],
+          "option_numbers": [],
+          "notes": []
+        },
+        {
+          "P": "18",
+          "source": 1443,
+          "position": "main_conflict",
+          "en": "A falls in love with B; but A already has a wife, B-3. whom he has never loved, a wife whom he considers it his duty to care for"
+        },
+        {
+          "P": "557a",
+          "source": 6563,
+          "position": "carry_on",
+          "en": "B-3’s husband, A, has a weak heart, and is lured into over-exertion by A-3, B-3 permitting · A dies as the result of a conspiracy between B-3 and A-3, and B-3 suffers remorse",
+          "ref": "557 ch B to B-3",
+          "section": null,
+          "operations": [
+            {
+              "type": "change",
+              "changes": [
+                {
+                  "from": "B",
+                  "to": "B-3",
+                  "last": false
+                }
+              ]
+            }
+          ],
+          "option_numbers": [],
+          "notes": []
+        }
+      ]
+    },
+    "right": {
+      "source_row_number": 371,
+      "route_id": "r_94aedd1ad878cfd20b9a",
+      "P": [
+        "690",
+        "17a",
+        "53"
+      ],
+      "source_B": 2,
+      "indexed_C": [
+        4
+      ],
+      "stages": [
+        {
+          "P": "690",
+          "source": 7829,
+          "position": "lead_up",
+          "en": "A takes a sea voyage in the hope of recovering his health · A, taking a sea voyage, is shipwrecked and cast away on a desert island",
+          "ref": "690",
+          "section": null,
+          "operations": [],
+          "option_numbers": [],
+          "notes": []
+        },
+        {
+          "P": "17a",
+          "source": 1431,
+          "position": "main_conflict",
+          "en": "A, unmarried, and B, married, thrown together in a solitary and lonely environment, fall in love"
+        },
+        {
+          "P": "53",
+          "source": 1824,
+          "position": "carry_on",
+          "en": "A loves B; B dies; and A becomes demented through grief · A thinks B has merely gone away for a time, and spends years in a vain search for her",
+          "ref": "53",
+          "section": null,
+          "operations": [],
+          "option_numbers": [],
+          "notes": []
+        }
+      ]
+    },
+    "fixed_zh": "既有婚姻义务约束恋情 B2，两侧以 C4 为目标",
+    "change_and_review_zh": "恋情开始时，左侧男主人公已婚；右侧男主人公未婚，已婚的是女方。左侧男方遇害，右侧女方身亡后男方因悲伤失去理智。需核验恋情与灾难的因果。",
+    "candidate_export_record": {
+      "left_row": 380,
+      "right_row": 371,
+      "shared_C_indices": [
+        4
+      ],
+      "left_A2_signal": true,
+      "right_A2_signal": false
+    }
+  },
+  {
+    "id": "T2-02",
+    "type": "T2",
+    "left": {
+      "source_row_number": 381,
+      "route_id": "r_86525f23313dc374a310",
+      "P": [
+        "462",
+        "18",
+        "557b"
+      ],
+      "source_B": 2,
+      "indexed_C": [
+        4,
+        6
+      ],
+      "stages": [
+        {
+          "P": "462",
+          "source": 5656,
+          "position": "lead_up",
+          "en": "A is unhappy with his wife, B-3 · A seeks with firmness to achieve cherished ambitions",
+          "ref": "462 ch B to B-3",
+          "section": null,
+          "operations": [
+            {
+              "type": "change",
+              "changes": [
+                {
+                  "from": "B",
+                  "to": "B-3",
+                  "last": false
+                }
+              ]
+            }
+          ],
+          "option_numbers": [],
+          "notes": []
+        },
+        {
+          "P": "18",
+          "source": 1443,
+          "position": "main_conflict",
+          "en": "A falls in love with B; but A already has a wife, B-3. whom he has never loved, a wife whom he considers it his duty to care for"
+        },
+        {
+          "P": "557b",
+          "source": 6569,
+          "position": "carry_on",
+          "en": "B-3, wife of A, elopes with A’s friend, A-2 · B-3, wife of A, and A-2 with whom B-3 is eloping, meet death in an automobile accident",
+          "ref": "557 ch B to B-3",
+          "section": null,
+          "operations": [
+            {
+              "type": "change",
+              "changes": [
+                {
+                  "from": "B",
+                  "to": "B-3",
+                  "last": false
+                }
+              ]
+            }
+          ],
+          "option_numbers": [],
+          "notes": []
+        }
+      ]
+    },
+    "right": {
+      "source_row_number": 373,
+      "route_id": "r_959e2c98ab4881116d33",
+      "P": [
+        "688",
+        "17a",
+        "53"
+      ],
+      "source_B": 2,
+      "indexed_C": [
+        4
+      ],
+      "stages": [
+        {
+          "P": "688",
+          "source": 7815,
+          "position": "lead_up",
+          "en": "A and B find themselves cast away in a desolate, primitive environment where they must fight for their very existence · A and B, strangers to each other, are together thrown into misfortune",
+          "ref": "688",
+          "section": null,
+          "operations": [],
+          "option_numbers": [],
+          "notes": []
+        },
+        {
+          "P": "17a",
+          "source": 1431,
+          "position": "main_conflict",
+          "en": "A, unmarried, and B, married, thrown together in a solitary and lonely environment, fall in love"
+        },
+        {
+          "P": "53",
+          "source": 1824,
+          "position": "carry_on",
+          "en": "A loves B; B dies; and A becomes demented through grief · A thinks B has merely gone away for a time, and spends years in a vain search for her",
+          "ref": "53",
+          "section": null,
+          "operations": [],
+          "option_numbers": [],
+          "notes": []
+        }
+      ]
+    },
+    "fixed_zh": "同上，A2 仍按恋情开始时判断",
+    "change_and_review_zh": "换用不同铺垫和结局。左侧已婚主人公爱上他人，原配与他人私奔时死于车祸；右侧未婚主人公在荒僻之地爱上已婚女子，后来女方死亡。左侧尤其需要接清恋情和原配出走的因果。",
+    "candidate_export_record": {
+      "left_row": 381,
+      "right_row": 373,
+      "shared_C_indices": [
+        4
+      ],
+      "left_A2_signal": true,
+      "right_A2_signal": false
+    }
+  },
+  {
+    "id": "T3-01",
+    "type": "T3",
+    "left": {
+      "source_row_number": 6079,
+      "route_id": "r_6ab88841f62f422e3dd1",
+      "P": [
+        "770a",
+        "540",
+        "571"
+      ],
+      "source_B": 23,
+      "indexed_C": [
+        13
+      ],
+      "stages": [
+        {
+          "P": "770a",
+          "source": 8540,
+          "position": "lead_up",
+          "en": "A is heavily in debt · A, in order to secure money to pay off his pressing obligations, leaves home to take a position at a distance; and he leaves suddenly and mysteriously without telling his creditors he is going",
+          "ref": "770a",
+          "section": null,
+          "operations": [],
+          "option_numbers": [],
+          "notes": []
+        },
+        {
+          "P": "540",
+          "source": 6407,
+          "position": "main_conflict",
+          "en": "A, husband of B, vanishes mysteriously · A, husband of B, and B-3, both vanish mysteriously at the same time · Gossip has it that A, husband of B, has eloped with B-3"
+        },
+        {
+          "P": "571",
+          "source": 6736,
+          "position": "carry_on",
+          "en": "A, mysteriously missing, returns to his home and his wife, B, in a dazed condition, unable to give any explanations",
+          "ref": "571",
+          "section": null,
+          "operations": [],
+          "option_numbers": [],
+          "notes": []
+        }
+      ]
+    },
+    "right": {
+      "source_row_number": 8285,
+      "route_id": "r_ca76f76fd41173c56d73",
+      "P": [
+        "770a",
+        "719a",
+        "571"
+      ],
+      "source_B": 20,
+      "indexed_C": [
+        13
+      ],
+      "stages": [
+        {
+          "P": "770a",
+          "source": 8540,
+          "position": "lead_up",
+          "en": "A is heavily in debt · A, in order to secure money to pay off his pressing obligations, leaves home to take a position at a distance; and he leaves suddenly and mysteriously without telling his creditors he is going",
+          "ref": "770a",
+          "section": null,
+          "operations": [],
+          "option_numbers": [],
+          "notes": []
+        },
+        {
+          "P": "719a",
+          "source": 8105,
+          "position": "main_conflict",
+          "en": "A disappears mysteriously · A, set upon by mysterious persons, AX, AX, AX. in the cellar of his own home, is spirited away through a concealed passage"
+        },
+        {
+          "P": "571",
+          "source": 6736,
+          "position": "carry_on",
+          "en": "A, mysteriously missing, returns to his home and his wife, B, in a dazed condition, unable to give any explanations",
+          "ref": "571",
+          "section": null,
+          "operations": [],
+          "option_numbers": [],
+          "notes": []
+        }
+      ]
+    },
+    "fixed_zh": "已婚主人公、负债离家、回家后说不清失踪原因",
+    "change_and_review_zh": "私奔流言引起猜疑 B23，对照实际绑架 B20。左要让流言改变人物行动，右要接清离家和在自家地窖遇袭的先后。",
+    "candidate_export_record": {
+      "left_row": 6079,
+      "right_row": 8285,
+      "shared_C_indices": [
+        13
+      ]
+    }
+  },
+  {
+    "id": "T3-02",
+    "type": "T3",
+    "left": {
+      "source_row_number": 10413,
+      "route_id": "r_a015a82302aa3cce8355",
+      "P": [
+        "718b",
+        "935",
+        "918b"
+      ],
+      "source_B": 17,
+      "indexed_C": [
+        14
+      ],
+      "stages": [
+        {
+          "P": "718b",
+          "source": 8097,
+          "position": "lead_up",
+          "en": "A is a youth who, sheltered from the world and pampered by doting parents, has no true conception of life and no ability to face its rugged issues · A, callow and inefficient, learns some real truths through hard experience",
+          "ref": "718b",
+          "section": null,
+          "operations": [],
+          "option_numbers": [],
+          "notes": []
+        },
+        {
+          "P": "935",
+          "source": 10114,
+          "position": "main_conflict",
+          "en": "A, penniless, exchanges ten years of servitude for a college education"
+        },
+        {
+          "P": "918b",
+          "source": 9946,
+          "position": "carry_on",
+          "en": "A undergoes a tragic experience which results in a beneficial character change",
+          "ref": "918b",
+          "section": null,
+          "operations": [],
+          "option_numbers": [],
+          "notes": []
+        }
+      ]
+    },
+    "right": {
+      "source_row_number": 7902,
+      "route_id": "r_b7467b987427d96e9c3e",
+      "P": [
+        "718b",
+        "686",
+        "918b"
+      ],
+      "source_B": 19,
+      "indexed_C": [
+        14
+      ],
+      "stages": [
+        {
+          "P": "718b",
+          "source": 8097,
+          "position": "lead_up",
+          "en": "A is a youth who, sheltered from the world and pampered by doting parents, has no true conception of life and no ability to face its rugged issues · A, callow and inefficient, learns some real truths through hard experience",
+          "ref": "718b",
+          "section": null,
+          "operations": [],
+          "option_numbers": [],
+          "notes": []
+        },
+        {
+          "P": "686",
+          "source": 7800,
+          "position": "main_conflict",
+          "en": "A, of gentle birth and breeding, is isolated in a primitive, uninhabited wilderness, and compelled to battle with Nature for his very existence"
+        },
+        {
+          "P": "918b",
+          "source": 9946,
+          "position": "carry_on",
+          "en": "A undergoes a tragic experience which results in a beneficial character change",
+          "ref": "918b",
+          "section": null,
+          "operations": [],
+          "option_numbers": [],
+          "notes": []
+        }
+      ]
+    },
+    "fixed_zh": "被娇惯、未经世事的青年，磨难使品格改变",
+    "change_and_review_zh": "以十年劳作换教育 B17，对照荒野求生 B19。两边的 C14 都需要补足持久而彻底的改变，末段原文只明示变好。",
+    "candidate_export_record": {
+      "left_row": 7902,
+      "right_row": 10413,
+      "shared_C_indices": [
+        14
+      ]
+    }
+  },
+  {
+    "id": "T4-01",
+    "type": "T4",
+    "left": {
+      "source_row_number": 6102,
+      "route_id": "r_980e513bf0e9dabfe4ed",
+      "P": [
+        "420",
+        "542",
+        "391"
+      ],
+      "source_B": 23,
+      "indexed_C": [
+        1,
+        2
+      ],
+      "stages": [
+        {
+          "P": "420",
+          "source": 5254,
+          "position": "lead_up",
+          "en": "A lives unhappily with his wife, B · A’s marital discontent prompts him to reckless and questionable adventures",
+          "ref": "420",
+          "section": null,
+          "operations": [],
+          "option_numbers": [],
+          "notes": []
+        },
+        {
+          "P": "542",
+          "source": 6424,
+          "position": "main_conflict",
+          "en": "A labors under the mistaken belief that the altruism of his wife, B, is prompted by selfish motives"
+        },
+        {
+          "P": "391",
+          "source": 5014,
+          "position": "carry_on",
+          "en": "A, through mistaken judgment, becomes estranged from his loving wife, B · A has a foolish escapade with B-3, whereby his eyes are opened to his error and folly · A, enlightened and transformed by the revelation of his error, returns humbly to his wife, B",
+          "ref": "391",
+          "section": null,
+          "operations": [],
+          "option_numbers": [],
+          "notes": []
+        }
+      ]
+    },
+    "right": {
+      "source_row_number": 6101,
+      "route_id": "r_b31f77d43c54cdb2234f",
+      "P": [
+        "420",
+        "542",
+        "386"
+      ],
+      "source_B": 23,
+      "indexed_C": [
+        1
+      ],
+      "stages": [
+        {
+          "P": "420",
+          "source": 5254,
+          "position": "lead_up",
+          "en": "A lives unhappily with his wife, B · A’s marital discontent prompts him to reckless and questionable adventures",
+          "ref": "420",
+          "section": null,
+          "operations": [],
+          "option_numbers": [],
+          "notes": []
+        },
+        {
+          "P": "542",
+          "source": 6424,
+          "position": "main_conflict",
+          "en": "A labors under the mistaken belief that the altruism of his wife, B, is prompted by selfish motives"
+        },
+        {
+          "P": "386",
+          "source": 4963,
+          "position": "carry_on",
+          "en": "A leaves his devoted, loving wife, B, to take up with B-3, a woman who flatters his vanity · B-3 is wealthy, but shallow; and A, in following her advice, fails miserably in all his undertakings",
+          "ref": "386",
+          "section": null,
+          "operations": [],
+          "option_numbers": [],
+          "notes": []
+        }
+      ]
+    },
+    "fixed_zh": "婚姻失和，丈夫误认妻子行善出于私利",
+    "change_and_review_zh": "同一误会分别走向认错复合 C2、弃妻后事业惨败 C1。",
+    "candidate_export_record": {
+      "left_row": 6101,
+      "right_row": 6102,
+      "left_C_indices": [
+        1
+      ],
+      "right_C_indices": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "id": "T4-02",
+    "type": "T4",
+    "left": {
+      "source_row_number": 6058,
+      "route_id": "r_088ff7771035bbda18b1",
+      "P": [
+        "954",
+        "539a",
+        "391"
+      ],
+      "source_B": 23,
+      "indexed_C": [
+        1,
+        2
+      ],
+      "stages": [
+        {
+          "P": "954",
+          "source": 10272,
+          "position": "lead_up",
+          "en": "A, through erring imagination, becomes discontented with his life and surroundings · A, discontented, in a spirit of revolt seeks to achieve contentment",
+          "ref": "954",
+          "section": null,
+          "operations": [],
+          "option_numbers": [],
+          "notes": []
+        },
+        {
+          "P": "539a",
+          "source": 6394,
+          "position": "main_conflict",
+          "en": "A, husband of B, is the victim of egotistical self-deception and thinks himself a great man · A believes that he is prevented from becoming famous by the jealousy of his wife, B"
+        },
+        {
+          "P": "391",
+          "source": 5014,
+          "position": "carry_on",
+          "en": "A, through mistaken judgment, becomes estranged from his loving wife, B · A has a foolish escapade with B-3, whereby his eyes are opened to his error and folly · A, enlightened and transformed by the revelation of his error, returns humbly to his wife, B",
+          "ref": "391",
+          "section": null,
+          "operations": [],
+          "option_numbers": [],
+          "notes": []
+        }
+      ]
+    },
+    "right": {
+      "source_row_number": 6057,
+      "route_id": "r_2c55fdf6bac39aaabb1f",
+      "P": [
+        "954",
+        "539a",
+        "386"
+      ],
+      "source_B": 23,
+      "indexed_C": [
+        1
+      ],
+      "stages": [
+        {
+          "P": "954",
+          "source": 10272,
+          "position": "lead_up",
+          "en": "A, through erring imagination, becomes discontented with his life and surroundings · A, discontented, in a spirit of revolt seeks to achieve contentment",
+          "ref": "954",
+          "section": null,
+          "operations": [],
+          "option_numbers": [],
+          "notes": []
+        },
+        {
+          "P": "539a",
+          "source": 6394,
+          "position": "main_conflict",
+          "en": "A, husband of B, is the victim of egotistical self-deception and thinks himself a great man · A believes that he is prevented from becoming famous by the jealousy of his wife, B"
+        },
+        {
+          "P": "386",
+          "source": 4963,
+          "position": "carry_on",
+          "en": "A leaves his devoted, loving wife, B, to take up with B-3, a woman who flatters his vanity · B-3 is wealthy, but shallow; and A, in following her advice, fails miserably in all his undertakings",
+          "ref": "386",
+          "section": null,
+          "operations": [],
+          "option_numbers": [],
+          "notes": []
+        }
+      ]
+    },
+    "fixed_zh": "主人公对处境不满，把自己未成名归咎于妻子嫉妒",
+    "change_and_review_zh": "同样比较认错复合 C2、弃妻后事业惨败 C1，这次用另一种误会做共同前提。",
+    "candidate_export_record": {
+      "left_row": 6057,
+      "right_row": 6058,
+      "left_C_indices": [
+        1
+      ],
+      "right_C_indices": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "id": "T5-01",
+    "type": "T5",
+    "left": {
+      "source_row_number": 6102,
+      "route_id": "r_980e513bf0e9dabfe4ed",
+      "P": [
+        "420",
+        "542",
+        "391"
+      ],
+      "source_B": 23,
+      "indexed_C": [
+        1,
+        2
+      ],
+      "stages": [
+        {
+          "P": "420",
+          "source": 5254,
+          "position": "lead_up",
+          "en": "A lives unhappily with his wife, B · A’s marital discontent prompts him to reckless and questionable adventures",
+          "ref": "420",
+          "section": null,
+          "operations": [],
+          "option_numbers": [],
+          "notes": []
+        },
+        {
+          "P": "542",
+          "source": 6424,
+          "position": "main_conflict",
+          "en": "A labors under the mistaken belief that the altruism of his wife, B, is prompted by selfish motives"
+        },
+        {
+          "P": "391",
+          "source": 5014,
+          "position": "carry_on",
+          "en": "A, through mistaken judgment, becomes estranged from his loving wife, B · A has a foolish escapade with B-3, whereby his eyes are opened to his error and folly · A, enlightened and transformed by the revelation of his error, returns humbly to his wife, B",
+          "ref": "391",
+          "section": null,
+          "operations": [],
+          "option_numbers": [],
+          "notes": []
+        }
+      ]
+    },
+    "right": {
+      "source_row_number": 6058,
+      "route_id": "r_088ff7771035bbda18b1",
+      "P": [
+        "954",
+        "539a",
+        "391"
+      ],
+      "source_B": 23,
+      "indexed_C": [
+        1,
+        2
+      ],
+      "stages": [
+        {
+          "P": "954",
+          "source": 10272,
+          "position": "lead_up",
+          "en": "A, through erring imagination, becomes discontented with his life and surroundings · A, discontented, in a spirit of revolt seeks to achieve contentment",
+          "ref": "954",
+          "section": null,
+          "operations": [],
+          "option_numbers": [],
+          "notes": []
+        },
+        {
+          "P": "539a",
+          "source": 6394,
+          "position": "main_conflict",
+          "en": "A, husband of B, is the victim of egotistical self-deception and thinks himself a great man · A believes that he is prevented from becoming famous by the jealousy of his wife, B"
+        },
+        {
+          "P": "391",
+          "source": 5014,
+          "position": "carry_on",
+          "en": "A, through mistaken judgment, becomes estranged from his loving wife, B · A has a foolish escapade with B-3, whereby his eyes are opened to his error and folly · A, enlightened and transformed by the revelation of his error, returns humbly to his wife, B",
+          "ref": "391",
+          "section": null,
+          "operations": [],
+          "option_numbers": [],
+          "notes": []
+        }
+      ]
+    },
+    "fixed_zh": "A2／B23／C2，末段都认错复合",
+    "change_and_review_zh": "前置和核心都变。左边误判妻子行善的动机，右边误以为妻子嫉妒并阻碍自己成名。两边的误判都要实际推动纠葛。",
+    "candidate_export_record": {
+      "left_row": 6058,
+      "right_row": 6102,
+      "shared_C_indices": [
+        1,
+        2
+      ],
+      "flags": [
+        "lead_and_core_differ"
+      ]
+    }
+  },
+  {
+    "id": "T5-02",
+    "type": "T5",
+    "left": {
+      "source_row_number": 6101,
+      "route_id": "r_b31f77d43c54cdb2234f",
+      "P": [
+        "420",
+        "542",
+        "386"
+      ],
+      "source_B": 23,
+      "indexed_C": [
+        1
+      ],
+      "stages": [
+        {
+          "P": "420",
+          "source": 5254,
+          "position": "lead_up",
+          "en": "A lives unhappily with his wife, B · A’s marital discontent prompts him to reckless and questionable adventures",
+          "ref": "420",
+          "section": null,
+          "operations": [],
+          "option_numbers": [],
+          "notes": []
+        },
+        {
+          "P": "542",
+          "source": 6424,
+          "position": "main_conflict",
+          "en": "A labors under the mistaken belief that the altruism of his wife, B, is prompted by selfish motives"
+        },
+        {
+          "P": "386",
+          "source": 4963,
+          "position": "carry_on",
+          "en": "A leaves his devoted, loving wife, B, to take up with B-3, a woman who flatters his vanity · B-3 is wealthy, but shallow; and A, in following her advice, fails miserably in all his undertakings",
+          "ref": "386",
+          "section": null,
+          "operations": [],
+          "option_numbers": [],
+          "notes": []
+        }
+      ]
+    },
+    "right": {
+      "source_row_number": 6057,
+      "route_id": "r_2c55fdf6bac39aaabb1f",
+      "P": [
+        "954",
+        "539a",
+        "386"
+      ],
+      "source_B": 23,
+      "indexed_C": [
+        1
+      ],
+      "stages": [
+        {
+          "P": "954",
+          "source": 10272,
+          "position": "lead_up",
+          "en": "A, through erring imagination, becomes discontented with his life and surroundings · A, discontented, in a spirit of revolt seeks to achieve contentment",
+          "ref": "954",
+          "section": null,
+          "operations": [],
+          "option_numbers": [],
+          "notes": []
+        },
+        {
+          "P": "539a",
+          "source": 6394,
+          "position": "main_conflict",
+          "en": "A, husband of B, is the victim of egotistical self-deception and thinks himself a great man · A believes that he is prevented from becoming famous by the jealousy of his wife, B"
+        },
+        {
+          "P": "386",
+          "source": 4963,
+          "position": "carry_on",
+          "en": "A leaves his devoted, loving wife, B, to take up with B-3, a woman who flatters his vanity · B-3 is wealthy, but shallow; and A, in following her advice, fails miserably in all his undertakings",
+          "ref": "386",
+          "section": null,
+          "operations": [],
+          "option_numbers": [],
+          "notes": []
+        }
+      ]
+    },
+    "fixed_zh": "A2／B23／C1，末段都走向事业惨败",
+    "change_and_review_zh": "重复上组的前置与核心变化，将两边共同结局设为事业惨败。",
+    "candidate_export_record": {
+      "left_row": 6057,
+      "right_row": 6101,
+      "shared_C_indices": [
+        1
+      ],
+      "flags": [
+        "lead_and_core_differ"
+      ]
+    }
+  },
+  {
+    "id": "T6-01",
+    "type": "T6",
+    "left": {
+      "source_row_number": 3461,
+      "route_id": "r_ddbefab684c4c89b143c",
+      "P": [
+        "250",
+        "272",
+        "55"
+      ],
+      "source_B": 2,
+      "indexed_C": [
+        1
+      ],
+      "stages": [
+        {
+          "P": "250",
+          "source": 3619,
+          "position": "lead_up",
+          "en": "B is in love with A, but A avoids women, believing them all tempters of Satan",
+          "ref": "250",
+          "section": null,
+          "operations": [],
+          "option_numbers": [],
+          "notes": []
+        },
+        {
+          "P": "272",
+          "source": 3824,
+          "position": "main_conflict",
+          "en": "A falls in love with B, after taking vows that forbid marriage, or love of woman"
+        },
+        {
+          "P": "55",
+          "source": 1849,
+          "position": "carry_on",
+          "en": "A really loves B, although he has taken vows that prohibit love for woman. A lives to regret his vows",
+          "ref": "55",
+          "section": null,
+          "operations": [],
+          "option_numbers": [],
+          "notes": []
+        }
+      ]
+    },
+    "right": {
+      "source_row_number": 3532,
+      "route_id": "r_a96e45f0a7502d19b4b7",
+      "P": [
+        "420",
+        "279",
+        "321a"
+      ],
+      "source_B": 2,
+      "indexed_C": [
+        1
+      ],
+      "stages": [
+        {
+          "P": "420",
+          "source": 5254,
+          "position": "lead_up",
+          "en": "A lives unhappily with his wife, B-3 · A’s marital discontent prompts him to reckless and questionable adventures",
+          "ref": "420 ch B to B-3",
+          "section": null,
+          "operations": [
+            {
+              "type": "change",
+              "changes": [
+                {
+                  "from": "B",
+                  "to": "B-3",
+                  "last": false
+                }
+              ]
+            }
+          ],
+          "option_numbers": [],
+          "notes": []
+        },
+        {
+          "P": "279",
+          "source": 3873,
+          "position": "main_conflict",
+          "en": "B, unmarried, falls in love with A, married · B, unmarried, falling in love with A, husband of B-3, is overcome with remorse. B flees from A and from the world to a solitary spot where she seeks to do penance and obtain a spiritual victory over her evil nature"
+        },
+        {
+          "P": "321a",
+          "source": 4258,
+          "position": "carry_on",
+          "en": "A tries philosophically to make the best of fate when B, the woman he loves, refuses him",
+          "ref": "321",
+          "section": null,
+          "operations": [],
+          "option_numbers": [],
+          "notes": []
+        }
+      ]
+    },
+    "fixed_zh": "局部粗类 b 都是既有义务约束恋爱",
+    "change_and_review_zh": "P272 是立过禁爱誓愿后动情；P279 是爱上已婚者后因内疚退避。右侧原配 B-3 和恋爱对象 B 是两人。",
+    "candidate_export_record": {
+      "left_row": 3461,
+      "right_row": 3532,
+      "source_B": 2
+    }
+  },
+  {
+    "id": "T6-02",
+    "type": "T6",
+    "left": {
+      "source_row_number": 12489,
+      "route_id": "r_43a99ba67e477b226e50",
+      "P": [
+        "610",
+        "1176",
+        "1142b"
+      ],
+      "source_B": 49,
+      "indexed_C": [
+        2
+      ],
+      "stages": [
+        {
+          "P": "610",
+          "source": 7128,
+          "position": "lead_up",
+          "en": "A is a fugitive from justice, hunted by A-6, an officer of the law · A is in a trap in the town of X. He can escape only by passing through the towns of Y or Z, and detectives, A-6 and A-6, are watching for him in both places",
+          "ref": "610",
+          "section": null,
+          "operations": [],
+          "option_numbers": [],
+          "notes": []
+        },
+        {
+          "P": "1176",
+          "source": 12281,
+          "position": "main_conflict",
+          "en": "A, a crook, is trapped and surrounded by officers of the law, A-6, A-6, A-6 · A, a crook trapped and surrounded by officers of the law, A-6, A-6, A-6, escapes by pretending to be another A-6 who is hunting for himself"
+        },
+        {
+          "P": "1142b",
+          "source": 11962,
+          "position": "carry_on",
+          "en": "A is mistakenly supposed to have met his death in a storm · A, a fugitive from justice, supposed to be dead, assumes an alias and escapes to a distant place",
+          "ref": "1142b",
+          "section": null,
+          "operations": [],
+          "option_numbers": [],
+          "notes": []
+        }
+      ]
+    },
+    "right": {
+      "source_row_number": 12532,
+      "route_id": "r_c75a6c0f3e492ba045bd",
+      "P": [
+        "608",
+        "1182",
+        "1199"
+      ],
+      "source_B": 49,
+      "indexed_C": [
+        9
+      ],
+      "stages": [
+        {
+          "P": "608",
+          "source": 7113,
+          "position": "lead_up",
+          "en": "A, in a strange part of the country, is arrested by the police as a criminal “suspect” · A, arrested by the police as a criminal “suspect”, has in his possession a satchel, innocently come by. The satchel, X, is found to contain burglar’s tools",
+          "ref": "608",
+          "section": null,
+          "operations": [],
+          "option_numbers": [],
+          "notes": []
+        },
+        {
+          "P": "1182",
+          "source": 12328,
+          "position": "main_conflict",
+          "en": "A, through no fault of his own, is estranged from his parents, F-A and M-A · A, estranged from his parents, F-A and M-A, effects a reconciliation with them by proving his worth in an assumed character as an Unknown"
+        },
+        {
+          "P": "1199",
+          "source": 12463,
+          "position": "carry_on",
+          "en": "A is a wanderer “under a cloud” who returns as an Unknown to his home town, scene of his youthful transgressions · A, returning to his home town as an Unknown, prevents a bank holdup",
+          "ref": "1199",
+          "section": null,
+          "operations": [],
+          "option_numbers": [],
+          "notes": []
+        }
+      ]
+    },
+    "fixed_zh": "局部粗类 b 都是用假身份推进事务",
+    "change_and_review_zh": "P1176 冒充警察脱身；P1182 以陌生人身份向父母证明自己的价值，促成和解。监督范围是两侧核心。",
+    "candidate_export_record": {
+      "left_row": 12489,
+      "right_row": 12532,
+      "source_B": 49
+    }
+  },
+  {
+    "id": "T7-01",
+    "type": "T7",
+    "left": {
+      "source_row_number": 593,
+      "route_id": "r_fc48fd6748140e944be6",
+      "P": [
+        "13a",
+        "36",
+        "58b"
+      ],
+      "source_B": 20,
+      "indexed_C": [
+        4
+      ],
+      "stages": [
+        {
+          "P": "13a",
+          "source": 1371,
+          "position": "lead_up",
+          "en": "B is discouraged regarding her romantic affairs · B, discouraged regarding her love affairs, meets with a “sign” which prophesies her marriage within a year",
+          "ref": "13a",
+          "section": null,
+          "operations": [],
+          "option_numbers": [],
+          "notes": []
+        },
+        {
+          "P": "36",
+          "source": 1643,
+          "position": "main_conflict",
+          "en": "B is attractive, but no man pays her any attention · B, attractive, and humiliated because of her lack of admirers, resorts to simulation to gain contentment"
+        },
+        {
+          "P": "58b",
+          "source": 1878,
+          "position": "carry_on",
+          "en": "B pretends that she is engaged to be married to an imaginary lover, AX, buys herself an engagement ring, and has the betrothal announcement published in a newspaper",
+          "ref": "58a, b",
+          "section": null,
+          "operations": [],
+          "option_numbers": [],
+          "notes": []
+        }
+      ]
+    },
+    "right": {
+      "source_row_number": 1017,
+      "route_id": "r_d18720cc018adab2a51b",
+      "P": [
+        "143",
+        "71b",
+        "58b"
+      ],
+      "source_B": 50,
+      "indexed_C": [
+        4
+      ],
+      "stages": [
+        {
+          "P": "143",
+          "source": 2639,
+          "position": "lead_up",
+          "en": "B has so many lovers that she has no time to give to any one or anything else",
+          "ref": "143",
+          "section": null,
+          "operations": [],
+          "option_numbers": [],
+          "notes": []
+        },
+        {
+          "P": "71b",
+          "source": 1995,
+          "position": "main_conflict",
+          "en": "B, in order to escape annoying manifestations of love, resorts to simulation"
+        },
+        {
+          "P": "58b",
+          "source": 1878,
+          "position": "carry_on",
+          "en": "B pretends that she is engaged to be married to an imaginary lover, AX, buys herself an engagement ring, and has the betrothal announcement published in a newspaper",
+          "ref": "58a, b, c",
+          "section": null,
+          "operations": [],
+          "option_numbers": [],
+          "notes": []
+        }
+      ]
+    },
+    "fixed_zh": "同一 P58b，女主人公虚构未婚夫、自买戒指并登报",
+    "change_and_review_zh": "左边因无人追求感到难堪，右边想摆脱过多且不受欢迎的追求。",
+    "candidate_export_record": {
+      "left_row": 593,
+      "right_row": 1017,
+      "P": "58b",
+      "left_position": "carry_on",
+      "right_position": "carry_on"
+    }
+  },
+  {
+    "id": "T7-02",
+    "type": "T7",
+    "left": {
+      "source_row_number": 6102,
+      "route_id": "r_980e513bf0e9dabfe4ed",
+      "P": [
+        "420",
+        "542",
+        "391"
+      ],
+      "source_B": 23,
+      "indexed_C": [
+        1,
+        2
+      ],
+      "stages": [
+        {
+          "P": "420",
+          "source": 5254,
+          "position": "lead_up",
+          "en": "A lives unhappily with his wife, B · A’s marital discontent prompts him to reckless and questionable adventures",
+          "ref": "420",
+          "section": null,
+          "operations": [],
+          "option_numbers": [],
+          "notes": []
+        },
+        {
+          "P": "542",
+          "source": 6424,
+          "position": "main_conflict",
+          "en": "A labors under the mistaken belief that the altruism of his wife, B, is prompted by selfish motives"
+        },
+        {
+          "P": "391",
+          "source": 5014,
+          "position": "carry_on",
+          "en": "A, through mistaken judgment, becomes estranged from his loving wife, B · A has a foolish escapade with B-3, whereby his eyes are opened to his error and folly · A, enlightened and transformed by the revelation of his error, returns humbly to his wife, B",
+          "ref": "391",
+          "section": null,
+          "operations": [],
+          "option_numbers": [],
+          "notes": []
+        }
+      ]
+    },
+    "right": {
+      "source_row_number": 4779,
+      "route_id": "r_72a064086f4ab103e5e0",
+      "P": [
+        "406",
+        "420",
+        "429a"
+      ],
+      "source_B": 50,
+      "indexed_C": [
+        4
+      ],
+      "stages": [
+        {
+          "P": "406",
+          "source": 5141,
+          "position": "lead_up",
+          "en": "B, just married to A, tells A she does not love him · B informs her husband, A, that she married him from pique and because A-3, the man she loves, married B-3",
+          "ref": "406",
+          "section": null,
+          "operations": [],
+          "option_numbers": [],
+          "notes": []
+        },
+        {
+          "P": "420",
+          "source": 5254,
+          "position": "main_conflict",
+          "en": "A lives unhappily with his wife, B · A’s marital discontent prompts him to reckless and questionable adventures"
+        },
+        {
+          "P": "429a",
+          "source": 5342,
+          "position": "carry_on",
+          "en": "A, married to B, is impelled by an unusual motive to drop out of sight, lose his personality and go adventuring in the under-world",
+          "ref": "429a",
+          "section": null,
+          "operations": [],
+          "option_numbers": [],
+          "notes": []
+        }
+      ]
+    },
+    "fixed_zh": "同一 P420，丈夫因婚姻失和而冒险",
+    "change_and_review_zh": "P420 在左边作前置，在右边作核心。右边需将冒险的决定与 429a 的实际出走分开。",
+    "candidate_export_record": {
+      "left_row": 4779,
+      "right_row": 6102,
+      "P": "420",
+      "left_position": "main_conflict",
+      "right_position": "lead_up"
+    }
+  },
+  {
+    "id": "T8-01",
+    "type": "T8",
+    "left": {
+      "source_row_number": 8479,
+      "route_id": "r_3f1874828abd97921aec",
+      "P": [
+        "470",
+        "737b",
+        "645"
+      ],
+      "source_B": 20,
+      "indexed_C": [
+        1
+      ],
+      "stages": [
+        {
+          "P": "470",
+          "source": 5719,
+          "position": "lead_up",
+          "en": "B seeks to escape from her tyrannical husband, A, by running away",
+          "ref": "470",
+          "section": null,
+          "operations": [],
+          "option_numbers": [],
+          "notes": []
+        },
+        {
+          "P": "737b",
+          "source": 8263,
+          "position": "main_conflict",
+          "en": "B, in a large city hotel, returns at night from her bath and, through error, enters through an unlocked door into a room which proves to be not her own · B finds that the knob and lock on the door of a hotel room are in disrepair: the lock apparently locks itself, and the knob will not turn"
+        },
+        {
+          "P": "645",
+          "source": 7417,
+          "position": "carry_on",
+          "en": "B finds herself, innocently and through error, a prisoner at night in a bedroom not her own · B, caught innocently in a compromising situation, discovers a state of affairs that renders her dilemma tragic",
+          "ref": "645",
+          "section": null,
+          "operations": [],
+          "option_numbers": [],
+          "notes": []
+        }
+      ]
+    },
+    "right": {
+      "source_row_number": 8485,
+      "route_id": "r_cd87f13586f6eab4a877",
+      "P": [
+        "470",
+        "737c",
+        "645"
+      ],
+      "source_B": 20,
+      "indexed_C": [
+        1
+      ],
+      "stages": [
+        {
+          "P": "470",
+          "source": 5719,
+          "position": "lead_up",
+          "en": "B seeks to escape from her tyrannical husband, A, by running away",
+          "ref": "470",
+          "section": null,
+          "operations": [],
+          "option_numbers": [],
+          "notes": []
+        },
+        {
+          "P": "737c",
+          "source": 8270,
+          "position": "main_conflict",
+          "en": "B, near-sighted, unsophisticated, on leaving her room in a big city hotel, ties a black ribbon to the doorknob so she can easily find the door on her return · CH, a child, playing in the corridor of a big city hotel, transfers a black ribbon from the knob of B’s door to that of A"
+        },
+        {
+          "P": "645",
+          "source": 7417,
+          "position": "carry_on",
+          "en": "B finds herself, innocently and through error, a prisoner at night in a bedroom not her own · B, caught innocently in a compromising situation, discovers a state of affairs that renders her dilemma tragic",
+          "ref": "645",
+          "section": null,
+          "operations": [],
+          "option_numbers": [],
+          "notes": []
+        }
+      ]
+    },
+    "fixed_zh": "离开丈夫、酒店处境、误入客房后被困",
+    "change_and_review_zh": "左边直接认错门；右边小孩把寻房丝带移到另一扇门。两版保持被困条件一致，右边的误入结果由后续承接。",
+    "candidate_export_record": {
+      "left_row": 8479,
+      "right_row": 8485,
+      "flags": [
+        "same_number_variants"
+      ]
+    }
+  },
+  {
+    "id": "T8-02",
+    "type": "T8",
+    "left": {
+      "source_row_number": 11498,
+      "route_id": "r_10ee972bb2e6f1fd3ff4",
+      "P": [
+        "311",
+        "1062",
+        "839"
+      ],
+      "source_B": 21,
+      "indexed_C": [
+        10
+      ],
+      "stages": [
+        {
+          "P": "311",
+          "source": 4181,
+          "position": "lead_up",
+          "en": "B’s parents, F-B and M-B, disapprove of A, B’s lover, because of his lack of enterprise",
+          "ref": "311",
+          "section": null,
+          "operations": [],
+          "option_numbers": [],
+          "notes": []
+        },
+        {
+          "P": "1062",
+          "source": 11254,
+          "position": "main_conflict",
+          "en": "A is so content with what he has that any impulse toward enterprise is throttled"
+        },
+        {
+          "P": "839",
+          "source": 9214,
+          "position": "carry_on",
+          "en": "A-2 seeks to correct a character weakness in his friend, A · A-2 seeks to correct a character weakness in his friend, A, by telling him a story which subtly suggests a method of self-correction",
+          "ref": "839 tr A & A-2",
+          "section": null,
+          "operations": [
+            {
+              "type": "transpose",
+              "from": "A",
+              "to": "A-2"
+            }
+          ],
+          "option_numbers": [],
+          "notes": []
+        }
+      ]
+    },
+    "right": {
+      "source_row_number": 11505,
+      "route_id": "r_bbbb865ce221b8ceed81",
+      "P": [
+        "311",
+        "1063",
+        "839"
+      ],
+      "source_B": 21,
+      "indexed_C": [
+        10
+      ],
+      "stages": [
+        {
+          "P": "311",
+          "source": 4181,
+          "position": "lead_up",
+          "en": "B’s parents, F-B and M-B, disapprove of A, B’s lover, because of his lack of enterprise",
+          "ref": "311",
+          "section": null,
+          "operations": [],
+          "option_numbers": [],
+          "notes": []
+        },
+        {
+          "P": "1063",
+          "source": 11260,
+          "position": "main_conflict",
+          "en": "A’s mistaken ideals are an obstacle to his advancement · A’s ideal of labor is to do just enough to “get by” and hold his job"
+        },
+        {
+          "P": "839",
+          "source": 9214,
+          "position": "carry_on",
+          "en": "A-2 seeks to correct a character weakness in his friend, A · A-2 seeks to correct a character weakness in his friend, A, by telling him a story which subtly suggests a method of self-correction",
+          "ref": "839 tr A & A-2",
+          "section": null,
+          "operations": [
+            {
+              "type": "transpose",
+              "from": "A",
+              "to": "A-2"
+            }
+          ],
+          "option_numbers": [],
+          "notes": []
+        }
+      ]
+    },
+    "fixed_zh": "恋人的父母嫌他不进取，朋友讲故事劝他改变",
+    "change_and_review_zh": "左侧是满足现状而缺乏进取动机，右侧是认定工作只须做到能保住饭碗。两种状态可以共存，这组用于审阅能否写出明确区别。",
+    "candidate_export_record": {
+      "left_row": 11498,
+      "right_row": 11505
+    }
+  }
+]

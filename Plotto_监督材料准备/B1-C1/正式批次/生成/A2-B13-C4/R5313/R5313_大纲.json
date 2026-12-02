@@ -1,0 +1,176 @@
+{
+  "chain": [
+    "495",
+    "466b",
+    "524b"
+  ],
+  "records": [
+    {
+      "row_number": 5313,
+      "B": 13,
+      "C": [
+        4
+      ],
+      "stages": [
+        {
+          "P": "495",
+          "source": 5965,
+          "ref": "495 ch A-3 to A-7",
+          "ref_group": "495 ch A-3 to A-7",
+          "ref_line": 5688,
+          "operations": [
+            {
+              "type": "change",
+              "changes": [
+                {
+                  "from": "A-3",
+                  "to": "A-7",
+                  "last": false
+                }
+              ]
+            }
+          ],
+          "en": "B, wife of A, falls in love with young and reckless A-7",
+          "zh": "B， A 的妻子，爱上了年轻鲁莽的 A-7。",
+          "reviewed": true
+        },
+        {
+          "P": "466b",
+          "source": 5688,
+          "en": "B, young wife of elderly A, has an intrigue with a servant of A’s, A-7 · A is ill and about to die; B, his wife, could save him, but she will not",
+          "zh": "年迈的 A 娶了年轻的 B，B 却和 A 的仆人 A-7 有了私情 · A 病重将死； B，他的妻子，可以救他，但她不会。",
+          "reviewed": true
+        },
+        {
+          "P": "524b",
+          "source": 6252,
+          "ref": "524b",
+          "ref_group": "524b",
+          "ref_line": 5691,
+          "en": "A, elderly husband of youthful B, will die if a limb is not amputated · A refuses to have a limb amputated, preferring “to die in one piece.” B, his wife, upholds him in his determination",
+          "zh": "A 是年轻女子 B 的年迈丈夫，如果不截肢就会死 · A 拒绝截肢，宁愿「保全身体而死」。妻子 B 支持 A 的决定。",
+          "reviewed": true
+        }
+      ],
+      "outline": {
+        "title": "全尸",
+        "target_C": 4,
+        "adaptation_constraints": [
+          "在前置或核心情节交代原书证据中的已婚人物、其配偶及婚姻状态。原书证据：A is ill and about to die; B, his wife",
+          "写清谁在用什么计谋摆脱哪种厄运，并交代计谋如何改变局势。",
+          "结尾写清源于该行动的灾难怎样实际发生，以及它落在谁身上。",
+          "采用原书选段和换角关系；如需补足前因后果，以简短、明确的事件承接，注明依据。"
+        ],
+        "masterplot": {
+          "A": {
+            "clause": 2,
+            "label": "已婚的人",
+            "summary": "绸缎庄东家沈敬山年近六旬，体弱多病，续娶了比他小三十岁的柳素芬；家中长工周阿七年轻莽撞，常在病榻前后伺候，素芬与他一来一往，渐渐生情。素芬在沈家的日子过得越发心不在焉，只盼身边有个年轻的出路。"
+          },
+          "B": {
+            "clause": 13,
+            "label": "试图用计谋摆脱厄运",
+            "summary": "绸缎庄东家沈敬山年近六旬，体弱多病，续娶了比他小三十岁的柳素芬；家中长工周阿七年轻莽撞，常在病榻前后伺候，素芬与他一来一往，渐渐生情。素芬在沈家的日子过得越发心不在焉，只盼身边有个年轻的出路。\n\n沈敬山病势转沉，郎中明说只要肯花银钱请西医、日夜看护，仍可保命；素芬却在请医、煎药上一再拖延，把家用银钱悄悄挪给阿七，只等丈夫咽气便与他远走。她的拖延让沈敬山的病情一天重于一天，家里再没人真正替他张罗救治。\n\n沈敬山左脚生疽，西医说必须截肢才能保命，他咬定「死也要死个整尸」，素芬当众顺着他，替他回绝了手术。三日后疽毒攻心，沈敬山在剧痛中死去；他本有活路，断送这活路的正是妻子那一声附和。阿七趁乱卷走铺中现银逃走，素芬成了守着空房的寡妇，也成了街坊口中那个「顺着丈夫心意」的贤妻。",
+            "stages": [
+              {
+                "P": "495",
+                "role": "前置情节"
+              },
+              {
+                "P": "466b",
+                "role": "核心情节"
+              },
+              {
+                "P": "524b",
+                "role": "后续情节"
+              }
+            ]
+          },
+          "C": {
+            "clause": 4,
+            "label": "采取使自己或相关人物走向灾难的行动",
+            "summary": "沈敬山左脚生疽，西医说必须截肢才能保命，他咬定「死也要死个整尸」，素芬当众顺着他，替他回绝了手术。三日后疽毒攻心，沈敬山在剧痛中死去；他本有活路，断送这活路的正是妻子那一声附和。阿七趁乱卷走铺中现银逃走，素芬成了守着空房的寡妇，也成了街坊口中那个「顺着丈夫心意」的贤妻。"
+          }
+        },
+        "characters": [
+          {
+            "symbols": [
+              "A"
+            ],
+            "name": "沈敬山",
+            "role": "五十八岁，镇上「敬记绸缎庄」的东家，年老体弱、久病不起，柳素芬的丈夫"
+          },
+          {
+            "symbols": [
+              "A-7"
+            ],
+            "name": "周阿七",
+            "role": "沈家雇的年轻长工，二十出头，性子莽撞，与主母柳素芬有私情"
+          },
+          {
+            "symbols": [
+              "B"
+            ],
+            "name": "柳素芬",
+            "role": "二十八岁，沈敬山的续弦妻子，暗中恋着长工阿七，急于摆脱这段婚姻"
+          }
+        ],
+        "paragraphs": [
+          {
+            "function": "交代婚姻与私情",
+            "text": "绸缎庄东家沈敬山年近六旬，体弱多病，续娶了比他小三十岁的柳素芬；家中长工周阿七年轻莽撞，常在病榻前后伺候，素芬与他一来一往，渐渐生情。素芬在沈家的日子过得越发心不在焉，只盼身边有个年轻的出路。",
+            "basis": [
+              "情节落实"
+            ],
+            "abc": [
+              "A2"
+            ],
+            "P": "495",
+            "paragraph_id": "R5313-D01"
+          },
+          {
+            "function": "设计拖延救治",
+            "text": "沈敬山病势转沉，郎中明说只要肯花银钱请西医、日夜看护，仍可保命；素芬却在请医、煎药上一再拖延，把家用银钱悄悄挪给阿七，只等丈夫咽气便与他远走。她的拖延让沈敬山的病情一天重于一天，家里再没人真正替他张罗救治。",
+            "basis": [
+              "情节落实"
+            ],
+            "abc": [
+              "B13"
+            ],
+            "P": "466b",
+            "paragraph_id": "R5313-D02"
+          },
+          {
+            "function": "顺水推舟致祸",
+            "text": "沈敬山左脚生疽，西医说必须截肢才能保命，他咬定「死也要死个整尸」，素芬当众顺着他，替他回绝了手术。三日后疽毒攻心，沈敬山在剧痛中死去；他本有活路，断送这活路的正是妻子那一声附和。阿七趁乱卷走铺中现银逃走，素芬成了守着空房的寡妇，也成了街坊口中那个「顺着丈夫心意」的贤妻。",
+            "basis": [
+              "情节落实",
+              "C4结局补写"
+            ],
+            "abc": [
+              "C4"
+            ],
+            "P": "524b",
+            "paragraph_id": "R5313-D03"
+          }
+        ]
+      }
+    }
+  ],
+  "generation": {
+    "model": "deepseek-flash",
+    "response_id": "95a65915-0b5d-42a2-8df3-7ced9829dc16",
+    "status": "completed",
+    "usage": {
+      "input_tokens": 2351,
+      "input_tokens_details": {
+        "cached_tokens": 384
+      },
+      "output_tokens": 3468,
+      "output_tokens_details": {
+        "reasoning_tokens": 2980
+      },
+      "total_tokens": 5819
+    }
+  }
+}

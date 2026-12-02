@@ -1,0 +1,21 @@
+{
+  "candidate_blocks": {
+    "change_A": 53,
+    "change_B": 322,
+    "change_C": 2973,
+    "same_BC": 490,
+    "same_B_different_core": 58,
+    "same_effective_P": 3546
+  },
+  "routes_with_documented_continuity_or_cast_problem_excluded_from_blocks": 13,
+  "curated_pairs_by_axis_and_status": {
+    "A/planned_attribute_only": 1,
+    "A/overlapping_attributes": 1,
+    "B/needs_b_evidence_and_chain_controls": 1,
+    "B/needs_b_evidence": 1,
+    "B/matched_context_needs_continuity": 1,
+    "B/matched_context_needs_primary_conflict": 1,
+    "C/source_supported_outline_pair": 2,
+    "chain/source_supported_outline_pair": 2
+  }
+}

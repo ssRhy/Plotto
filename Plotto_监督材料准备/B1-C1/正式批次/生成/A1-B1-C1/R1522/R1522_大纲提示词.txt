@@ -1,0 +1,112 @@
+把下方的 Plotto 情节链实例化为中文小说大纲，给出具名人物和按 P 排列的情节概要。
+
+## 输入
+
+- 全篇主纲和情节链
+
+```json
+{
+  "row_number": 1522,
+  "masterplot": {
+    "A": {
+      "clause": 1,
+      "label": "恋爱中的人",
+      "origin": "A1-B1-C1 原书链清单的写作设定",
+      "tag": "A1",
+      "role": "主人公属性与初始处境"
+    },
+    "B": {
+      "clause": 1,
+      "label": "为获得许诺的奖赏而着手一项艰难的行动",
+      "origin": "对照页核心 B",
+      "tag": "B1",
+      "role": "全局主冲突及其具体发展",
+      "stages": [
+        {
+          "P": "4b",
+          "source": 1233,
+          "ref": "4b",
+          "ref_group": "4b",
+          "ref_line": 2357,
+          "en": "A recovers property belonging to an unknown woman, B · A, in a spirit of altruism, restores property to an unknown woman, B—and falls in love with her",
+          "zh": "A 找回了一件属于陌生女子 B 的财物 · A 不图回报，把财物还给了陌生女子 B，并爱上了她。",
+          "reviewed": true,
+          "role": "前置情节",
+          "outline_key": "D01"
+        },
+        {
+          "P": "110",
+          "source": 2357,
+          "en": "A, in love with B, is promised her hand in marriage if he will: Option 1: successfully accomplish a work of great difficulty Option 2: demonstrate his ability by securing a position at a salary which the parents of B think necessary for her comfort and happiness; or, Option 3: solve a puzzling mystery",
+          "zh": "A 爱着 B，并得到许诺，只要满足以下任一条件，就能和 B 结婚。第一，完成一项艰巨的任务。第二，找到一份薪资达到 B 父母要求的工作，证明他有能力保障 B 舒适幸福的生活。第三，解开一个令人困惑的谜团。",
+          "reviewed": true,
+          "role": "核心情节",
+          "outline_key": "D02"
+        },
+        {
+          "P": "1352",
+          "source": 14000,
+          "ref": "1352",
+          "ref_group": "1352",
+          "ref_line": 2363,
+          "en": "A is given a small object of mystery, X, by a stranger, A-4, and assured that its possession will bring misfortune · A, carrying in his pocket a small object of mystery, X, is harried by ill-luck and comes to believe in the malefic powers of X · A, meeting A-4, a man who gave him a small object of mystery, X, which has brought A ill luck, is informed by A-4 that only A’s belief in the misfortunes inspired them, and that he was merely the victim of suggestion",
+          "zh": "陌生人 A-4 送给 A 一件神秘的小物品 X，并断言谁拥有它就会倒霉 · A 把神秘物品 X 放在口袋里，接连遭遇厄运，渐渐相信 X 有招致灾祸的力量 · A 再遇见当初把神秘物品 X 给自己的 A-4。A-4 告诉 A，那些厄运是 A 自己深信会倒霉才招来的，A 只是受了暗示的影响。",
+          "reviewed": true,
+          "role": "后续情节",
+          "outline_key": "D03"
+        }
+      ]
+    },
+    "C": {
+      "clause": 1,
+      "label": "在一项不幸的事业中付出惨重代价",
+      "origin": "从对照页结局索引选定",
+      "tag": "C1",
+      "role": "最终结果及代价"
+    }
+  }
+}
+```
+
+- 改编约束与角色绑定
+  {"requirements": ["P110 采用第二项取得薪资达标的职位。以一项明确而艰难的考核落实它。", "P1352 写清陌生人如何宣称持有物件就会倒霉、A 如何在反复不顺后相信它、这种信念怎样左右他的判断，以及陌生人再次出现时如何解释自我暗示。把实际损失接回 P110 的行动。", "独立选取人名、职业与场景。关键角色和情节按有效原文。A1、B1、C1 各在最能提供直接证据的大纲条目中标一次。"], "role_bindings": [{"symbol": "A", "role": "无偿归还失物后爱上失主的主人公"}, {"symbol": "B", "role": "丢失财物的女子，认识 A 后逐渐亲近"}, {"symbol": "F-B", "role": "B 的父亲，提出作为婚事条件的任务"}, {"symbol": "M-B", "role": "B 的母亲，参与制定薪资门槛"}, {"symbol": "A-4", "role": "把神秘小物件交给 A 的陌生人，后来解释凶兆和自我暗示"}]}
+- 可用的依据标签
+  ["情节落实", "衔接补写", "C1代价补写"]
+
+## 标注规范说明
+
+**理解 ABC 和 P 的关系**：
+- **ABC（全局框架）**：A 是主人公属性与初始处境，B 是全局主冲突，C 是最终结果及代价
+- **P（情节单元）**：具体的情节模板（如 P112、P1a、P228），是故事的微观事件
+- **平行关系**：ABC 和 P 是两个独立的标注维度，不存在包含关系
+  - 每个 P 都是推动故事发展的情节单元
+  - ABC 是从全局视角对整个故事的属性、冲突、结局的概括
+  - 同一段落可以同时属于某个 P（微观）和体现某个 ABC 标签（宏观）
+
+**标注原则**：
+- 每个 P 必须在大纲中各出现一次，按输入顺序排列
+- 每个 ABC 标签只标注一次，标在提供该标签最直接、最集中证据的段落上
+- A 通常在前置情节中体现，B 通常在核心情节中体现，C 通常在后续情节中体现
+- B 标签应标注在最能体现主冲突核心行动的段落上，让证据集中在相邻段落，不要分散全文
+- 标注位置由"哪段最能集中证明这个标签"决定
+
+## 大纲要求
+
+- 各 P 按输入顺序各写一条。每条 `text` 通常用一两句短句，交代关键动因、行动与结果。核心情节也用简短条目，多步行动按原有因果保留。
+- 依据有效选段、换角和指定选项保留行动主体、角色关系、冲突性质和事件顺序。遵守输入指定的时代、职业、地点等改编约束。
+- 人物表给出姓名，在 `role` 写明影响情节的身份和人物关系，例如「女方的姨母」「主角信任的雇主」。正文负责设计未指定的场景、对白、道具和动作细节。
+- 每个 P 写明正文必写的事件。关键发现保留来源和发现结果。衔接或补写的内容在 `basis` 标明依据。
+- 最后一条留一句写清主角最终发生了什么。若为 C1，这一句必须写出主角已经付出的具体、严重代价及其与前面行动的因果。若选段收在发现线索或识破骗局，保留这一转折，再交代该行动造成的实际损失。
+- A、B、C 各标一次，标在最直接体现该标签的条目上。其余条目用 `[]`。
+
+## 输出 JSON
+
+返回一个 JSON 对象，包含以下字段。
+
+- `title` 是故事标题
+- `characters` 是人物列表，每项含 `symbol`、`name`、`role`。输入中的每个角色代号各出现一次
+- `paragraphs` 是以各段输入的 `outline_key` 为键的对象（例如 `D01`、`D02`、`D03`）。每个键只写对应选段的大纲，情节编号由脚本附上。
+  - `function` 用短语写本条的叙事作用，例如「接受挑战」
+  - `text` 按上述要求写一两句情节概要。比如「父亲许诺，阿成若能解开失踪案，就同意他与阿宁成婚。阿成为此接下调查。」
+  - `basis` 是从输入中选取的非空依据标签数组，可多选（如 `["情节落实", "衔接补写"]`）
+  - `abc` 是本条提供直接证据的主纲标签数组。每个标签由类别字母和本篇输入中的 `clause` 编号连写。比如 A 的 `clause` 为 4、B 的 `clause` 为 1、C 的 `clause` 为 1 时，完整标签是 `["A4"]`、`["B1"]`、`["C1"]`。只填写本条提供直接证据的标签，大多数条目会是 `[]`

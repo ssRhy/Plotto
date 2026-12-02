@@ -1,0 +1,173 @@
+{
+  "chain": [
+    "4b",
+    "112",
+    "313"
+  ],
+  "records": [
+    {
+      "row_number": 1549,
+      "B": 1,
+      "C": [
+        1
+      ],
+      "stages": [
+        {
+          "P": "4b",
+          "source": 1233,
+          "ref": "4b",
+          "ref_group": "4b",
+          "ref_line": 2374,
+          "en": "A recovers property belonging to an unknown woman, B · A, in a spirit of altruism, restores property to an unknown woman, B—and falls in love with her",
+          "zh": "A 找回了一件属于陌生女子 B 的财物 · A 不图回报，把财物还给了陌生女子 B，并爱上了她。",
+          "reviewed": true
+        },
+        {
+          "P": "112",
+          "source": 2374,
+          "en": "A loves B; and B’s father, F-B, promises him B’s hand in marriage if he will carry out successfully an enterprise of great difficulty and danger",
+          "zh": "A 爱着 B。B 的父亲 F-B 答应 A，只要他成功完成一桩艰难而危险的事业，就把 B 许配给他。",
+          "reviewed": true
+        },
+        {
+          "P": "313",
+          "source": 4202,
+          "ref": "313",
+          "ref_group": "313",
+          "ref_line": 2377,
+          "en": "A has been promised B in marriage by F-B, father of B; but F-B, false to his promise, compels B to marry A-3, a wealthier man than A",
+          "zh": "B 的父亲 F-B 曾答应把 B 嫁给 A，后来却违背诺言，逼 B 嫁给比 A 富有的 A-3。",
+          "reviewed": true
+        }
+      ],
+      "outline": {
+        "title": "归匣记",
+        "target_C": 1,
+        "adaptation_constraints": [
+          "P4b 写清 A 无偿归还失物以及后来为何对 B 动情。",
+          "P112 写明任务为何艰难危险、A 因许诺而承担风险并成功。P313 写父亲背约并逼 B 嫁给更富有的人。把婚约落空以及 A 无法收回的重大损失落实到同一次行动。",
+          "独立选取人名、职业与场景。关键角色和情节按有效原文。A1、B1、C1 各在最能提供直接证据的大纲条目中标一次。"
+        ],
+        "masterplot": {
+          "A": {
+            "clause": 1,
+            "label": "恋爱中的人",
+            "origin": "A1-B1-C1 原书链清单的写作设定",
+            "summary": "漆匠陈砚舟在澄溪河埠头捡到一只被弃在石阶上的旧漆匣，匣内是沈家的田产地契和一枚玉扣。他依匣底刻字寻到陌生女子沈知微，分文不取地把匣子送回。见她跪在门槛外接过漆匣、指腹一遍遍抚过匣盖裂漆，他动了心。"
+          },
+          "B": {
+            "clause": 1,
+            "label": "为获得许诺的奖赏而着手一项艰难的行动",
+            "origin": "对照页核心 B",
+            "summary": "漆匠陈砚舟在澄溪河埠头捡到一只被弃在石阶上的旧漆匣，匣内是沈家的田产地契和一枚玉扣。他依匣底刻字寻到陌生女子沈知微，分文不取地把匣子送回。见她跪在门槛外接过漆匣、指腹一遍遍抚过匣盖裂漆，他动了心。\n\n沈鹤年说，只要陈砚舟在四十日内从瘴气未退、山道匪患不断的青岩岭取回沈家抵押在外的一箱苏合香，便把知微许给他。砚舟押掉修复铺筹措路费与镖银，昼夜赶山路，途中染疫、遇匪，仍旧按期把箱子抬进沈家门槛。\n\n沈鹤年收下顾承澜的聘礼，翻口不认旧约，逼知微嫁给药行东家顾承澜。同一次押铺借债的期限随之到期，顾承澜低价收走砚舟的铺面与全套刀具；他在青岩岭落下的手伤也成了病根，再也做不了细漆活。婚约与半生家当一并落空，他只剩那只修好的空漆匣。",
+            "stages": [
+              {
+                "P": "4b",
+                "role": "前置情节"
+              },
+              {
+                "P": "112",
+                "role": "核心情节"
+              },
+              {
+                "P": "313",
+                "role": "后续情节"
+              }
+            ]
+          },
+          "C": {
+            "clause": 1,
+            "label": "在一项不幸的事业中付出惨重代价",
+            "origin": "从对照页结局索引选定",
+            "summary": "沈鹤年收下顾承澜的聘礼，翻口不认旧约，逼知微嫁给药行东家顾承澜。同一次押铺借债的期限随之到期，顾承澜低价收走砚舟的铺面与全套刀具；他在青岩岭落下的手伤也成了病根，再也做不了细漆活。婚约与半生家当一并落空，他只剩那只修好的空漆匣。"
+          }
+        },
+        "characters": [
+          {
+            "symbols": [
+              "A"
+            ],
+            "name": "陈砚舟",
+            "role": "澄溪镇漆器修复匠，无偿归还失物后爱上失主的主人公"
+          },
+          {
+            "symbols": [
+              "B"
+            ],
+            "name": "沈知微",
+            "role": "丢失漆匣与地契的女子，后被迫另嫁"
+          },
+          {
+            "symbols": [
+              "F-B"
+            ],
+            "name": "沈鹤年",
+            "role": "沈知微之父，以婚事为条件派陈砚舟远行的家长"
+          },
+          {
+            "symbols": [
+              "A-3"
+            ],
+            "name": "顾承澜",
+            "role": "镇上药行东家，沈鹤年另选的更富有的婚配对象"
+          }
+        ],
+        "paragraphs": [
+          {
+            "function": "归还失物、初见动情",
+            "text": "漆匠陈砚舟在澄溪河埠头捡到一只被弃在石阶上的旧漆匣，匣内是沈家的田产地契和一枚玉扣。他依匣底刻字寻到陌生女子沈知微，分文不取地把匣子送回。见她跪在门槛外接过漆匣、指腹一遍遍抚过匣盖裂漆，他动了心。",
+            "basis": [
+              "情节落实"
+            ],
+            "abc": [
+              "A1"
+            ],
+            "P": "4b",
+            "paragraph_id": "R1549-D01"
+          },
+          {
+            "function": "接受艰难任务并如期完成",
+            "text": "沈鹤年说，只要陈砚舟在四十日内从瘴气未退、山道匪患不断的青岩岭取回沈家抵押在外的一箱苏合香，便把知微许给他。砚舟押掉修复铺筹措路费与镖银，昼夜赶山路，途中染疫、遇匪，仍旧按期把箱子抬进沈家门槛。",
+            "basis": [
+              "情节落实"
+            ],
+            "abc": [
+              "B1"
+            ],
+            "P": "112",
+            "paragraph_id": "R1549-D02"
+          },
+          {
+            "function": "父亲背约与主角付出重大代价",
+            "text": "沈鹤年收下顾承澜的聘礼，翻口不认旧约，逼知微嫁给药行东家顾承澜。同一次押铺借债的期限随之到期，顾承澜低价收走砚舟的铺面与全套刀具；他在青岩岭落下的手伤也成了病根，再也做不了细漆活。婚约与半生家当一并落空，他只剩那只修好的空漆匣。",
+            "basis": [
+              "情节落实",
+              "C1代价补写"
+            ],
+            "abc": [
+              "C1"
+            ],
+            "P": "313",
+            "paragraph_id": "R1549-D03"
+          }
+        ]
+      }
+    }
+  ],
+  "generation": {
+    "model": "deepseek-flash",
+    "response_id": "82f2be22-c253-4344-a650-77dde024224c",
+    "status": "completed",
+    "usage": {
+      "input_tokens": 2340,
+      "input_tokens_details": {
+        "cached_tokens": 384
+      },
+      "output_tokens": 1610,
+      "output_tokens_details": {
+        "reasoning_tokens": 1040
+      },
+      "total_tokens": 3950
+    }
+  }
+}

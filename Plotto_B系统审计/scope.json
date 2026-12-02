@@ -1,0 +1,84 @@
+{
+  "seed": "plotto-b-audit-v1",
+  "hashes": {
+    "bookSource": "ddf221ebdd58e28cc4624d0912a711bfe4ec5bdd3e1c1b9d2df46431942b8369",
+    "json": "3374394e1f8b5ff5c8c74d78d494f2e592332a24d901e8d68ec9f4d095a8cf20",
+    "chains": "fbb2a6a53c2bbda2b4392e7a288d8c90a68229f214b31f58baa348d69b448db0"
+  },
+  "counts": {
+    "numbers": 1462,
+    "variants": 1852,
+    "labels": 61,
+    "multiVariantGroups": 298,
+    "variantsOfMultiVariantGroups": 688,
+    "chainEligible": 1621,
+    "randomN": 96,
+    "matchedN": 80
+  },
+  "references": {
+    "total": {
+      "groups": 10123,
+      "variants": 1852
+    },
+    "rawUnresolvable": {
+      "groups": 10,
+      "variants": 9
+    },
+    "coreFilterLost": {
+      "groups": 77,
+      "variants": 71
+    },
+    "coreFilterNarrowed": {
+      "groups": 0,
+      "variants": 0
+    },
+    "affectedByCoreFilter": {
+      "groups": 77,
+      "variants": 71
+    },
+    "coreNumberLeafOccurrences": 77,
+    "after": {
+      "groups": 5033,
+      "variants": 1808
+    },
+    "afterInitiallyEligible": {
+      "groups": 4981,
+      "variants": 1807
+    },
+    "afterLostForSomeBefore": {
+      "groups": 157,
+      "variants": 135
+    },
+    "afterLostForEveryBefore": {
+      "groups": 3,
+      "variants": 2
+    },
+    "afterNarrowedNeverLost": {
+      "groups": 0,
+      "variants": 0
+    },
+    "afterAffected": {
+      "groups": 160,
+      "variants": 137
+    },
+    "affectedByEitherFilter": {
+      "groups": 237,
+      "variants": 203
+    },
+    "withExactCoreVariant": {
+      "groups": 7,
+      "variants": 6
+    },
+    "withDifferentVariantOfCore": {
+      "groups": 71,
+      "variants": 66
+    },
+    "repairedLeaves": 16,
+    "projectCorrectionLedger": {
+      "transcription": 8,
+      "editorial-context": 5,
+      "editorial-unlettered": 10,
+      "editorial-numbered": 1
+    }
+  }
+}

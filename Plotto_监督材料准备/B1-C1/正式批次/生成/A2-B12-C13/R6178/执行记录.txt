@@ -1,0 +1,15 @@
+
+generate_outline.py · 退出码 1
+/Users/hy/Desktop/plotto/Plotto_监督材料准备/B1-C1/正式批次/生成/A2-B12-C13/R6178/R6178_大纲提示词.txt
+大纲的 P 序列必须与输入情节链逐项一致
+
+generate_outline.py · 退出码 0
+/Users/hy/Desktop/plotto/Plotto_监督材料准备/B1-C1/正式批次/生成/A2-B12-C13/R6178/R6178_大纲提示词.txt
+/Users/hy/Desktop/plotto/Plotto_监督材料准备/B1-C1/正式批次/生成/A2-B12-C13/R6178/R6178_大纲.json
+/Users/hy/Desktop/plotto/Plotto_监督材料准备/B1-C1/正式批次/生成/A2-B12-C13/R6178/R6178_大纲_阅读版.md
+
+generate_story.py · 退出码 0
+/Users/hy/Desktop/plotto/Plotto_监督材料准备/B1-C1/正式批次/生成/A2-B12-C13/R6178/R6178_正文提示词.txt
+/Users/hy/Desktop/plotto/Plotto_监督材料准备/B1-C1/正式批次/生成/A2-B12-C13/R6178/R6178_正文配置.json
+/Users/hy/Desktop/plotto/Plotto_监督材料准备/B1-C1/正式批次/生成/A2-B12-C13/R6178/R6178_正文.json
+/Users/hy/Desktop/plotto/Plotto_监督材料准备/B1-C1/正式批次/生成/A2-B12-C13/R6178/R6178_正文.txt

@@ -1,0 +1,1262 @@
+{
+  "1512": {
+    "source_row": 1512,
+    "route_id": "r_361e3ed6d92cd65cedb1",
+    "P": [
+      "1a",
+      "110",
+      "1352"
+    ],
+    "ABC": {
+      "A1": "A Person in Love",
+      "B1": "Engaging in a difficult enterprise when promised a reward for high achievement",
+      "C1": "Pays a grim penalty in an unfortunate undertaking"
+    },
+    "source_stages": [
+      {
+        "P": "1a",
+        "position": "lead_up",
+        "source": 1121,
+        "en": "A, poor, is in love with wealthy and aristocratic B · A, poor, in love with wealthy B, pretends to be a man of wealth"
+      },
+      {
+        "P": "110",
+        "position": "main_conflict",
+        "source": 2357,
+        "en": "A, in love with B, is promised her hand in marriage if he will: Option 1: successfully accomplish a work of great difficulty Option 2: demonstrate his ability by securing a position at a salary which the parents of B think necessary for her comfort and happiness; or, Option 3: solve a puzzling mystery"
+      },
+      {
+        "P": "1352",
+        "position": "carry_on",
+        "source": 14000,
+        "en": "A is given a small object of mystery, X, by a stranger, A-4, and assured that its possession will bring misfortune · A, carrying in his pocket a small object of mystery, X, is harried by ill-luck and comes to believe in the malefic powers of X · A, meeting A-4, a man who gave him a small object of mystery, X, which has brought A ill luck, is informed by A-4 that only A’s belief in the misfortunes inspired them, and that he was merely the victim of suggestion"
+      }
+    ],
+    "adaptation_notes": "贫穷主角为求爱假扮富人。以解除一桩困难疑案换婚约。神秘物的厄运原是暗示，失败的求证仍让主角失去积蓄或生计，兑现 C1。"
+  },
+  "1536": {
+    "source_row": 1536,
+    "route_id": "r_9d5b0314e9b2319c92f5",
+    "P": [
+      "20a",
+      "111",
+      "628"
+    ],
+    "ABC": {
+      "A1": "A Person in Love",
+      "B1": "Engaging in a difficult enterprise when promised a reward for high achievement",
+      "C1": "Pays a grim penalty in an unfortunate undertaking"
+    },
+    "source_stages": [
+      {
+        "P": "20a",
+        "position": "lead_up",
+        "source": 1466,
+        "en": "A seeks to buy an object, X, from B, an object he greatly desires. B will not sell · A and B, while engaged in a commercial transaction, fall in love"
+      },
+      {
+        "P": "111",
+        "position": "main_conflict",
+        "source": 2367,
+        "en": "A, in love with B, is required by F-B, father of B, to secure a certain amount of money before he will be seriously considered as a son-in-law"
+      },
+      {
+        "P": "628",
+        "position": "carry_on",
+        "source": 7279,
+        "en": "A, in need of money to finance an enterprise, holds up a stage · A, robbing a stage, discovers that B, who knows and recognizes him, is one of the passengers"
+      }
+    ],
+    "adaptation_notes": "交易中产生爱情。筹足约定钱款才能获得议婚机会。主角抢劫交通工具并被恋人认出，具体写出逾界造成的严重损失。"
+  },
+  "1549": {
+    "source_row": 1549,
+    "route_id": "r_2d2afe446f5f566f6469",
+    "P": [
+      "4b",
+      "112",
+      "313"
+    ],
+    "ABC": {
+      "A1": "A Person in Love",
+      "B1": "Engaging in a difficult enterprise when promised a reward for high achievement",
+      "C1": "Pays a grim penalty in an unfortunate undertaking"
+    },
+    "source_stages": [
+      {
+        "P": "4b",
+        "position": "lead_up",
+        "source": 1233,
+        "en": "A recovers property belonging to an unknown woman, B · A, in a spirit of altruism, restores property to an unknown woman, B—and falls in love with her"
+      },
+      {
+        "P": "112",
+        "position": "main_conflict",
+        "source": 2374,
+        "en": "A loves B; and B’s father, F-B, promises him B’s hand in marriage if he will carry out successfully an enterprise of great difficulty and danger"
+      },
+      {
+        "P": "313",
+        "position": "carry_on",
+        "source": 4202,
+        "en": "A has been promised B in marriage by F-B, father of B; but F-B, false to his promise, compels B to marry A-3, a wealthier man than A"
+      }
+    ],
+    "adaptation_notes": "归还失物后爱上失主。完成艰险委托才能成婚。任务完成后承诺仍被背弃，父亲迫使她另嫁，主角付出具体而难以挽回的代价。"
+  },
+  "371": {
+    "source_row": 371,
+    "route_id": "r_94aedd1ad878cfd20b9a",
+    "P": [
+      "690",
+      "17a",
+      "53"
+    ],
+    "ABC": {
+      "A1": "A Person in Love",
+      "B2": "Falling in love at a time when certain obligations forbid love",
+      "C4": "Undertakes a role that leads straight to catastrophe."
+    },
+    "source_stages": [
+      {
+        "P": "690",
+        "position": "lead_up",
+        "source": 7829,
+        "en": "A takes a sea voyage in the hope of recovering his health · A, taking a sea voyage, is shipwrecked and cast away on a desert island"
+      },
+      {
+        "P": "17a",
+        "position": "main_conflict",
+        "source": 1431,
+        "en": "A, unmarried, and B, married, thrown together in a solitary and lonely environment, fall in love"
+      },
+      {
+        "P": "53",
+        "position": "carry_on",
+        "source": 1824,
+        "en": "A loves B; B dies; and A becomes demented through grief · A thinks B has merely gone away for a time, and spends years in a vain search for her"
+      }
+    ],
+    "adaptation_notes": "主角主动出海养病，遇难被困。主角未婚，对方已有配偶，相爱与现有婚姻义务冲突。所爱者死亡，主角因悲恸失去正常生活并多年寻找。"
+  },
+  "373": {
+    "source_row": 373,
+    "route_id": "r_959e2c98ab4881116d33",
+    "P": [
+      "688",
+      "17a",
+      "53"
+    ],
+    "ABC": {
+      "A1": "A Person in Love",
+      "B2": "Falling in love at a time when certain obligations forbid love",
+      "C4": "Undertakes a role that leads straight to catastrophe."
+    },
+    "source_stages": [
+      {
+        "P": "688",
+        "position": "lead_up",
+        "source": 7815,
+        "en": "A and B find themselves cast away in a desolate, primitive environment where they must fight for their very existence · A and B, strangers to each other, are together thrown into misfortune"
+      },
+      {
+        "P": "17a",
+        "position": "main_conflict",
+        "source": 1431,
+        "en": "A, unmarried, and B, married, thrown together in a solitary and lonely environment, fall in love"
+      },
+      {
+        "P": "53",
+        "position": "carry_on",
+        "source": 1824,
+        "en": "A loves B; B dies; and A becomes demented through grief · A thinks B has merely gone away for a time, and spends years in a vain search for her"
+      }
+    ],
+    "adaptation_notes": "两人原是陌生人，在荒野共同求生。主角未婚，对方已有配偶，相爱后面临义务冲突。所爱者死亡，主角因悲恸失去正常生活并多年寻找。"
+  },
+  "374": {
+    "source_row": 374,
+    "route_id": "r_5f35d13a4d3b9a26376a",
+    "P": [
+      "688",
+      "17a",
+      "438"
+    ],
+    "ABC": {
+      "A1": "A Person in Love",
+      "B2": "Falling in love at a time when certain obligations forbid love",
+      "C4": "Undertakes a role that leads straight to catastrophe."
+    },
+    "source_stages": [
+      {
+        "P": "688",
+        "position": "lead_up",
+        "source": 7815,
+        "en": "A and B find themselves cast away in a desolate, primitive environment where they must fight for their very existence · A and B, strangers to each other, are together thrown into misfortune"
+      },
+      {
+        "P": "17a",
+        "position": "main_conflict",
+        "source": 1431,
+        "en": "A, unmarried, and B, married, thrown together in a solitary and lonely environment, fall in love"
+      },
+      {
+        "P": "438",
+        "position": "carry_on",
+        "source": 5435,
+        "en": "A-8 seeks to achieve the refinement of cruelty in persecuting his wife, B · A-8 secretly and mysteriously sequestrates himself and fosters the deception that he is dead"
+      }
+    ],
+    "adaptation_notes": "两名陌生人被迫在荒野共同挣扎。主角未婚，对方已有配偶。对方的丈夫藏身并制造自己死亡的假象，用这场欺骗迫害妻子，写清主角因这段恋情及骗局遭遇的不可挽回后果。"
+  },
+  "380": {
+    "source_row": 380,
+    "route_id": "r_e23fd6e3b25cb933df1a",
+    "P": [
+      "462",
+      "18",
+      "557a"
+    ],
+    "ABC": {
+      "A2": "A Married Person",
+      "B2": "Falling in love at a time when certain obligations forbid love",
+      "C4": "Undertakes a role that leads straight to catastrophe."
+    },
+    "source_stages": [
+      {
+        "P": "462",
+        "position": "lead_up",
+        "source": 5656,
+        "en": "A is unhappy with his wife, B-3 · A seeks with firmness to achieve cherished ambitions"
+      },
+      {
+        "P": "18",
+        "position": "main_conflict",
+        "source": 1443,
+        "en": "A falls in love with B; but A already has a wife, B-3. whom he has never loved, a wife whom he considers it his duty to care for"
+      },
+      {
+        "P": "557a",
+        "position": "carry_on",
+        "source": 6563,
+        "en": "B-3’s husband, A, has a weak heart, and is lured into over-exertion by A-3, B-3 permitting · A dies as the result of a conspiracy between B-3 and A-3, and B-3 suffers remorse"
+      }
+    ],
+    "adaptation_notes": "主角已婚而生活不睦，仍自认为有照料妻子的义务。爱上另一人。妻子听任同谋利用丈夫身体弱点，导致主角死亡，妻子悔恨。以可读叙事交代后果。"
+  },
+  "381": {
+    "source_row": 381,
+    "route_id": "r_86525f23313dc374a310",
+    "P": [
+      "462",
+      "18",
+      "557b"
+    ],
+    "ABC": {
+      "A2": "A Married Person",
+      "B2": "Falling in love at a time when certain obligations forbid love",
+      "C4": "Undertakes a role that leads straight to catastrophe."
+    },
+    "source_stages": [
+      {
+        "P": "462",
+        "position": "lead_up",
+        "source": 5656,
+        "en": "A is unhappy with his wife, B-3 · A seeks with firmness to achieve cherished ambitions"
+      },
+      {
+        "P": "18",
+        "position": "main_conflict",
+        "source": 1443,
+        "en": "A falls in love with B; but A already has a wife, B-3. whom he has never loved, a wife whom he considers it his duty to care for"
+      },
+      {
+        "P": "557b",
+        "position": "carry_on",
+        "source": 6569,
+        "en": "B-3, wife of A, elopes with A’s friend, A-2 · B-3, wife of A, and A-2 with whom B-3 is eloping, meet death in an automobile accident"
+      }
+    ],
+    "adaptation_notes": "主角已婚而生活不睦，爱上另一人却有照料妻子的义务。妻子与主角朋友私奔，两人死于途中事故，写清离开与婚姻冲突的联系及主角的家庭灾变。"
+  },
+  "388": {
+    "source_row": 388,
+    "route_id": "r_af0e1eb2a32e0a401a77",
+    "P": [
+      "4a",
+      "18",
+      "557a"
+    ],
+    "ABC": {
+      "A2": "A Married Person",
+      "B2": "Falling in love at a time when certain obligations forbid love",
+      "C4": "Undertakes a role that leads straight to catastrophe."
+    },
+    "source_stages": [
+      {
+        "P": "4a",
+        "position": "lead_up",
+        "source": 1227,
+        "en": "A, seeking to uncover duplicity by crafty enterprise, encounters the unexpected · A, seeking to uncover duplicity, falls in love with B, supposed to be guilty of the duplicity"
+      },
+      {
+        "P": "18",
+        "position": "main_conflict",
+        "source": 1443,
+        "en": "A falls in love with B; but A already has a wife, B-3. whom he has never loved, a wife whom he considers it his duty to care for"
+      },
+      {
+        "P": "557a",
+        "position": "carry_on",
+        "source": 6563,
+        "en": "B-3’s husband, A, has a weak heart, and is lured into over-exertion by A-3, B-3 permitting · A dies as the result of a conspiracy between B-3 and A-3, and B-3 suffers remorse"
+      }
+    ],
+    "adaptation_notes": "主角已婚，在调查被怀疑的欺骗时爱上被怀疑者，仍承认照料妻子的义务。妻子听任同谋利用丈夫身体弱点，导致主角死亡，妻子悔恨。"
+  },
+  "6168": {
+    "source_row": 6168,
+    "route_id": "r_4adc0c1a7e0bc226a5f7",
+    "P": [
+      "548a",
+      "550",
+      "571"
+    ],
+    "ABC": {
+      "A2": "A Married Person",
+      "B12": "Falling into misfortune through disloyalty in love",
+      "C13": "Comes finally to the blank wall of enigma."
+    },
+    "source_stages": [
+      {
+        "P": "548a",
+        "position": "lead_up",
+        "source": 6484,
+        "en": "A, married to B, suffers a memory lapse and marries B-3 · A, husband of B, suffers an attack of amnesia and marries B-3; his memory returns, and he forgets B-3 and goes back to B"
+      },
+      {
+        "P": "550",
+        "position": "main_conflict",
+        "source": 6503,
+        "en": "A, married to B, after a long, mysterious absence returns to find B married to A-3"
+      },
+      {
+        "P": "571",
+        "position": "carry_on",
+        "source": 6736,
+        "en": "A, mysteriously missing, returns to his home and his wife, B, in a dazed condition, unable to give any explanations"
+      }
+    ],
+    "adaptation_notes": "已婚主角失忆后与另一人结婚，恢复部分记忆后回去。原配已经另嫁。写清婚恋失信如何造成损失。合并两处返家描述，收于主角仍无法解释失踪中关键经过的悬谜。"
+  },
+  "6173": {
+    "source_row": 6173,
+    "route_id": "r_8bb372a29bea96f18c03",
+    "P": [
+      "681b",
+      "550",
+      "571"
+    ],
+    "ABC": {
+      "A2": "A Married Person",
+      "B12": "Falling into misfortune through disloyalty in love",
+      "C13": "Comes finally to the blank wall of enigma."
+    },
+    "source_stages": [
+      {
+        "P": "681b",
+        "position": "lead_up",
+        "source": 7752,
+        "en": "A undergoes a critical illness · A recovers from a critical illness but loses all remembrance of his personal identity"
+      },
+      {
+        "P": "550",
+        "position": "main_conflict",
+        "source": 6503,
+        "en": "A, married to B, after a long, mysterious absence returns to find B married to A-3"
+      },
+      {
+        "P": "571",
+        "position": "carry_on",
+        "source": 6736,
+        "en": "A, mysteriously missing, returns to his home and his wife, B, in a dazed condition, unable to give any explanations"
+      }
+    ],
+    "adaptation_notes": "已婚主角重病后忘记自己身份。长期失踪，回去时原配已另嫁。写清主角所体验的背离及其损失。合并两处返家描述，保留他无从解释的关键时段。"
+  },
+  "6178": {
+    "source_row": 6178,
+    "route_id": "r_1ab3ae412b9af16c1c6b",
+    "P": [
+      "770a",
+      "550",
+      "571"
+    ],
+    "ABC": {
+      "A2": "A Married Person",
+      "B12": "Falling into misfortune through disloyalty in love",
+      "C13": "Comes finally to the blank wall of enigma."
+    },
+    "source_stages": [
+      {
+        "P": "770a",
+        "position": "lead_up",
+        "source": 8540,
+        "en": "A is heavily in debt · A, in order to secure money to pay off his pressing obligations, leaves home to take a position at a distance; and he leaves suddenly and mysteriously without telling his creditors he is going"
+      },
+      {
+        "P": "550",
+        "position": "main_conflict",
+        "source": 6503,
+        "en": "A, married to B, after a long, mysterious absence returns to find B married to A-3"
+      },
+      {
+        "P": "571",
+        "position": "carry_on",
+        "source": 6736,
+        "en": "A, mysteriously missing, returns to his home and his wife, B, in a dazed condition, unable to give any explanations"
+      }
+    ],
+    "adaptation_notes": "已婚主角为还债秘密出走找工作。长期失踪，回去时原配已另嫁。表现真实的婚恋背离造成的后果，以他无法解释失踪中关键经过或时间缺口收尾。"
+  },
+  "6516": {
+    "source_row": 6516,
+    "route_id": "r_edcb1d908e4e00898315",
+    "P": [
+      "421",
+      "575",
+      "576a"
+    ],
+    "ABC": {
+      "A2": "A Married Person",
+      "B20": "Becoming involved with conditions in which misfortune is indicated",
+      "C1": "Pays a grim penalty in an unfortunate undertaking"
+    },
+    "source_stages": [
+      {
+        "P": "421",
+        "position": "lead_up",
+        "source": 5261,
+        "en": "A marries B in order to emancipate himself from the evil influence of B-3 · B-3 is a heartless coquette whom A loves"
+      },
+      {
+        "P": "575",
+        "position": "main_conflict",
+        "source": 6776,
+        "en": "A becomes aware of the impending death of his wife, B"
+      },
+      {
+        "P": "576a",
+        "position": "carry_on",
+        "source": 6782,
+        "en": "A suffers overwhelming sorrow because of the death of his wife, B · A’s sorrow over the death of his wife, B, culminates in hallucination"
+      }
+    ],
+    "adaptation_notes": "主角为摆脱旧恋人的影响而成婚。妻子命在旦夕成为主线。他在尚能行动时作出与救治或陪伴有关的选择，妻子仍死去，他因悲恸出现幻觉并失去原有生活。"
+  },
+  "6520": {
+    "source_row": 6520,
+    "route_id": "r_6b05fa84c71d810f3a9b",
+    "P": [
+      "429b",
+      "575",
+      "576a"
+    ],
+    "ABC": {
+      "A2": "A Married Person",
+      "B20": "Becoming involved with conditions in which misfortune is indicated",
+      "C1": "Pays a grim penalty in an unfortunate undertaking"
+    },
+    "source_stages": [
+      {
+        "P": "429b",
+        "position": "lead_up",
+        "source": 5347,
+        "en": "A and B, married and devotedly in love with, each other, are impelled by an unusual motive to drop out of sight, leave the world they know and search for an environment more to their liking"
+      },
+      {
+        "P": "575",
+        "position": "main_conflict",
+        "source": 6776,
+        "en": "A becomes aware of the impending death of his wife, B"
+      },
+      {
+        "P": "576a",
+        "position": "carry_on",
+        "source": 6782,
+        "en": "A suffers overwhelming sorrow because of the death of his wife, B · A’s sorrow over the death of his wife, B, culminates in hallucination"
+      }
+    ],
+    "adaptation_notes": "相爱的夫妻一起离开熟悉环境。妻子命在旦夕，迁居或救助与疾病线相连。妻子死去，悲恸使主角出现幻觉并付出持久代价。"
+  },
+  "6524": {
+    "source_row": 6524,
+    "route_id": "r_fdede1247cc8da3e2b9a",
+    "P": [
+      "464",
+      "575",
+      "576a"
+    ],
+    "ABC": {
+      "A2": "A Married Person",
+      "B20": "Becoming involved with conditions in which misfortune is indicated",
+      "C1": "Pays a grim penalty in an unfortunate undertaking"
+    },
+    "source_stages": [
+      {
+        "P": "464",
+        "position": "lead_up",
+        "source": 5669,
+        "en": "A, married to B, is impelled by an unusual motive to lead a double life"
+      },
+      {
+        "P": "575",
+        "position": "main_conflict",
+        "source": 6776,
+        "en": "A becomes aware of the impending death of his wife, B"
+      },
+      {
+        "P": "576a",
+        "position": "carry_on",
+        "source": 6782,
+        "en": "A suffers overwhelming sorrow because of the death of his wife, B · A’s sorrow over the death of his wife, B, culminates in hallucination"
+      }
+    ],
+    "adaptation_notes": "已婚主角隐瞒双重生活。察觉妻子将死并尝试弥补。妻子死亡，主角因哀恸出现幻觉，写出分身与迟来的补救如何影响代价。"
+  },
+  "4413": {
+    "source_row": 4413,
+    "route_id": "r_7f968ee529ceea3976db",
+    "P": [
+      "8a",
+      "383",
+      "386"
+    ],
+    "ABC": {
+      "A2": "A Married Person",
+      "B21": "Falling into misfortune through mistaken judgment",
+      "C1": "Pays a grim penalty in an unfortunate undertaking"
+    },
+    "source_stages": [
+      {
+        "P": "8a",
+        "position": "lead_up",
+        "source": 1277,
+        "en": "A has a repellant personality and, knowing it, he is timid in love · A is timid in love but, armed with a love charm, X, he becomes bold, and wins success"
+      },
+      {
+        "P": "383",
+        "position": "main_conflict",
+        "source": 4935,
+        "en": "A’s wife, B, has a birthmark which mars her beauty · Influenced by the thought, A grows discontented, and his love begins to wane"
+      },
+      {
+        "P": "386",
+        "position": "carry_on",
+        "source": 4963,
+        "en": "A leaves his devoted, loving wife, B, to take up with B-3, a woman who flatters his vanity · B-3 is wealthy, but shallow; and A, in following her advice, fails miserably in all his undertakings"
+      }
+    ],
+    "adaptation_notes": "自卑的求爱者借护符壮胆，婚后因妻子的胎记心生嫌弃，误判她或把婚姻问题归于外貌。听从迎合虚荣者，离妻且事业失败。"
+  },
+  "4457": {
+    "source_row": 4457,
+    "route_id": "r_5b7a36403649d2debb2b",
+    "P": [
+      "370",
+      "387",
+      "385a"
+    ],
+    "ABC": {
+      "A2": "A Married Person",
+      "B21": "Falling into misfortune through mistaken judgment",
+      "C1": "Pays a grim penalty in an unfortunate undertaking"
+    },
+    "source_stages": [
+      {
+        "P": "370",
+        "position": "lead_up",
+        "source": 4831,
+        "en": "A, husband of B, loves B devotedly, but he is so constituted that he never shows his true feelings and often masks them with something that suggests their exact opposite · B mourns over the mistaken belief that she has lost A’s love"
+      },
+      {
+        "P": "387",
+        "position": "main_conflict",
+        "source": 4971,
+        "en": "A presents his wife, B, with a gift as a testimonial of his love · A finds B dead, slain by the gift he had presented to her"
+      },
+      {
+        "P": "385a",
+        "position": "carry_on",
+        "source": 4949,
+        "en": "A and his wife, B, have frequent and violent quarrels · B is mysteriously murdered and A, innocent, is suspected of the crime"
+      }
+    ],
+    "adaptation_notes": "深爱妻子的已婚主角掩饰感情，妻子误以为失爱。主角以礼物示爱，礼物却被利用而杀死妻子。夫妻裂痕与判断失误加剧嫌疑，主角清白却被怀疑。"
+  },
+  "8721": {
+    "source_row": 8721,
+    "route_id": "r_1bd4a93f0cc3a429c3be",
+    "P": [
+      "383",
+      "761b",
+      "416"
+    ],
+    "ABC": {
+      "A2": "A Married Person",
+      "B21": "Falling into misfortune through mistaken judgment",
+      "C1": "Pays a grim penalty in an unfortunate undertaking"
+    },
+    "source_stages": [
+      {
+        "P": "383",
+        "position": "lead_up",
+        "source": 4935,
+        "en": "A’s wife, B, has a birthmark which mars her beauty · Influenced by the thought, A grows discontented, and his love begins to wane"
+      },
+      {
+        "P": "761b",
+        "position": "main_conflict",
+        "source": 8467,
+        "en": "A removes a birthmark from the beautiful face of his wife, B, with chemicals · A, seeking to help B, falls into tragic error"
+      },
+      {
+        "P": "416",
+        "position": "carry_on",
+        "source": 5222,
+        "en": "B, wife of A, dies as the result of an enterprise undertaken for her supposed benefit"
+      }
+    ],
+    "adaptation_notes": "丈夫为妻子的胎记心生嫌弃。误以为去掉胎记会改善双方生活，尝试处理却铸成错误。妻子死于这次所谓帮助。略写处置方法，重写错误判断和后果。"
+  },
+  "4414": {
+    "source_row": 4414,
+    "route_id": "r_c40359f819d132f72d54",
+    "P": [
+      "8a",
+      "383",
+      "391"
+    ],
+    "ABC": {
+      "A2": "A Married Person",
+      "B21": "Falling into misfortune through mistaken judgment",
+      "C2": "Emerges happily from a serious entanglement."
+    },
+    "source_stages": [
+      {
+        "P": "8a",
+        "position": "lead_up",
+        "source": 1277,
+        "en": "A has a repellant personality and, knowing it, he is timid in love · A is timid in love but, armed with a love charm, X, he becomes bold, and wins success"
+      },
+      {
+        "P": "383",
+        "position": "main_conflict",
+        "source": 4935,
+        "en": "A’s wife, B, has a birthmark which mars her beauty · Influenced by the thought, A grows discontented, and his love begins to wane"
+      },
+      {
+        "P": "391",
+        "position": "carry_on",
+        "source": 5014,
+        "en": "A, through mistaken judgment, becomes estranged from his loving wife, B · A has a foolish escapade with B-3, whereby his eyes are opened to his error and folly · A, enlightened and transformed by the revelation of his error, returns humbly to his wife, B"
+      }
+    ],
+    "adaptation_notes": "自卑者借护符壮胆并成婚。因妻子胎记错判她或婚姻价值，遭遇严重分裂。一次与第三人的荒唐周折揭明错误，他认错，关系获得实际恢复。"
+  },
+  "4449": {
+    "source_row": 4449,
+    "route_id": "r_0f4a9d291280edd52dd6",
+    "P": [
+      "539a",
+      "386",
+      "391"
+    ],
+    "ABC": {
+      "A2": "A Married Person",
+      "B21": "Falling into misfortune through mistaken judgment",
+      "C2": "Emerges happily from a serious entanglement."
+    },
+    "source_stages": [
+      {
+        "P": "539a",
+        "position": "lead_up",
+        "source": 6394,
+        "en": "A, husband of B, is the victim of egotistical self-deception and thinks himself a great man · A believes that he is prevented from becoming famous by the jealousy of his wife, B"
+      },
+      {
+        "P": "386",
+        "position": "main_conflict",
+        "source": 4963,
+        "en": "A leaves his devoted, loving wife, B, to take up with B-3, a woman who flatters his vanity · B-3 is wealthy, but shallow; and A, in following her advice, fails miserably in all his undertakings"
+      },
+      {
+        "P": "391",
+        "position": "carry_on",
+        "source": 5014,
+        "en": "A, through mistaken judgment, becomes estranged from his loving wife, B · A has a foolish escapade with B-3, whereby his eyes are opened to his error and folly · A, enlightened and transformed by the revelation of his error, returns humbly to his wife, B"
+      }
+    ],
+    "adaptation_notes": "丈夫以为妻子嫉妒他的才能。听信讨好者、离妻并经历事业失败。这场周折使他认清误判，回来认错，夫妻关系真正修复。把第三阶段的出走写作既有出走的因果延续。"
+  },
+  "7141": {
+    "source_row": 7141,
+    "route_id": "r_42125f1c4af980a5453d",
+    "P": [
+      "461",
+      "619",
+      "621"
+    ],
+    "ABC": {
+      "A2": "A Married Person",
+      "B21": "Falling into misfortune through mistaken judgment",
+      "C2": "Emerges happily from a serious entanglement."
+    },
+    "source_stages": [
+      {
+        "P": "461",
+        "position": "lead_up",
+        "source": 5649,
+        "en": "A is deeply in love with his wife, B · A faces failure in business —a failure which, he knows, will bring disaster to his married happiness"
+      },
+      {
+        "P": "619",
+        "position": "main_conflict",
+        "source": 7209,
+        "en": "A loses all his life’s savings · A plans to take has own life, but fate intervenes"
+      },
+      {
+        "P": "621",
+        "position": "carry_on",
+        "source": 7223,
+        "en": "A is swindled out of his life’s savings by A-5 · A, swindled out of his life’s savings by A-5, is about to take his own life when his lost money is returned to him by a mysterious person, AX · AX, a mysterious “righter of wrongs,” at the point of a gun takes from A-5 money out of which A-5 has swindled A and restores the money to A"
+      }
+    ],
+    "adaptation_notes": "深爱妻子的主角面临生意困境，因信错人丢光积蓄并陷入绝境。有人从骗子手中追回钱，切实摆脱事业和心理危机。用人物行动呈现信错人的判断及后果。"
+  },
+  "5482": {
+    "source_row": 5482,
+    "route_id": "r_371a3da76c4839c2241e",
+    "P": [
+      "382",
+      "486a",
+      "386"
+    ],
+    "ABC": {
+      "A2": "A Married Person",
+      "B22": "Following a wrong course through mistaken judgment",
+      "C1": "Pays a grim penalty in an unfortunate undertaking"
+    },
+    "source_stages": [
+      {
+        "P": "382",
+        "position": "lead_up",
+        "source": 4927,
+        "en": "A, in order to restore to B, without a confession of culpability, wealth of which he has secretly defrauded her, marries her · Then he falls in love with B-3"
+      },
+      {
+        "P": "486a",
+        "position": "main_conflict",
+        "source": 5861,
+        "en": "A, married to B, falls in love with B-3"
+      },
+      {
+        "P": "386",
+        "position": "carry_on",
+        "source": 4963,
+        "en": "A leaves his devoted, loving wife, B, to take up with B-3, a woman who flatters his vanity · B-3 is wealthy, but shallow; and A, in following her advice, fails miserably in all his undertakings"
+      }
+    ],
+    "adaptation_notes": "主角曾骗取一位女子的财产，娶她以隐秘补偿。误信另一人、偏离补偿责任并离妻，依照讨好者的建议行事而陷入严重事业失败。"
+  },
+  "5485": {
+    "source_row": 5485,
+    "route_id": "r_5df7b3b94cce8193b48a",
+    "P": [
+      "383",
+      "486a",
+      "386"
+    ],
+    "ABC": {
+      "A2": "A Married Person",
+      "B22": "Following a wrong course through mistaken judgment",
+      "C1": "Pays a grim penalty in an unfortunate undertaking"
+    },
+    "source_stages": [
+      {
+        "P": "383",
+        "position": "lead_up",
+        "source": 4935,
+        "en": "A’s wife, B, has a birthmark which mars her beauty · Influenced by the thought, A grows discontented, and his love begins to wane"
+      },
+      {
+        "P": "486a",
+        "position": "main_conflict",
+        "source": 5861,
+        "en": "A, married to B, falls in love with B-3"
+      },
+      {
+        "P": "386",
+        "position": "carry_on",
+        "source": 4963,
+        "en": "A leaves his devoted, loving wife, B, to take up with B-3, a woman who flatters his vanity · B-3 is wealthy, but shallow; and A, in following her advice, fails miserably in all his undertakings"
+      }
+    ],
+    "adaptation_notes": "主角因妻子外貌上的胎记而不满。误把讨好当作真知，爱上另一人后选择离妻并听信其建议，导致事业惨败。"
+  },
+  "5522": {
+    "source_row": 5522,
+    "route_id": "r_2e11223cbf8774a5f2d2",
+    "P": [
+      "484a",
+      "490a",
+      "576a"
+    ],
+    "ABC": {
+      "A2": "A Married Person",
+      "B22": "Following a wrong course through mistaken judgment",
+      "C1": "Pays a grim penalty in an unfortunate undertaking"
+    },
+    "source_stages": [
+      {
+        "P": "484a",
+        "position": "lead_up",
+        "source": 5842,
+        "en": "A and B, man and wife, struggle to realize a cherished ideal"
+      },
+      {
+        "P": "490a",
+        "position": "main_conflict",
+        "source": 5904,
+        "en": "A and B, man and wife, keep themselves in poverty by spending all their money for rich furnishings to put in a mansion they are going to build when they become wealthy · A and B keep themselves poor by buying rich furnishings for the mansion they are some day going to build; but the furnishings, inadequately housed, fall into ruin before A and B are able to build their air castle"
+      },
+      {
+        "P": "576a",
+        "position": "carry_on",
+        "source": 6782,
+        "en": "A suffers overwhelming sorrow because of the death of his wife, B · A’s sorrow over the death of his wife, B, culminates in hallucination"
+      }
+    ],
+    "adaptation_notes": "夫妻共同追求理想，却误以为先购置豪屋家具能逼近目标，持续投入以至贫困。家具毁损。随后妻子死亡，主角出现幻觉，突出错误路线造成的贫困与失去依靠。"
+  },
+  "6057": {
+    "source_row": 6057,
+    "route_id": "r_2c55fdf6bac39aaabb1f",
+    "P": [
+      "954",
+      "539a",
+      "386"
+    ],
+    "ABC": {
+      "A2": "A Married Person",
+      "B23": "Becoming involved in a complication that has to do with mistaken judgment and suspicion",
+      "C1": "Pays a grim penalty in an unfortunate undertaking"
+    },
+    "source_stages": [
+      {
+        "P": "954",
+        "position": "lead_up",
+        "source": 10272,
+        "en": "A, through erring imagination, becomes discontented with his life and surroundings · A, discontented, in a spirit of revolt seeks to achieve contentment"
+      },
+      {
+        "P": "539a",
+        "position": "main_conflict",
+        "source": 6394,
+        "en": "A, husband of B, is the victim of egotistical self-deception and thinks himself a great man · A believes that he is prevented from becoming famous by the jealousy of his wife, B"
+      },
+      {
+        "P": "386",
+        "position": "carry_on",
+        "source": 4963,
+        "en": "A leaves his devoted, loving wife, B, to take up with B-3, a woman who flatters his vanity · B-3 is wealthy, but shallow; and A, in following her advice, fails miserably in all his undertakings"
+      }
+    ],
+    "adaptation_notes": "主角因想象中的生活不满寻求改变，误信妻子嫉妒而阻他成名，离开忠实妻子投向迎合者，照其建议行动导致严重事业失败。"
+  },
+  "6059": {
+    "source_row": 6059,
+    "route_id": "r_b83c409b36b52c9ede76",
+    "P": [
+      "966",
+      "539a",
+      "386"
+    ],
+    "ABC": {
+      "A2": "A Married Person",
+      "B23": "Becoming involved in a complication that has to do with mistaken judgment and suspicion",
+      "C1": "Pays a grim penalty in an unfortunate undertaking"
+    },
+    "source_stages": [
+      {
+        "P": "966",
+        "position": "lead_up",
+        "source": 10400,
+        "en": "A has set his heart on accomplishing something beyond his powers, and his happiness depends upon his success"
+      },
+      {
+        "P": "539a",
+        "position": "main_conflict",
+        "source": 6394,
+        "en": "A, husband of B, is the victim of egotistical self-deception and thinks himself a great man · A believes that he is prevented from becoming famous by the jealousy of his wife, B"
+      },
+      {
+        "P": "386",
+        "position": "carry_on",
+        "source": 4963,
+        "en": "A leaves his devoted, loving wife, B, to take up with B-3, a woman who flatters his vanity · B-3 is wealthy, but shallow; and A, in following her advice, fails miserably in all his undertakings"
+      }
+    ],
+    "adaptation_notes": "主角将幸福押在超出能力的事业上，误信妻子嫉妒而阻他成名，离开忠实妻子投向迎合者，照其建议行动导致严重事业失败。"
+  },
+  "6101": {
+    "source_row": 6101,
+    "route_id": "r_b31f77d43c54cdb2234f",
+    "P": [
+      "420",
+      "542",
+      "386"
+    ],
+    "ABC": {
+      "A2": "A Married Person",
+      "B23": "Becoming involved in a complication that has to do with mistaken judgment and suspicion",
+      "C1": "Pays a grim penalty in an unfortunate undertaking"
+    },
+    "source_stages": [
+      {
+        "P": "420",
+        "position": "lead_up",
+        "source": 5254,
+        "en": "A lives unhappily with his wife, B · A’s marital discontent prompts him to reckless and questionable adventures"
+      },
+      {
+        "P": "542",
+        "position": "main_conflict",
+        "source": 6424,
+        "en": "A labors under the mistaken belief that the altruism of his wife, B, is prompted by selfish motives"
+      },
+      {
+        "P": "386",
+        "position": "carry_on",
+        "source": 4963,
+        "en": "A leaves his devoted, loving wife, B, to take up with B-3, a woman who flatters his vanity · B-3 is wealthy, but shallow; and A, in following her advice, fails miserably in all his undertakings"
+      }
+    ],
+    "adaptation_notes": "婚姻不满促使主角鲁莽冒险。他误以为妻子的善举出于私心，离开忠实妻子投向迎合者，照其建议行动导致严重事业失败。"
+  },
+  "6058": {
+    "source_row": 6058,
+    "route_id": "r_088ff7771035bbda18b1",
+    "P": [
+      "954",
+      "539a",
+      "391"
+    ],
+    "ABC": {
+      "A2": "A Married Person",
+      "B23": "Becoming involved in a complication that has to do with mistaken judgment and suspicion",
+      "C2": "Emerges happily from a serious entanglement."
+    },
+    "source_stages": [
+      {
+        "P": "954",
+        "position": "lead_up",
+        "source": 10272,
+        "en": "A, through erring imagination, becomes discontented with his life and surroundings · A, discontented, in a spirit of revolt seeks to achieve contentment"
+      },
+      {
+        "P": "539a",
+        "position": "main_conflict",
+        "source": 6394,
+        "en": "A, husband of B, is the victim of egotistical self-deception and thinks himself a great man · A believes that he is prevented from becoming famous by the jealousy of his wife, B"
+      },
+      {
+        "P": "391",
+        "position": "carry_on",
+        "source": 5014,
+        "en": "A, through mistaken judgment, becomes estranged from his loving wife, B · A has a foolish escapade with B-3, whereby his eyes are opened to his error and folly · A, enlightened and transformed by the revelation of his error, returns humbly to his wife, B"
+      }
+    ],
+    "adaptation_notes": "主角因想象中的生活不满寻求改变，误信妻子嫉妒而阻他成名。经历与第三人的荒唐周折，得到推翻误判的证据，认错后关系实际复原。"
+  },
+  "6060": {
+    "source_row": 6060,
+    "route_id": "r_ff39f0f41bd4028daad6",
+    "P": [
+      "966",
+      "539a",
+      "391"
+    ],
+    "ABC": {
+      "A2": "A Married Person",
+      "B23": "Becoming involved in a complication that has to do with mistaken judgment and suspicion",
+      "C2": "Emerges happily from a serious entanglement."
+    },
+    "source_stages": [
+      {
+        "P": "966",
+        "position": "lead_up",
+        "source": 10400,
+        "en": "A has set his heart on accomplishing something beyond his powers, and his happiness depends upon his success"
+      },
+      {
+        "P": "539a",
+        "position": "main_conflict",
+        "source": 6394,
+        "en": "A, husband of B, is the victim of egotistical self-deception and thinks himself a great man · A believes that he is prevented from becoming famous by the jealousy of his wife, B"
+      },
+      {
+        "P": "391",
+        "position": "carry_on",
+        "source": 5014,
+        "en": "A, through mistaken judgment, becomes estranged from his loving wife, B · A has a foolish escapade with B-3, whereby his eyes are opened to his error and folly · A, enlightened and transformed by the revelation of his error, returns humbly to his wife, B"
+      }
+    ],
+    "adaptation_notes": "主角将幸福押在超出能力的事业上，误信妻子嫉妒而阻他成名。经历与第三人的荒唐周折，得到推翻误判的证据，认错后关系实际复原。"
+  },
+  "6102": {
+    "source_row": 6102,
+    "route_id": "r_980e513bf0e9dabfe4ed",
+    "P": [
+      "420",
+      "542",
+      "391"
+    ],
+    "ABC": {
+      "A2": "A Married Person",
+      "B23": "Becoming involved in a complication that has to do with mistaken judgment and suspicion",
+      "C2": "Emerges happily from a serious entanglement."
+    },
+    "source_stages": [
+      {
+        "P": "420",
+        "position": "lead_up",
+        "source": 5254,
+        "en": "A lives unhappily with his wife, B · A’s marital discontent prompts him to reckless and questionable adventures"
+      },
+      {
+        "P": "542",
+        "position": "main_conflict",
+        "source": 6424,
+        "en": "A labors under the mistaken belief that the altruism of his wife, B, is prompted by selfish motives"
+      },
+      {
+        "P": "391",
+        "position": "carry_on",
+        "source": 5014,
+        "en": "A, through mistaken judgment, becomes estranged from his loving wife, B · A has a foolish escapade with B-3, whereby his eyes are opened to his error and folly · A, enlightened and transformed by the revelation of his error, returns humbly to his wife, B"
+      }
+    ],
+    "adaptation_notes": "婚姻不满促使主角鲁莽冒险。他误以为妻子的善举出于私心。经历与第三人的荒唐周折，得到推翻误判的证据，认错后关系实际复原。"
+  },
+  "6075": {
+    "source_row": 6075,
+    "route_id": "r_80791c495f2d3b586528",
+    "P": [
+      "719b",
+      "540",
+      "571"
+    ],
+    "ABC": {
+      "A2": "A Married Person",
+      "B23": "Becoming involved in a complication that has to do with mistaken judgment and suspicion",
+      "C13": "Comes finally to the blank wall of enigma."
+    },
+    "source_stages": [
+      {
+        "P": "719b",
+        "position": "lead_up",
+        "source": 8110,
+        "en": "A, passenger on a vessel on the high seas, is made a prisoner when the vessel is captured by mutineers, A-5, A-5, A-5 · A, captured by mutineers, A-5, A-5, A-5, is placed in a small boat and cast adrift on the high seas"
+      },
+      {
+        "P": "540",
+        "position": "main_conflict",
+        "source": 6407,
+        "en": "A, husband of B, vanishes mysteriously · A, husband of B, and B-3, both vanish mysteriously at the same time · Gossip has it that A, husband of B, has eloped with B-3"
+      },
+      {
+        "P": "571",
+        "position": "carry_on",
+        "source": 6736,
+        "en": "A, mysteriously missing, returns to his home and his wife, B, in a dazed condition, unable to give any explanations"
+      }
+    ],
+    "adaptation_notes": "已婚主角乘船遭遇叛变，被放逐漂流。与另一人同期消失导致私奔传言；妻子或社群据传言误判并采取行动。主角回家，仍留有关键经过无法解释。"
+  },
+  "6079": {
+    "source_row": 6079,
+    "route_id": "r_6ab88841f62f422e3dd1",
+    "P": [
+      "770a",
+      "540",
+      "571"
+    ],
+    "ABC": {
+      "A2": "A Married Person",
+      "B23": "Becoming involved in a complication that has to do with mistaken judgment and suspicion",
+      "C13": "Comes finally to the blank wall of enigma."
+    },
+    "source_stages": [
+      {
+        "P": "770a",
+        "position": "lead_up",
+        "source": 8540,
+        "en": "A is heavily in debt · A, in order to secure money to pay off his pressing obligations, leaves home to take a position at a distance; and he leaves suddenly and mysteriously without telling his creditors he is going"
+      },
+      {
+        "P": "540",
+        "position": "main_conflict",
+        "source": 6407,
+        "en": "A, husband of B, vanishes mysteriously · A, husband of B, and B-3, both vanish mysteriously at the same time · Gossip has it that A, husband of B, has eloped with B-3"
+      },
+      {
+        "P": "571",
+        "position": "carry_on",
+        "source": 6736,
+        "en": "A, mysteriously missing, returns to his home and his wife, B, in a dazed condition, unable to give any explanations"
+      }
+    ],
+    "adaptation_notes": "已婚主角为还债秘密出走找工作。与另一人同期消失导致私奔传言；妻子或社群据传言误判并采取行动。主角回家，仍留有关键经过无法解释。"
+  },
+  "6083": {
+    "source_row": 6083,
+    "route_id": "r_ec236383a464840453e5",
+    "P": [
+      "743b",
+      "540",
+      "571"
+    ],
+    "ABC": {
+      "A2": "A Married Person",
+      "B23": "Becoming involved in a complication that has to do with mistaken judgment and suspicion",
+      "C13": "Comes finally to the blank wall of enigma."
+    },
+    "source_stages": [
+      {
+        "P": "743b",
+        "position": "lead_up",
+        "source": 8325,
+        "en": "A commits a transgression. A, in order to escape the consequences of a transgression, flees secretly to a distant place and assumes a fictitious name"
+      },
+      {
+        "P": "540",
+        "position": "main_conflict",
+        "source": 6407,
+        "en": "A, husband of B, vanishes mysteriously · A, husband of B, and B-3, both vanish mysteriously at the same time · Gossip has it that A, husband of B, has eloped with B-3"
+      },
+      {
+        "P": "571",
+        "position": "carry_on",
+        "source": 6736,
+        "en": "A, mysteriously missing, returns to his home and his wife, B, in a dazed condition, unable to give any explanations"
+      }
+    ],
+    "adaptation_notes": "已婚主角因一项过失秘密出走并假名生活。与另一人同期消失导致私奔传言；妻子或社群据传言误判并采取行动。主角回家，仍留有关键经过无法解释。"
+  },
+  "6394": {
+    "source_row": 6394,
+    "route_id": "r_0bcb4d8045a004a35a77",
+    "P": [
+      "483a",
+      "567",
+      "1323a"
+    ],
+    "ABC": {
+      "A2": "A Married Person",
+      "B46": "Seeking retaliation for a grievous wrong that is either real or fancied",
+      "C8": "Achieves a spiritual victory"
+    },
+    "source_stages": [
+      {
+        "P": "483a",
+        "position": "lead_up",
+        "source": 5828,
+        "en": "B, wife of A, falls into misfortune · A-3, a man of evil character, seeks by violence and while intoxicated, to dishonor B, wife of A"
+      },
+      {
+        "P": "567",
+        "position": "main_conflict",
+        "source": 6683,
+        "en": "A’s wife, B, is dishonored (and slain?) by A-3 · A’s wife. B, is dishonored and slain, during the war, by an enemy officer, A-3 · A seeks to find A-3 and be revenged on him for a grievous wrong committed against A’s wife, B"
+      },
+      {
+        "P": "1323a",
+        "position": "carry_on",
+        "source": 13706,
+        "en": "A, seeking revenge against B-3 for a wrong committed by her husband, A-3, who is dead, finds that B-3 treasures A-3’s memory most sacredly, unaware of his evil character · A could destroy the beautiful love and devotion of B-3, for her dead husband, A-3, by telling her the sort of man A-3 was · A, in a spiritual victory, decides to forego a cherished enterprise and spare an innocent woman her happy but mistaken ideals"
+      }
+    ],
+    "adaptation_notes": "妻子遭酒醉者粗暴袭击，战乱中更遭同一人严重伤害。丈夫寻仇。加害者已死，他转而动念摧毁遗孀对亡夫的信念，最后主动放弃并使她免受伤害。"
+  },
+  "6408": {
+    "source_row": 6408,
+    "route_id": "r_59d465fbdee8b488629f",
+    "P": [
+      "492b",
+      "567",
+      "1323a"
+    ],
+    "ABC": {
+      "A2": "A Married Person",
+      "B46": "Seeking retaliation for a grievous wrong that is either real or fancied",
+      "C8": "Achieves a spiritual victory"
+    },
+    "source_stages": [
+      {
+        "P": "492b",
+        "position": "lead_up",
+        "source": 5939,
+        "en": "B’s husband, A, is a poor man · B loves jewels and fine clothes which her husband, A, is unable to give her · B is persuaded to accept a valuable piece of jewelry from an old admirer, A-3 · B tells A, her husband, that a valuable piece of jewelry, given her by A-3, is set with imitation stones and that she bought it for herself"
+      },
+      {
+        "P": "567",
+        "position": "main_conflict",
+        "source": 6683,
+        "en": "A’s wife, B, is dishonored (and slain?) by A-3 · A’s wife. B, is dishonored and slain, during the war, by an enemy officer, A-3 · A seeks to find A-3 and be revenged on him for a grievous wrong committed against A’s wife, B"
+      },
+      {
+        "P": "1323a",
+        "position": "carry_on",
+        "source": 13706,
+        "en": "A, seeking revenge against B-3 for a wrong committed by her husband, A-3, who is dead, finds that B-3 treasures A-3’s memory most sacredly, unaware of his evil character · A could destroy the beautiful love and devotion of B-3, for her dead husband, A-3, by telling her the sort of man A-3 was · A, in a spiritual victory, decides to forego a cherished enterprise and spare an innocent woman her happy but mistaken ideals"
+      }
+    ],
+    "adaptation_notes": "妻子因贫困仍喜珠宝，收下旧追求者所赠珠宝并向丈夫隐瞒。此人在战乱中严重伤害她。丈夫寻仇，对方已死，面对无辜遗孀时主动放弃戳破她的信念。"
+  },
+  "6415": {
+    "source_row": 6415,
+    "route_id": "r_f012112e4e7ce1ee1d65",
+    "P": [
+      "583b",
+      "567",
+      "1323a"
+    ],
+    "ABC": {
+      "A2": "A Married Person",
+      "B46": "Seeking retaliation for a grievous wrong that is either real or fancied",
+      "C8": "Achieves a spiritual victory"
+    },
+    "source_stages": [
+      {
+        "P": "583b",
+        "position": "lead_up",
+        "source": 6854,
+        "en": "B, wife of A, is desperately in need of money for a certain purpose · A-3, a rejected lover of B’s, promises to help B, wife of A, if she will come to his apartment for an interview"
+      },
+      {
+        "P": "567",
+        "position": "main_conflict",
+        "source": 6683,
+        "en": "A’s wife, B, is dishonored (and slain?) by A-3 · A’s wife. B, is dishonored and slain, during the war, by an enemy officer, A-3 · A seeks to find A-3 and be revenged on him for a grievous wrong committed against A’s wife, B"
+      },
+      {
+        "P": "1323a",
+        "position": "carry_on",
+        "source": 13706,
+        "en": "A, seeking revenge against B-3 for a wrong committed by her husband, A-3, who is dead, finds that B-3 treasures A-3’s memory most sacredly, unaware of his evil character · A could destroy the beautiful love and devotion of B-3, for her dead husband, A-3, by telling her the sort of man A-3 was · A, in a spiritual victory, decides to forego a cherished enterprise and spare an innocent woman her happy but mistaken ideals"
+      }
+    ],
+    "adaptation_notes": "妻子急需一笔钱，被曾拒绝的追求者以帮助为名邀请见面。此人在战乱中严重伤害她。丈夫寻仇，对方已死，面对无辜遗孀时主动放弃戳破她的信念。"
+  }
+}

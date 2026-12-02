@@ -1,0 +1,170 @@
+[
+  {
+    "id": "R371_古代",
+    "name": "P:17a",
+    "verdict": "uncertain",
+    "paragraph_id": "D03",
+    "quote": "自己已经放不下这个女人了",
+    "reason": "两人相爱或动情，女方的婚姻约束可以核验。正文对原 P17a 明示的主人公未婚状态缺少直接证据。"
+  },
+  {
+    "id": "R371_现代",
+    "name": "P:17a",
+    "verdict": "uncertain",
+    "paragraph_id": "D03",
+    "quote": "但他没动",
+    "reason": "两人相爱或动情，女方的婚姻约束可以核验。正文对原 P17a 明示的主人公未婚状态缺少直接证据。"
+  },
+  {
+    "id": "R371_科幻",
+    "name": "P:17a",
+    "verdict": "uncertain",
+    "paragraph_id": "D06",
+    "quote": "她握住他的手指，没有松开",
+    "reason": "两人相爱或动情，女方的婚姻约束可以核验。正文对原 P17a 明示的主人公未婚状态缺少直接证据。"
+  },
+  {
+    "id": "R373_现代",
+    "name": "P:17a",
+    "verdict": "uncertain",
+    "paragraph_id": "D02",
+    "quote": "老赵是我丈夫，结婚八年了",
+    "reason": "两人相爱或动情，女方的婚姻约束可以核验。正文对原 P17a 明示的主人公未婚状态缺少直接证据。"
+  },
+  {
+    "id": "R373_科幻",
+    "name": "P:17a",
+    "verdict": "uncertain",
+    "paragraph_id": "D03",
+    "quote": "我连女朋友都没有",
+    "reason": "两人相爱或动情，女方的婚姻约束可以核验。正文对原 P17a 明示的主人公未婚状态缺少直接证据。"
+  },
+  {
+    "id": "R374_古代",
+    "name": "P:17a",
+    "verdict": "uncertain",
+    "paragraph_id": "D03",
+    "quote": "线没断，我等它断",
+    "reason": "两人相爱或动情，女方的婚姻约束可以核验。正文对原 P17a 明示的主人公未婚状态缺少直接证据。"
+  },
+  {
+    "id": "R374_现代",
+    "name": "P:17a",
+    "verdict": "uncertain",
+    "paragraph_id": "D04",
+    "quote": "两人都没再提那晚的事，但夜里岩洞的睡袋挨得近了",
+    "reason": "两人相爱或动情，女方的婚姻约束可以核验。正文对原 P17a 明示的主人公未婚状态缺少直接证据。"
+  },
+  {
+    "id": "R371_古代",
+    "name": "A",
+    "verdict": "pass",
+    "paragraph_id": "D03",
+    "quote": "自己已经放不下这个女人了",
+    "reason": "用主人公参与恋情的正文场景作为 A1 证据。"
+  },
+  {
+    "id": "R371_现代",
+    "name": "A",
+    "verdict": "pass",
+    "paragraph_id": "D03",
+    "quote": "他只知道自己已经陷进去了",
+    "reason": "用主人公参与恋情的正文场景作为 A1 证据。"
+  },
+  {
+    "id": "R371_科幻",
+    "name": "A",
+    "verdict": "pass",
+    "paragraph_id": "D06",
+    "quote": "她握住他的手指，没有松开",
+    "reason": "用主人公参与恋情的正文场景作为 A1 证据。"
+  },
+  {
+    "id": "R373_古代",
+    "name": "A",
+    "verdict": "pass",
+    "paragraph_id": "D03",
+    "quote": "两人嘴唇碰在一起",
+    "reason": "用主人公参与恋情的正文场景作为 A1 证据。"
+  },
+  {
+    "id": "R388_古代",
+    "name": "A",
+    "verdict": "pass",
+    "paragraph_id": "D03",
+    "quote": "忽然想起家中妻子陈素娘",
+    "reason": "主角沈墨林在恋情开始时已有妻子，支持 A2。"
+  },
+  {
+    "id": "R374_现代",
+    "name": "C",
+    "verdict": "uncertain",
+    "paragraph_id": "D08",
+    "quote": "有潮汐，有信号，还有你",
+    "reason": "主角截肢发生在出现假死骗局之前。最终两人重归同一地点，爱情和骗局对主角造成的灾难性结果仍需证据。"
+  },
+  {
+    "id": "R374_科幻",
+    "name": "题材",
+    "verdict": "uncertain",
+    "paragraph_id": "D04",
+    "quote": "截获一段主站发往陆基指挥部的加密报文",
+    "reason": "冰盖断裂、短波台和频谱识别均可落在当代科考。未来设定或超出现实条件的技术对因果的作用证据不足。"
+  },
+  {
+    "id": "R6102_科幻",
+    "name": "C",
+    "verdict": "uncertain",
+    "paragraph_id": "D07",
+    "quote": "林善没有立刻原谅他",
+    "reason": "正文明确认错与请求帮忙，关系是否实际恢复留在场景之外，C2 仍待确认。"
+  },
+  {
+    "id": "R6178_古代",
+    "name": "B",
+    "verdict": "uncertain",
+    "paragraph_id": "D04",
+    "quote": "判了离异",
+    "reason": "再婚发生于离异、相信伴侣已死亡或受家族强制等情境。正文对恋爱失信作为不幸主因的叙述不足，暂缓 B12。"
+  },
+  {
+    "id": "R6178_现代",
+    "name": "B",
+    "verdict": "uncertain",
+    "paragraph_id": "D04",
+    "quote": "翻出法院的宣告死亡判决书",
+    "reason": "再婚发生于离异、相信伴侣已死亡或受家族强制等情境。正文对恋爱失信作为不幸主因的叙述不足，暂缓 B12。"
+  },
+  {
+    "id": "R6178_科幻",
+    "name": "B",
+    "verdict": "uncertain",
+    "paragraph_id": "D04",
+    "quote": "列他为“失踪，推定死亡”",
+    "reason": "再婚发生于离异、相信伴侣已死亡或受家族强制等情境。正文对恋爱失信作为不幸主因的叙述不足，暂缓 B12。"
+  },
+  {
+    "id": "R6168_古代",
+    "name": "B",
+    "verdict": "uncertain",
+    "paragraph_id": "D04",
+    "quote": "她以为自己死了，改嫁也是常理",
+    "reason": "再婚发生于离异、相信伴侣已死亡或受家族强制等情境。正文对恋爱失信作为不幸主因的叙述不足，暂缓 B12。"
+  },
+  {
+    "id": "R6173_古代",
+    "name": "B",
+    "verdict": "uncertain",
+    "paragraph_id": "D04",
+    "quote": "后来族里逼她改嫁",
+    "reason": "再婚发生于离异、相信伴侣已死亡或受家族强制等情境。正文对恋爱失信作为不幸主因的叙述不足，暂缓 B12。"
+  },
+  {
+    "id": "R6173_科幻",
+    "name": "B",
+    "verdict": "uncertain",
+    "paragraph_id": "D02",
+    "quote": "法院正式宣告陈默死亡",
+    "reason": "再婚发生于离异、相信伴侣已死亡或受家族强制等情境。正文对恋爱失信作为不幸主因的叙述不足，暂缓 B12。"
+  }
+]

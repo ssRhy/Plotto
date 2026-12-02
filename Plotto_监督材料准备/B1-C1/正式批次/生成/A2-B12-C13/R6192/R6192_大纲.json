@@ -1,0 +1,179 @@
+{
+  "chain": [
+    "764",
+    "551",
+    "585a"
+  ],
+  "records": [
+    {
+      "row_number": 6192,
+      "B": 12,
+      "C": [
+        13
+      ],
+      "stages": [
+        {
+          "P": "764",
+          "source": 8490,
+          "ref": "764",
+          "ref_group": "764",
+          "ref_line": 6509,
+          "en": "A, in order to save his friend, A-2, picks a quarrel with A-2’s enemy, A-3, and slays him · A, in order to protect A-2, slays A-3, quondam enemy of A-2’s, unaware that A-2 and A-3 have composed their differences, and that A-3 has become A-2’s friend and financial backer",
+          "zh": "A，为了救朋友 A-2，与 A-2 的敌人 A-3 发生争执，并将其杀死 · A 为了保护 A-2，杀了 A-2 从前的仇人 A-3。他不知道两人已经和解，A-3 甚至已成为 A-2 的朋友和资助者。",
+          "reviewed": true
+        },
+        {
+          "P": "551",
+          "source": 6509,
+          "en": "A discovers that his wife, B, is the mother of A-2’s son, CH",
+          "zh": "A 发现他的妻子 B 是 A-2 儿子 CH 的母亲。",
+          "reviewed": true
+        },
+        {
+          "P": "585a",
+          "source": 6879,
+          "ref": "585a",
+          "ref_group": "585a",
+          "ref_line": 6511,
+          "en": "B, wife of A, leaves home suddenly on important business while A is absent · B, leaving home suddenly during the absence of her husband, A, writes a line to A explaining her departure, but the wind whisks the note out of an open window and away. B’s absence is accounted a mysterious disappearance",
+          "zh": "A 的妻子 B 在丈夫外出时因重要事务突然离家 · B 留便条给 A 说明离开的原因，风却把便条从敞开的窗户吹走了。B 因而被认为是神秘失踪。",
+          "reviewed": true
+        }
+      ],
+      "outline": {
+        "title": "被风吹走的便条",
+        "target_C": 13,
+        "adaptation_constraints": [
+          "在前置或核心情节交代原书证据中的已婚人物、其配偶及婚姻状态。原书证据：A discovers that his wife",
+          "写清谁违背了什么感情承诺、这一事实如何被发现或造成厄运。",
+          "结尾写清已经知道了什么，以及哪一件关键事实到最后仍无法证实或解释。",
+          "采用原书选段和换角关系；如需补足前因后果，以简短、明确的事件承接，注明依据。"
+        ],
+        "masterplot": {
+          "A": {
+            "clause": 2,
+            "label": "已婚的人",
+            "summary": "沈砚与林素结婚三年，婚姻表面安稳；他为救朋友顾承，与顾承的旧仇人韩魁发生争执并将其杀死，却不知顾承与韩魁早已和解、韩魁已成为顾承的朋友和资助者。"
+          },
+          "B": {
+            "clause": 12,
+            "label": "因感情中的不忠而陷入厄运",
+            "summary": "沈砚与林素结婚三年，婚姻表面安稳；他为救朋友顾承，与顾承的旧仇人韩魁发生争执并将其杀死，却不知顾承与韩魁早已和解、韩魁已成为顾承的朋友和资助者。\n\n沈砚在顾承家中见到顾晓的出生文书，确认妻子林素正是顾晓的生母。林素隐瞒了为顾承生子的旧情，违背了对沈砚的婚姻承诺，沈砚由此陷入被欺瞒的厄运。\n\n沈砚外出期间，林素因一件不肯明说的重要事务突然离家；她留下说明缘由的便条，却被风吹出敞开的窗户。林素从此被视为神秘失踪，沈砚已知她隐瞒与顾承的旧情、是顾晓生母，但便条所写何内容、她为何一去不返，始终无法证实或解释。",
+            "stages": [
+              {
+                "P": "764",
+                "role": "前置情节"
+              },
+              {
+                "P": "551",
+                "role": "核心情节"
+              },
+              {
+                "P": "585a",
+                "role": "后续情节"
+              }
+            ]
+          },
+          "C": {
+            "clause": 13,
+            "label": "最终面对无法解释的谜团",
+            "summary": "沈砚外出期间，林素因一件不肯明说的重要事务突然离家；她留下说明缘由的便条，却被风吹出敞开的窗户。林素从此被视为神秘失踪，沈砚已知她隐瞒与顾承的旧情、是顾晓生母，但便条所写何内容、她为何一去不返，始终无法证实或解释。"
+          }
+        },
+        "characters": [
+          {
+            "symbols": [
+              "A"
+            ],
+            "name": "沈砚",
+            "role": "已婚男子，林素之夫，顾承之友；为救顾承杀死韩魁"
+          },
+          {
+            "symbols": [
+              "A-2"
+            ],
+            "name": "顾承",
+            "role": "沈砚的朋友，顾晓之父；与韩魁早已和解并受其资助"
+          },
+          {
+            "symbols": [
+              "A-3"
+            ],
+            "name": "韩魁",
+            "role": "顾承从前的仇人，后成其朋友和资助者，被沈砚杀死"
+          },
+          {
+            "symbols": [
+              "B"
+            ],
+            "name": "林素",
+            "role": "沈砚之妻，顾晓生母；隐瞒与顾承的旧情，后神秘失踪"
+          },
+          {
+            "symbols": [
+              "CH"
+            ],
+            "name": "顾晓",
+            "role": "顾承之子，生母为林素"
+          }
+        ],
+        "paragraphs": [
+          {
+            "function": "交代婚姻，救友杀人",
+            "text": "沈砚与林素结婚三年，婚姻表面安稳；他为救朋友顾承，与顾承的旧仇人韩魁发生争执并将其杀死，却不知顾承与韩魁早已和解、韩魁已成为顾承的朋友和资助者。",
+            "basis": [
+              "情节落实",
+              "衔接补写"
+            ],
+            "abc": [
+              "A2"
+            ],
+            "P": "764",
+            "paragraph_id": "R6192-D01"
+          },
+          {
+            "function": "核心发现，揭破隐瞒",
+            "text": "沈砚在顾承家中见到顾晓的出生文书，确认妻子林素正是顾晓的生母。林素隐瞒了为顾承生子的旧情，违背了对沈砚的婚姻承诺，沈砚由此陷入被欺瞒的厄运。",
+            "basis": [
+              "情节落实"
+            ],
+            "abc": [
+              "B12"
+            ],
+            "P": "551",
+            "paragraph_id": "R6192-D02"
+          },
+          {
+            "function": "妻子失踪成谜",
+            "text": "沈砚外出期间，林素因一件不肯明说的重要事务突然离家；她留下说明缘由的便条，却被风吹出敞开的窗户。林素从此被视为神秘失踪，沈砚已知她隐瞒与顾承的旧情、是顾晓生母，但便条所写何内容、她为何一去不返，始终无法证实或解释。",
+            "basis": [
+              "情节落实",
+              "C13结局补写"
+            ],
+            "abc": [
+              "C13"
+            ],
+            "P": "585a",
+            "paragraph_id": "R6192-D03"
+          }
+        ]
+      }
+    }
+  ],
+  "generation": {
+    "model": "deepseek-flash",
+    "response_id": "d275a8cb-e8af-49b4-bfad-00fb3ea9153e",
+    "status": "completed",
+    "usage": {
+      "input_tokens": 2425,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 2365,
+      "output_tokens_details": {
+        "reasoning_tokens": 1913
+      },
+      "total_tokens": 4790
+    }
+  }
+}

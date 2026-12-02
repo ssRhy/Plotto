@@ -1,0 +1,178 @@
+{
+  "chain": [
+    "812a",
+    "385b",
+    "576a"
+  ],
+  "records": [
+    {
+      "row_number": 4444,
+      "B": 21,
+      "C": [
+        1
+      ],
+      "stages": [
+        {
+          "P": "812a",
+          "source": 8942,
+          "ref": "812a ch A-4 to B-2",
+          "ref_group": "812a ch A-4 to B-2",
+          "ref_line": 4954,
+          "operations": [
+            {
+              "type": "change",
+              "changes": [
+                {
+                  "from": "A-4",
+                  "to": "B-2",
+                  "last": false
+                }
+              ]
+            }
+          ],
+          "en": "B, sympathetic and generous, befriends a needy stranger, B-2 · B, through befriending a needy stranger, B-2, becomes involved in an unpleasant complication",
+          "zh": "富有同情心又慷慨的 B 同落难的陌生人 B-2 交了朋友 · B 因为结交了落难的陌生人 B-2，卷入了一场麻烦。",
+          "reviewed": true
+        },
+        {
+          "P": "385b",
+          "source": 4954,
+          "en": "A is asked by B-2 a friend of his deceased wife, B, for a bundle of love letters which B-2 had given to B for safe-keeping · A, husband of B, suspects B of receiving love letters—and discovers that the letters were merely being held by B for B-2 for safe-keeping",
+          "zh": "B-2 是 A 已故妻子 B 的朋友，曾把一捆情书交给 B 保管，如今来找 A 讨回这些信 · B 的丈夫 A 本以为 B 收到了情书，后来发现她只是在替 B-2 保管。",
+          "reviewed": true
+        },
+        {
+          "P": "576a",
+          "source": 6782,
+          "ref": "576a, b",
+          "ref_group": "576a, b",
+          "ref_line": 4959,
+          "en": "A suffers overwhelming sorrow because of the death of his wife, B · A’s sorrow over the death of his wife, B, culminates in hallucination",
+          "zh": "A 因妻子 B 的去世而悲痛欲绝 · A 因妻子 B 的去世而悲痛至极，产生幻觉。",
+          "reviewed": true
+        }
+      ],
+      "outline": {
+        "title": "一捆旧信",
+        "target_C": 1,
+        "adaptation_constraints": [
+          "在前置或核心情节交代原书证据中的已婚人物、其配偶及婚姻状态。原书证据：A, husband of",
+          "写清谁基于什么线索误判了什么，及这个判断怎样推动了造成厄运的行动。",
+          "结尾写清因该行动而已经付出的具体、严重代价。",
+          "采用原书选段和换角关系；如需补足前因后果，以简短、明确的事件承接，注明依据。"
+        ],
+        "masterplot": {
+          "A": {
+            "clause": 2,
+            "label": "已婚的人",
+            "summary": "苏州钟表匠沈砚秋与妻子顾曼卿成婚三年，铺子生意清淡却安稳。曼卿心软慷慨，见旧识陆子昂落魄来投，便替他赁下住处、垫付药钱，两人以姐弟相称。"
+          },
+          "B": {
+            "clause": 21,
+            "label": "因判断错误而陷入厄运",
+            "summary": "苏州钟表匠沈砚秋与妻子顾曼卿成婚三年，铺子生意清淡却安稳。曼卿心软慷慨，见旧识陆子昂落魄来投，便替他赁下住处、垫付药钱，两人以姐弟相称。\n\n陆子昂上门，要讨回当年托曼卿保管的一捆情书；沈砚秋早从妻子妆奁中翻出那些信，认定她与人私通，曾在雨夜当众斥责并将她赶出家门，曼卿当夜失足落水身亡。此刻他才听陆子昂说明：那些信是陆子昂写给另一个女子的，曼卿只是代为保管、信守不向外人道的承诺。\n\n丧妻之后，沈砚秋守着那捆信日夜不眠，悲痛至极，竟在钟表铺里看见曼卿推门进来，与她说话、替她上发条，直到邻人唤他才发现屋里空无一人。他因那场误判永远失去了妻子，此后只在幻觉里与她相对度日。",
+            "stages": [
+              {
+                "P": "812a",
+                "role": "前置情节"
+              },
+              {
+                "P": "385b",
+                "role": "核心情节"
+              },
+              {
+                "P": "576a",
+                "role": "后续情节"
+              }
+            ]
+          },
+          "C": {
+            "clause": 1,
+            "label": "在一项不幸的事业中付出惨重代价",
+            "summary": "丧妻之后，沈砚秋守着那捆信日夜不眠，悲痛至极，竟在钟表铺里看见曼卿推门进来，与她说话、替她上发条，直到邻人唤他才发现屋里空无一人。他因那场误判永远失去了妻子，此后只在幻觉里与她相对度日。"
+          }
+        },
+        "characters": [
+          {
+            "symbols": [
+              "B"
+            ],
+            "name": "顾曼卿",
+            "role": "沈砚秋的妻子，心软慷慨，收留了落魄来投的旧识陆子昂，并替他保管一捆情书"
+          },
+          {
+            "symbols": [
+              "B-2"
+            ],
+            "name": "陆子昂",
+            "role": "曼卿的旧识，落魄的落难陌生人，那捆情书的真正主人与写信人"
+          },
+          {
+            "symbols": [
+              "A"
+            ],
+            "name": "沈砚秋",
+            "role": "苏州钟表匠，顾曼卿的丈夫，因一捆信误判妻子不贞，酿成无法挽回的后果"
+          }
+        ],
+        "paragraphs": [
+          {
+            "function": "铺陈婚姻处境与结交起因",
+            "text": "苏州钟表匠沈砚秋与妻子顾曼卿成婚三年，铺子生意清淡却安稳。曼卿心软慷慨，见旧识陆子昂落魄来投，便替他赁下住处、垫付药钱，两人以姐弟相称。",
+            "basis": [
+              "情节落实",
+              "衔接补写"
+            ],
+            "abc": [
+              "A2"
+            ],
+            "P": "812a",
+            "paragraph_id": "R4444-D01"
+          },
+          {
+            "function": "误判引发厄运，真相在讨信时揭开",
+            "text": "陆子昂上门，要讨回当年托曼卿保管的一捆情书；沈砚秋早从妻子妆奁中翻出那些信，认定她与人私通，曾在雨夜当众斥责并将她赶出家门，曼卿当夜失足落水身亡。此刻他才听陆子昂说明：那些信是陆子昂写给另一个女子的，曼卿只是代为保管、信守不向外人道的承诺。",
+            "basis": [
+              "情节落实",
+              "衔接补写"
+            ],
+            "abc": [
+              "B21"
+            ],
+            "P": "385b",
+            "paragraph_id": "R4444-D02"
+          },
+          {
+            "function": "写清代价与幻觉结局",
+            "text": "丧妻之后，沈砚秋守着那捆信日夜不眠，悲痛至极，竟在钟表铺里看见曼卿推门进来，与她说话、替她上发条，直到邻人唤他才发现屋里空无一人。他因那场误判永远失去了妻子，此后只在幻觉里与她相对度日。",
+            "basis": [
+              "情节落实",
+              "C1代价补写"
+            ],
+            "abc": [
+              "C1"
+            ],
+            "P": "576a",
+            "paragraph_id": "R4444-D03"
+          }
+        ]
+      }
+    }
+  ],
+  "generation": {
+    "model": "deepseek-flash",
+    "response_id": "5e62e8b6-5025-4465-b186-90eea50d943a",
+    "status": "completed",
+    "usage": {
+      "input_tokens": 2400,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 3181,
+      "output_tokens_details": {
+        "reasoning_tokens": 2713
+      },
+      "total_tokens": 5581
+    }
+  }
+}

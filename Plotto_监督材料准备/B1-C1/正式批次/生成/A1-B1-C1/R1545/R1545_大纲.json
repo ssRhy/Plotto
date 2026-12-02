@@ -1,0 +1,174 @@
+{
+  "chain": [
+    "1f",
+    "112",
+    "313"
+  ],
+  "records": [
+    {
+      "row_number": 1545,
+      "B": 1,
+      "C": [
+        1
+      ],
+      "stages": [
+        {
+          "P": "1f",
+          "source": 1147,
+          "ref": "1f, g",
+          "ref_group": "1f, g",
+          "ref_line": 2374,
+          "en": "A is in love with B, who is devoted to scientific pursuits · A, who knows nothing of the sciences, pretends to be engaged in scientific research",
+          "zh": "A 爱上了致力于科学追求的 B · 对科学一无所知的 A 假装从事科学研究。",
+          "reviewed": true
+        },
+        {
+          "P": "112",
+          "source": 2374,
+          "en": "A loves B; and B’s father, F-B, promises him B’s hand in marriage if he will carry out successfully an enterprise of great difficulty and danger",
+          "zh": "A 爱着 B。B 的父亲 F-B 答应 A，只要他成功完成一桩艰难而危险的事业，就把 B 许配给他。",
+          "reviewed": true
+        },
+        {
+          "P": "313",
+          "source": 4202,
+          "ref": "313",
+          "ref_group": "313",
+          "ref_line": 2377,
+          "en": "A has been promised B in marriage by F-B, father of B; but F-B, false to his promise, compels B to marry A-3, a wealthier man than A",
+          "zh": "B 的父亲 F-B 曾答应把 B 嫁给 A，后来却违背诺言，逼 B 嫁给比 A 富有的 A-3。",
+          "reviewed": true
+        }
+      ],
+      "outline": {
+        "title": "潮痕误",
+        "target_C": 1,
+        "adaptation_constraints": [
+          "P1f 写明 A 假装做研究时拿出了什么，以及这个选择如何影响后续承诺。",
+          "P112 写明任务为何艰难危险、A 因许诺而承担风险并成功。P313 写父亲背约并逼 B 嫁给更富有的人。把婚约落空以及 A 无法收回的重大损失落实到同一次行动。",
+          "独立选取人名、职业与场景。关键角色和情节按有效原文。A1、B1、C1 各在最能提供直接证据的大纲条目中标一次。"
+        ],
+        "masterplot": {
+          "A": {
+            "clause": 1,
+            "label": "恋爱中的人",
+            "origin": "A1-B1-C1 原书链清单的写作设定",
+            "summary": "澜港船坞木匠顾行舟爱上水文测绘师沈知微；为配得上她，他把自制的铜潮位尺和抄改过的《澜港潮汐簿》拿给沈家看，谎称自己正从事潮汐研究。沈鹤年信以为真，认定他熟悉水道，后来便把一项危险勘测作为嫁女条件。"
+          },
+          "B": {
+            "clause": 1,
+            "label": "为获得许诺的奖赏而着手一项艰难的行动",
+            "origin": "对照页核心 B",
+            "summary": "澜港船坞木匠顾行舟爱上水文测绘师沈知微；为配得上她，他把自制的铜潮位尺和抄改过的《澜港潮汐簿》拿给沈家看，谎称自己正从事潮汐研究。沈鹤年信以为真，认定他熟悉水道，后来便把一项危险勘测作为嫁女条件。\n\n沈鹤年许诺：顾行舟若能在台风季驾小船把测潮桩钉上鬼门礁、取回完整潮汐读数，便把知微许配给他。顾行舟抵押船坞、借款添置绳缆和救生筏，冒着礁浪与断桅之险完成任务，带着读数回港。\n\n顾行舟归来后，沈鹤年却翻脸说读数不能作数，将测得的航道图转卖给钱庄少东陆承业，并逼知微嫁给这个更富有的男人。顾行舟在同一次勘测中沉掉抵押的船、被断桅压残左手并背上债，婚约落空后这些损失再无法收回。",
+            "stages": [
+              {
+                "P": "1f",
+                "role": "前置情节"
+              },
+              {
+                "P": "112",
+                "role": "核心情节"
+              },
+              {
+                "P": "313",
+                "role": "后续情节"
+              }
+            ]
+          },
+          "C": {
+            "clause": 1,
+            "label": "在一项不幸的事业中付出惨重代价",
+            "origin": "从对照页结局索引选定",
+            "summary": "顾行舟归来后，沈鹤年却翻脸说读数不能作数，将测得的航道图转卖给钱庄少东陆承业，并逼知微嫁给这个更富有的男人。顾行舟在同一次勘测中沉掉抵押的船、被断桅压残左手并背上债，婚约落空后这些损失再无法收回。"
+          }
+        },
+        "characters": [
+          {
+            "symbols": [
+              "A"
+            ],
+            "name": "顾行舟",
+            "role": "澜港船坞木匠，暗恋沈知微，不懂科学却假称从事潮汐研究"
+          },
+          {
+            "symbols": [
+              "B"
+            ],
+            "name": "沈知微",
+            "role": "水文测绘师，沈鹤年之女，投身科学研究"
+          },
+          {
+            "symbols": [
+              "F-B"
+            ],
+            "name": "沈鹤年",
+            "role": "沈知微之父、船运公司老板，以危险勘测作为婚事条件"
+          },
+          {
+            "symbols": [
+              "A-3"
+            ],
+            "name": "陆承业",
+            "role": "钱庄少东兼航运股东，沈鹤年另选的比顾行舟更富有的婚配对象"
+          }
+        ],
+        "paragraphs": [
+          {
+            "function": "伪装求爱",
+            "text": "澜港船坞木匠顾行舟爱上水文测绘师沈知微；为配得上她，他把自制的铜潮位尺和抄改过的《澜港潮汐簿》拿给沈家看，谎称自己正从事潮汐研究。沈鹤年信以为真，认定他熟悉水道，后来便把一项危险勘测作为嫁女条件。",
+            "basis": [
+              "情节落实",
+              "衔接补写"
+            ],
+            "abc": [
+              "A1"
+            ],
+            "P": "1f",
+            "paragraph_id": "R1545-D01"
+          },
+          {
+            "function": "接受险任",
+            "text": "沈鹤年许诺：顾行舟若能在台风季驾小船把测潮桩钉上鬼门礁、取回完整潮汐读数，便把知微许配给他。顾行舟抵押船坞、借款添置绳缆和救生筏，冒着礁浪与断桅之险完成任务，带着读数回港。",
+            "basis": [
+              "情节落实"
+            ],
+            "abc": [
+              "B1"
+            ],
+            "P": "112",
+            "paragraph_id": "R1545-D02"
+          },
+          {
+            "function": "背约夺婚与代价",
+            "text": "顾行舟归来后，沈鹤年却翻脸说读数不能作数，将测得的航道图转卖给钱庄少东陆承业，并逼知微嫁给这个更富有的男人。顾行舟在同一次勘测中沉掉抵押的船、被断桅压残左手并背上债，婚约落空后这些损失再无法收回。",
+            "basis": [
+              "情节落实",
+              "C1代价补写"
+            ],
+            "abc": [
+              "C1"
+            ],
+            "P": "313",
+            "paragraph_id": "R1545-D03"
+          }
+        ]
+      }
+    }
+  ],
+  "generation": {
+    "model": "deepseek-flash",
+    "response_id": "78c5f168-bf58-4a09-bb7c-a982b2f56009",
+    "status": "completed",
+    "usage": {
+      "input_tokens": 2322,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 3073,
+      "output_tokens_details": {
+        "reasoning_tokens": 2477
+      },
+      "total_tokens": 5395
+    }
+  }
+}

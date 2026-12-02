@@ -1,0 +1,166 @@
+{
+  "chain": [
+    "583a",
+    "532a",
+    "1293a"
+  ],
+  "records": [
+    {
+      "row_number": 6003,
+      "B": 41,
+      "C": [
+        4,
+        5
+      ],
+      "stages": [
+        {
+          "P": "583a",
+          "source": 6849,
+          "ref": "583a",
+          "ref_group": "583a",
+          "ref_line": 6318,
+          "en": "B, if discovered doing something she has in mind, will find herself at odds with her husband, A",
+          "zh": "B 想做一件事，一旦丈夫 A 发现，两人就会发生冲突。",
+          "reviewed": true
+        },
+        {
+          "P": "532a",
+          "source": 6318,
+          "en": "B must have money in order to save her husband, A · A, husband of B, is desperately ill, and will die unless he can have a change of climate",
+          "zh": "B 需要一笔钱来救丈夫 A · B 的丈夫 A 病得很重，如果不能迁到气候不同的地方，就会丧命。",
+          "reviewed": true
+        },
+        {
+          "P": "1293a",
+          "source": 13444,
+          "ref": "1293a, b, c",
+          "ref_group": "1293a, b, c",
+          "ref_line": 6321,
+          "en": "B forges the name of her father, F-B, to a note in order to secure money for a certain purpose · B forges the name of her father, F-B, to a note. Unknown to B, F-B dies suddenly before the date of the note",
+          "zh": "B 为了筹钱做某件事，在一张票据上伪造父亲 F-B 的签名 · B 在票据上伪造父亲 F-B 的签名。她不知道 F-B 早在票据所署日期之前已经突然去世。",
+          "reviewed": true
+        }
+      ],
+      "outline": {
+        "title": "救夫伪签",
+        "target_C": 4,
+        "adaptation_constraints": [
+          "在前置或核心情节交代原书证据中的已婚人物、其配偶及婚姻状态。原书证据：A, husband of",
+          "写清谁负有什么义务，又有什么意愿或急迫需要，以及二者如何迫使其采取行动。",
+          "结尾写清源于该行动的灾难怎样实际发生，以及它落在谁身上。",
+          "采用原书选段和换角关系；如需补足前因后果，以简短、明确的事件承接，注明依据。"
+        ],
+        "masterplot": {
+          "A": {
+            "clause": 2,
+            "label": "已婚的人",
+            "summary": "林婉与丈夫陈砚成婚多年；她打算暗中伪造父亲林崇山的签名筹钱，清楚一旦陈砚发现，夫妻必生冲突。"
+          },
+          "B": {
+            "clause": 41,
+            "label": "发现所负义务与抱负、意愿或现实需要冲突",
+            "summary": "林婉与丈夫陈砚成婚多年；她打算暗中伪造父亲林崇山的签名筹钱，清楚一旦陈砚发现，夫妻必生冲突。\n\n陈砚病重，医生断言若不迁往气候温暖之地疗养便会丧命；林婉作为妻子必须救他，却凑不到钱，只能把伪造父亲签名的计划付诸实施。\n\n林婉为筹钱在票据上伪造父亲林崇山的签名；她不知道林崇山在票据署期前已突然去世。票据送交核验时，伪造败露，林婉被追责，陈砚也因无钱转地疗养而病逝。",
+            "stages": [
+              {
+                "P": "583a",
+                "role": "前置情节"
+              },
+              {
+                "P": "532a",
+                "role": "核心情节"
+              },
+              {
+                "P": "1293a",
+                "role": "后续情节"
+              }
+            ]
+          },
+          "C": {
+            "clause": 4,
+            "label": "采取使自己或相关人物走向灾难的行动",
+            "summary": "林婉为筹钱在票据上伪造父亲林崇山的签名；她不知道林崇山在票据署期前已突然去世。票据送交核验时，伪造败露，林婉被追责，陈砚也因无钱转地疗养而病逝。"
+          }
+        },
+        "characters": [
+          {
+            "symbols": [
+              "A"
+            ],
+            "name": "陈砚",
+            "role": "林婉的丈夫，病重，急需转地疗养"
+          },
+          {
+            "symbols": [
+              "B"
+            ],
+            "name": "林婉",
+            "role": "陈砚的妻子，为救丈夫筹钱而伪造票据"
+          },
+          {
+            "symbols": [
+              "F-B"
+            ],
+            "name": "林崇山",
+            "role": "林婉的父亲，签名被伪造，在票据署期前已猝死"
+          }
+        ],
+        "paragraphs": [
+          {
+            "function": "交代婚姻与隐情",
+            "text": "林婉与丈夫陈砚成婚多年；她打算暗中伪造父亲林崇山的签名筹钱，清楚一旦陈砚发现，夫妻必生冲突。",
+            "basis": [
+              "情节落实"
+            ],
+            "abc": [
+              "A2"
+            ],
+            "P": "583a",
+            "paragraph_id": "R6003-D01"
+          },
+          {
+            "function": "揭示救夫急需与冲突",
+            "text": "陈砚病重，医生断言若不迁往气候温暖之地疗养便会丧命；林婉作为妻子必须救他，却凑不到钱，只能把伪造父亲签名的计划付诸实施。",
+            "basis": [
+              "情节落实",
+              "衔接补写"
+            ],
+            "abc": [
+              "B41"
+            ],
+            "P": "532a",
+            "paragraph_id": "R6003-D02"
+          },
+          {
+            "function": "伪造败露与灾难降临",
+            "text": "林婉为筹钱在票据上伪造父亲林崇山的签名；她不知道林崇山在票据署期前已突然去世。票据送交核验时，伪造败露，林婉被追责，陈砚也因无钱转地疗养而病逝。",
+            "basis": [
+              "情节落实",
+              "C4结局补写"
+            ],
+            "abc": [
+              "C4"
+            ],
+            "P": "1293a",
+            "paragraph_id": "R6003-D03"
+          }
+        ]
+      }
+    }
+  ],
+  "generation": {
+    "model": "deepseek-flash",
+    "response_id": "d0039492-3dc2-4b1d-9e45-d9ef9dc451af",
+    "status": "completed",
+    "usage": {
+      "input_tokens": 2294,
+      "input_tokens_details": {
+        "cached_tokens": 384
+      },
+      "output_tokens": 2490,
+      "output_tokens_details": {
+        "reasoning_tokens": 2159
+      },
+      "total_tokens": 4784
+    }
+  }
+}

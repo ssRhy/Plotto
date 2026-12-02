@@ -1,0 +1,164 @@
+{
+  "chain": [
+    "428",
+    "469",
+    "411b"
+  ],
+  "records": [
+    {
+      "row_number": 5326,
+      "B": 13,
+      "C": [
+        4
+      ],
+      "stages": [
+        {
+          "P": "428",
+          "source": 5335,
+          "ref": "428",
+          "ref_group": "428",
+          "ref_line": 5713,
+          "en": "A and his wife, B, are artists. Their art does not prosper · A and B encounter dire misfortune. Each seeks some secret method of recouping their joint finances",
+          "zh": "A 和妻子 B 都是艺术家，两人的艺术事业都不顺利 · A 和 B 遭遇大难，两人各自暗中想法挽回共同的财务处境。",
+          "reviewed": true
+        },
+        {
+          "P": "469",
+          "source": 5713,
+          "en": "B, seeking to aid her husband, A, by secret enterprise, finds poverty a bar",
+          "zh": "B 想暗中设法帮助丈夫 A，却发现贫困成了阻碍。",
+          "reviewed": true
+        },
+        {
+          "P": "411b",
+          "source": 5181,
+          "ref": "411b",
+          "ref_group": "411b",
+          "ref_line": 5715,
+          "en": "B, wife of A, secretly borrows money from her old lover, A-3, for a certain purpose · A-3 seeks to use his power over B to advance his own selfish aims",
+          "zh": "B， A 的妻子，出于某种目的，偷偷向旧情人 A-3 借钱 · A-3 试图利用他对 B 的权力来达到自己的自私目的。",
+          "reviewed": true
+        }
+      ],
+      "outline": {
+        "title": "画债",
+        "target_C": 4,
+        "adaptation_constraints": [
+          "在前置或核心情节交代原书证据中的已婚人物、其配偶及婚姻状态。原书证据：A and his wife",
+          "写清谁在用什么计谋摆脱哪种厄运，并交代计谋如何改变局势。",
+          "结尾写清源于该行动的灾难怎样实际发生，以及它落在谁身上。",
+          "采用原书选段和换角关系；如需补足前因后果，以简短、明确的事件承接，注明依据。"
+        ],
+        "masterplot": {
+          "A": {
+            "clause": 2,
+            "label": "已婚的人",
+            "summary": "沈砚与妻子林知夏结婚三年，一个画油画，一个接插画，作品都卖不动；一场画室火灾烧光全部画作，还赔进了积蓄。夫妇二人各自暗中设法挽回共同的财务处境。"
+          },
+          "B": {
+            "clause": 13,
+            "label": "试图用计谋摆脱厄运",
+            "summary": "沈砚与妻子林知夏结婚三年，一个画油画，一个接插画，作品都卖不动；一场画室火灾烧光全部画作，还赔进了积蓄。夫妇二人各自暗中设法挽回共同的财务处境。\n\n林知夏想靠一笔私下接下的高价委托替丈夫补上亏空，可家中连周转的现钱都拿不出，贫困成了她唯一的阻碍。\n\n林知夏瞒着沈砚，向旧情人、画廊老板陆之衡借下一笔巨款；陆之衡便以债相逼，要她替自己的画廊代笔仿作。她署名后事情败露，沈砚被指抄袭、画室查封，两人的婚姻与生计一同垮掉。",
+            "stages": [
+              {
+                "P": "428",
+                "role": "前置情节"
+              },
+              {
+                "P": "469",
+                "role": "核心情节"
+              },
+              {
+                "P": "411b",
+                "role": "后续情节"
+              }
+            ]
+          },
+          "C": {
+            "clause": 4,
+            "label": "采取使自己或相关人物走向灾难的行动",
+            "summary": "林知夏瞒着沈砚，向旧情人、画廊老板陆之衡借下一笔巨款；陆之衡便以债相逼，要她替自己的画廊代笔仿作。她署名后事情败露，沈砚被指抄袭、画室查封，两人的婚姻与生计一同垮掉。"
+          }
+        },
+        "characters": [
+          {
+            "symbols": [
+              "A"
+            ],
+            "name": "沈砚",
+            "role": "青年油画家，林知夏的丈夫，与妻子同陷事业与债务困境"
+          },
+          {
+            "symbols": [
+              "B"
+            ],
+            "name": "林知夏",
+            "role": "插画师，沈砚的妻子，为救家计瞒着丈夫向旧情人借钱"
+          },
+          {
+            "symbols": [
+              "A-3"
+            ],
+            "name": "陆之衡",
+            "role": "画廊老板，林知夏的旧情人，以债主身份向她施压"
+          }
+        ],
+        "paragraphs": [
+          {
+            "function": "交代婚姻与厄运",
+            "text": "沈砚与妻子林知夏结婚三年，一个画油画，一个接插画，作品都卖不动；一场画室火灾烧光全部画作，还赔进了积蓄。夫妇二人各自暗中设法挽回共同的财务处境。",
+            "basis": [
+              "情节落实"
+            ],
+            "abc": [
+              "A2"
+            ],
+            "P": "428",
+            "paragraph_id": "R5326-D01"
+          },
+          {
+            "function": "揭示计谋受阻",
+            "text": "林知夏想靠一笔私下接下的高价委托替丈夫补上亏空，可家中连周转的现钱都拿不出，贫困成了她唯一的阻碍。",
+            "basis": [
+              "情节落实"
+            ],
+            "abc": [
+              "B13"
+            ],
+            "P": "469",
+            "paragraph_id": "R5326-D02"
+          },
+          {
+            "function": "秘密举债，灾祸落地",
+            "text": "林知夏瞒着沈砚，向旧情人、画廊老板陆之衡借下一笔巨款；陆之衡便以债相逼，要她替自己的画廊代笔仿作。她署名后事情败露，沈砚被指抄袭、画室查封，两人的婚姻与生计一同垮掉。",
+            "basis": [
+              "情节落实",
+              "C4结局补写"
+            ],
+            "abc": [
+              "C4"
+            ],
+            "P": "411b",
+            "paragraph_id": "R5326-D03"
+          }
+        ]
+      }
+    }
+  ],
+  "generation": {
+    "model": "deepseek-flash",
+    "response_id": "b08ed2f0-9f1c-4823-8f44-ee42843d7189",
+    "status": "completed",
+    "usage": {
+      "input_tokens": 2241,
+      "input_tokens_details": {
+        "cached_tokens": 384
+      },
+      "output_tokens": 1999,
+      "output_tokens_details": {
+        "reasoning_tokens": 1644
+      },
+      "total_tokens": 4240
+    }
+  }
+}

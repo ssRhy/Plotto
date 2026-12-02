@@ -1,0 +1,87 @@
+{
+  "planned": 108,
+  "generated": 108,
+  "reviewed": 108,
+  "accepted": 90,
+  "first_attempt_structure_pass": 83,
+  "outcomes": {
+    "accepted": 90,
+    "semantic_rejected": 18
+  },
+  "semantic_issues": {
+    "P:17a": 7,
+    "C": 5,
+    "P:391": 1,
+    "因果": 3,
+    "B": 6,
+    "标注": 2,
+    "题材": 1
+  },
+  "pairs_by_type": {
+    "同链跨题材": 84,
+    "同ABC同题材换链": 83,
+    "跨组A变化": 1,
+    "跨组B变化": 1,
+    "跨组C变化": 10
+  },
+  "same_abc_different_chain_pairs": 78,
+  "pair_review_outcomes": {
+    "确认差异": 12,
+    "证据不足或单篇未通过": 13
+  },
+  "complete_eligible_triples": 27,
+  "costs": {
+    "生成": {
+      "attempts": 139,
+      "http_errors": 0,
+      "usage_missing": 0,
+      "cache_hit_tokens": 48256,
+      "non_cached_input_tokens": 78496,
+      "output_tokens": 265167,
+      "estimated_usd_off_peak": 0.171019,
+      "estimated_usd_peak": 0.342039
+    },
+    "复核": {
+      "attempts": 46,
+      "http_errors": 0,
+      "usage_missing": 0,
+      "cache_hit_tokens": 17664,
+      "non_cached_input_tokens": 262689,
+      "output_tokens": 112842,
+      "estimated_usd_off_peak": 0.107162,
+      "estimated_usd_peak": 0.214323
+    }
+  },
+  "genre": {
+    "古代": {
+      "produced": 36,
+      "reviewed": 36,
+      "accepted": 31,
+      "hanzi": {
+        "min": 602,
+        "median": 1028.0,
+        "max": 1704
+      }
+    },
+    "现代": {
+      "produced": 36,
+      "reviewed": 36,
+      "accepted": 30,
+      "hanzi": {
+        "min": 640,
+        "median": 1211.5,
+        "max": 2285
+      }
+    },
+    "科幻": {
+      "produced": 36,
+      "reviewed": 36,
+      "accepted": 29,
+      "hanzi": {
+        "min": 511,
+        "median": 1191.0,
+        "max": 2369
+      }
+    }
+  }
+}

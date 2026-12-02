@@ -1,0 +1,165 @@
+{
+  "chain": [
+    "461",
+    "462",
+    "492b"
+  ],
+  "records": [
+    {
+      "row_number": 5266,
+      "B": 13,
+      "C": [
+        4
+      ],
+      "stages": [
+        {
+          "P": "461",
+          "source": 5649,
+          "ref": "461",
+          "ref_group": "461",
+          "ref_line": 5656,
+          "en": "A is deeply in love with his wife, B · A faces failure in business —a failure which, he knows, will bring disaster to his married happiness",
+          "zh": "A 深深地爱着他的妻子 B · A 面临生意失败——他知道，这次失败会给他的婚姻幸福带来灾难。",
+          "reviewed": true
+        },
+        {
+          "P": "462",
+          "source": 5656,
+          "en": "A is unhappy with his wife, B · A seeks with firmness to achieve cherished ambitions",
+          "zh": "A 与妻子 B 的婚姻并不幸福 · A 坚定追求，实现夙愿。",
+          "reviewed": true
+        },
+        {
+          "P": "492b",
+          "source": 5939,
+          "ref": "492b",
+          "ref_group": "492b",
+          "ref_line": 5658,
+          "en": "B’s husband, A, is a poor man · B loves jewels and fine clothes which her husband, A, is unable to give her · B is persuaded to accept a valuable piece of jewelry from an old admirer, A-3 · B tells A, her husband, that a valuable piece of jewelry, given her by A-3, is set with imitation stones and that she bought it for herself",
+          "zh": "B 的丈夫 A 是个穷人 · B 喜爱珠宝和漂亮衣服，丈夫 A 却买不起 · 一位旧日的爱慕者 A-3 说服 B 收下一件贵重珠宝 · B 对丈夫 A 谎称，这件 A-3 送的珠宝镶的都是仿宝石，是她自己买的。",
+          "reviewed": true
+        }
+      ],
+      "outline": {
+        "title": "仿石胸针",
+        "target_C": 4,
+        "adaptation_constraints": [
+          "在前置或核心情节交代原书证据中的已婚人物、其配偶及婚姻状态。原书证据：A is deeply in love with his wife；A is unhappy with his wife",
+          "写清谁在用什么计谋摆脱哪种厄运，并交代计谋如何改变局势。",
+          "结尾写清源于该行动的灾难怎样实际发生，以及它落在谁身上。",
+          "采用原书选段和换角关系；如需补足前因后果，以简短、明确的事件承接，注明依据。"
+        ],
+        "masterplot": {
+          "A": {
+            "clause": 2,
+            "label": "已婚的人",
+            "summary": "陈砚舟深爱妻子苏婉宁，却因常年清贫让她受尽委屈；他的绸缎铺资金断裂，债主限期三日还银。他知道一旦破产，这个家就保不住了。"
+          },
+          "B": {
+            "clause": 13,
+            "label": "试图用计谋摆脱厄运",
+            "summary": "陈砚舟深爱妻子苏婉宁，却因常年清贫让她受尽委屈；他的绸缎铺资金断裂，债主限期三日还银。他知道一旦破产，这个家就保不住了。\n\n夫妻因生计龃龉不断，苏婉宁嫌他无能，陈砚舟却铁了心要撑住铺面。他想起妻子那只自称“仿宝石”的胸针，打算悄悄拿去典当换银周转，等生意回稳再赎回。\n\n苏婉宁爱珠宝华服，丈夫买不起，旧日仰慕者高慕堂便说服她收下一枚贵重钻石胸针；她向陈砚舟谎称那镶的是仿石，是她自己买的。陈砚舟信以为真，拿胸针去当铺抵押，掌柜一眼认出真钻并报官，高慕堂之妻又以窝赃相告——铺子被查封，陈砚舟被判赔抵、入狱抵债，苏婉宁名誉扫地，这个家连带这段婚姻一并毁掉。",
+            "stages": [
+              {
+                "P": "461",
+                "role": "前置情节"
+              },
+              {
+                "P": "462",
+                "role": "核心情节"
+              },
+              {
+                "P": "492b",
+                "role": "后续情节"
+              }
+            ]
+          },
+          "C": {
+            "clause": 4,
+            "label": "采取使自己或相关人物走向灾难的行动",
+            "summary": "苏婉宁爱珠宝华服，丈夫买不起，旧日仰慕者高慕堂便说服她收下一枚贵重钻石胸针；她向陈砚舟谎称那镶的是仿石，是她自己买的。陈砚舟信以为真，拿胸针去当铺抵押，掌柜一眼认出真钻并报官，高慕堂之妻又以窝赃相告——铺子被查封，陈砚舟被判赔抵、入狱抵债，苏婉宁名誉扫地，这个家连带这段婚姻一并毁掉。"
+          }
+        },
+        "characters": [
+          {
+            "symbols": [
+              "A"
+            ],
+            "name": "陈砚舟",
+            "role": "绸缎铺掌柜，苏婉宁的丈夫；深爱妻子，却因清贫让婚姻生出嫌隙，为挽救铺子铤而走险。"
+          },
+          {
+            "symbols": [
+              "B"
+            ],
+            "name": "苏婉宁",
+            "role": "陈砚舟之妻，酷爱珠宝华服而丈夫买不起；旧日仰慕者众多，为掩饰来源向丈夫撒谎。"
+          },
+          {
+            "symbols": [
+              "A-3"
+            ],
+            "name": "高慕堂",
+            "role": "苏婉宁旧日的仰慕者，富商，说服她收下一枚贵重钻石胸针，也正是这枚胸针把她家拖入官司。"
+          }
+        ],
+        "paragraphs": [
+          {
+            "function": "交代处境与危机",
+            "text": "陈砚舟深爱妻子苏婉宁，却因常年清贫让她受尽委屈；他的绸缎铺资金断裂，债主限期三日还银。他知道一旦破产，这个家就保不住了。",
+            "basis": [
+              "情节落实"
+            ],
+            "abc": [
+              "A2"
+            ],
+            "P": "461",
+            "paragraph_id": "R5266-D01"
+          },
+          {
+            "function": "铤而走险定计",
+            "text": "夫妻因生计龃龉不断，苏婉宁嫌他无能，陈砚舟却铁了心要撑住铺面。他想起妻子那只自称“仿宝石”的胸针，打算悄悄拿去典当换银周转，等生意回稳再赎回。",
+            "basis": [
+              "情节落实",
+              "衔接补写"
+            ],
+            "abc": [
+              "B13"
+            ],
+            "P": "462",
+            "paragraph_id": "R5266-D02"
+          },
+          {
+            "function": "谎言落地，灾难成真",
+            "text": "苏婉宁爱珠宝华服，丈夫买不起，旧日仰慕者高慕堂便说服她收下一枚贵重钻石胸针；她向陈砚舟谎称那镶的是仿石，是她自己买的。陈砚舟信以为真，拿胸针去当铺抵押，掌柜一眼认出真钻并报官，高慕堂之妻又以窝赃相告——铺子被查封，陈砚舟被判赔抵、入狱抵债，苏婉宁名誉扫地，这个家连带这段婚姻一并毁掉。",
+            "basis": [
+              "情节落实",
+              "C4结局补写"
+            ],
+            "abc": [
+              "C4"
+            ],
+            "P": "492b",
+            "paragraph_id": "R5266-D03"
+          }
+        ]
+      }
+    }
+  ],
+  "generation": {
+    "model": "deepseek-flash",
+    "response_id": "d29628f9-1554-44b2-b5b3-9d03aff650fd",
+    "status": "completed",
+    "usage": {
+      "input_tokens": 2322,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 1885,
+      "output_tokens_details": {
+        "reasoning_tokens": 1414
+      },
+      "total_tokens": 4207
+    }
+  }
+}

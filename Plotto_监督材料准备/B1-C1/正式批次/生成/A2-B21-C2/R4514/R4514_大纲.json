@@ -1,0 +1,175 @@
+{
+  "chain": [
+    "380",
+    "396",
+    "506b"
+  ],
+  "records": [
+    {
+      "row_number": 4514,
+      "B": 21,
+      "C": [
+        2
+      ],
+      "stages": [
+        {
+          "P": "380",
+          "source": 4909,
+          "ref": "380 -**",
+          "ref_group": "380 -**",
+          "ref_line": 5057,
+          "section": [
+            0,
+            2
+          ],
+          "en": "A is jealous of his wife, B · A embarks upon an ill-considered enterprise of gambling and loses money that is not his to lose",
+          "zh": "A 对妻子 B 吃醋 · A 开始了一项考虑不周的赌博事业，并输掉了不属于他的钱。",
+          "reviewed": true
+        },
+        {
+          "P": "396",
+          "source": 5057,
+          "en": "A learns that his wife, B, has been true to him · A-3, the man with whom A thought B had eloped, A discovers, was married several days before the date of the supposed elopement",
+          "zh": "A 得知妻子 B 一直对自己忠诚 · A-3 是 A 当初以为带 B 私奔的男人。A 查明，A-3 早在传闻中的私奔日期前几天就已经结婚。",
+          "reviewed": true
+        },
+        {
+          "P": "506b",
+          "source": 6090,
+          "ref": "506b tr A & B",
+          "ref_group": "506b tr A & B",
+          "ref_line": 5061,
+          "operations": [
+            {
+              "type": "transpose",
+              "from": "A",
+              "to": "B"
+            }
+          ],
+          "en": "A, through false suspicion, is estranged from her husband, B · A becomes reconciled with her husband, B, when a suspicion is proved to be false",
+          "zh": "A 因无端的怀疑与丈夫 B 闹得疏远 · A 在怀疑被证明是虚假后与丈夫 B 和解。",
+          "reviewed": true
+        }
+      ],
+      "outline": {
+        "title": "婚书前的七日",
+        "target_C": 2,
+        "adaptation_constraints": [
+          "在前置或核心情节交代原书证据中的已婚人物、其配偶及婚姻状态。原书证据：A is jealous of his wife；A learns that his wife",
+          "写清谁基于什么线索误判了什么，及这个判断怎样推动了造成厄运的行动。",
+          "结尾写清严重纠葛怎样实际化解，及当事人最后得到的结果。",
+          "采用原书选段和换角关系；如需补足前因后果，以简短、明确的事件承接，注明依据。"
+        ],
+        "masterplot": {
+          "A": {
+            "clause": 2,
+            "label": "已婚的人",
+            "summary": "钱庄二掌柜陈叙白见妻子苏晚棠私藏一张同乡表兄何以安署名的旧帖，又听街坊取笑“苏家姑娘心不在此”，便断定妻子要随人私奔。他赌气入局，把替钱庄代收、尚未入账的一笔货款押上，一夜输得精光。"
+          },
+          "B": {
+            "clause": 21,
+            "label": "因判断错误而陷入厄运",
+            "summary": "钱庄二掌柜陈叙白见妻子苏晚棠私藏一张同乡表兄何以安署名的旧帖，又听街坊取笑“苏家姑娘心不在此”，便断定妻子要随人私奔。他赌气入局，把替钱庄代收、尚未入账的一笔货款押上，一夜输得精光。\n\n陈叙白循旧帖查到何家，又向同乡问明婚期，得知何以安在传闻中“私奔”的日子之前数日已成婚，当日根本未离乡。他才明白妻子苏晚棠从未变心，是自己看错了人、听错了话。\n\n苏晚棠因一句无凭的猜疑被冷落数日，闭门不肯与丈夫说话；何以安带新婚妻子登门，出示婚书与喜帖，猜疑彻底破灭，夫妻把话说开，重归于好。陈叙白典卖了自家田产，钱庄东家又准他分期补账，挪用的银两如数填回；他虽丢了二掌柜的位子，夫妇二人却自此相守无隙。",
+            "stages": [
+              {
+                "P": "380",
+                "role": "前置情节"
+              },
+              {
+                "P": "396",
+                "role": "核心情节"
+              },
+              {
+                "P": "506b",
+                "role": "后续情节"
+              }
+            ]
+          },
+          "C": {
+            "clause": 2,
+            "label": "从一场严重纠葛中取得圆满结果",
+            "summary": "苏晚棠因一句无凭的猜疑被冷落数日，闭门不肯与丈夫说话；何以安带新婚妻子登门，出示婚书与喜帖，猜疑彻底破灭，夫妻把话说开，重归于好。陈叙白典卖了自家田产，钱庄东家又准他分期补账，挪用的银两如数填回；他虽丢了二掌柜的位子，夫妇二人却自此相守无隙。"
+          }
+        },
+        "characters": [
+          {
+            "symbols": [
+              "A"
+            ],
+            "name": "陈叙白",
+            "role": "已婚钱庄二掌柜，苏晚棠的丈夫；因疑心妻子变节而赌钱亏空"
+          },
+          {
+            "symbols": [
+              "B"
+            ],
+            "name": "苏晚棠",
+            "role": "陈叙白之妻，被丈夫误认变心、私奔，始终守着婚约"
+          },
+          {
+            "symbols": [
+              "A-3"
+            ],
+            "name": "何以安",
+            "role": "苏晚棠的同乡表兄，被误认作带走她的男人，其实早已另行成婚"
+          }
+        ],
+        "paragraphs": [
+          {
+            "function": "因疑生祸，暴露冲突根源",
+            "text": "钱庄二掌柜陈叙白见妻子苏晚棠私藏一张同乡表兄何以安署名的旧帖，又听街坊取笑“苏家姑娘心不在此”，便断定妻子要随人私奔。他赌气入局，把替钱庄代收、尚未入账的一笔货款押上，一夜输得精光。",
+            "basis": [
+              "情节落实",
+              "衔接补写"
+            ],
+            "abc": [
+              "A2",
+              "B21"
+            ],
+            "P": "380",
+            "paragraph_id": "R4514-D01"
+          },
+          {
+            "function": "查明真相，推翻误判",
+            "text": "陈叙白循旧帖查到何家，又向同乡问明婚期，得知何以安在传闻中“私奔”的日子之前数日已成婚，当日根本未离乡。他才明白妻子苏晚棠从未变心，是自己看错了人、听错了话。",
+            "basis": [
+              "情节落实"
+            ],
+            "abc": [],
+            "P": "396",
+            "paragraph_id": "R4514-D02"
+          },
+          {
+            "function": "误会消解，纠葛了结",
+            "text": "苏晚棠因一句无凭的猜疑被冷落数日，闭门不肯与丈夫说话；何以安带新婚妻子登门，出示婚书与喜帖，猜疑彻底破灭，夫妻把话说开，重归于好。陈叙白典卖了自家田产，钱庄东家又准他分期补账，挪用的银两如数填回；他虽丢了二掌柜的位子，夫妇二人却自此相守无隙。",
+            "basis": [
+              "情节落实",
+              "C2结局补写"
+            ],
+            "abc": [
+              "C2"
+            ],
+            "P": "506b",
+            "paragraph_id": "R4514-D03"
+          }
+        ]
+      }
+    }
+  ],
+  "generation": {
+    "model": "deepseek-flash",
+    "response_id": "fe0b4ef1-514e-4ab4-b20b-4385e955642f",
+    "status": "completed",
+    "usage": {
+      "input_tokens": 2336,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 2051,
+      "output_tokens_details": {
+        "reasoning_tokens": 1587
+      },
+      "total_tokens": 4387
+    }
+  }
+}

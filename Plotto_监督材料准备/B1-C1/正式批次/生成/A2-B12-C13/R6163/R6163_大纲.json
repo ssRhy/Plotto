@@ -1,0 +1,173 @@
+{
+  "chain": [
+    "540",
+    "550",
+    "571"
+  ],
+  "records": [
+    {
+      "row_number": 6163,
+      "B": 12,
+      "C": [
+        13
+      ],
+      "stages": [
+        {
+          "P": "540",
+          "source": 6407,
+          "ref": "540",
+          "ref_group": "540",
+          "ref_line": 6503,
+          "en": "A, husband of B, vanishes mysteriously · A, husband of B, and B-3, both vanish mysteriously at the same time · Gossip has it that A, husband of B, has eloped with B-3",
+          "zh": "B 的丈夫 A 神秘失踪 · B 的丈夫 A 和 B-3 同时神秘失踪 · 传闻 B 的丈夫 A 与 B-3 私奔。",
+          "reviewed": true
+        },
+        {
+          "P": "550",
+          "source": 6503,
+          "en": "A, married to B, after a long, mysterious absence returns to find B married to A-3",
+          "zh": "A 和 B 已婚。A 神秘失踪了很久，回来时发现 B 已经嫁给 A-3。",
+          "reviewed": true
+        },
+        {
+          "P": "571",
+          "source": 6736,
+          "ref": "571",
+          "ref_group": "571",
+          "ref_line": 6505,
+          "en": "A, mysteriously missing, returns to his home and his wife, B, in a dazed condition, unable to give any explanations",
+          "zh": "神秘失踪的 A 回到了妻子 B 身边。A 神志恍惚，无法解释发生了什么。",
+          "reviewed": true
+        }
+      ],
+      "outline": {
+        "title": "失踪归来：说不清的两年",
+        "target_C": 13,
+        "adaptation_constraints": [
+          "在前置或核心情节交代原书证据中的已婚人物、其配偶及婚姻状态。原书证据：A, husband of；A, married",
+          "写清谁违背了什么感情承诺、这一事实如何被发现或造成厄运。",
+          "结尾写清已经知道了什么，以及哪一件关键事实到最后仍无法证实或解释。",
+          "采用原书选段和换角关系；如需补足前因后果，以简短、明确的事件承接，注明依据。"
+        ],
+        "masterplot": {
+          "A": {
+            "clause": 2,
+            "label": "已婚的人",
+            "summary": "沈砚舟与苏晚晴成婚三年，日子过得平稳。某夜他一夜未归，同一夜布庄东家的女儿林素筠也失去踪影，街坊于是纷纷议论，说沈砚舟与林素筠卷了钱私奔。"
+          },
+          "B": {
+            "clause": 12,
+            "label": "因感情中的不忠而陷入厄运",
+            "summary": "沈砚舟与苏晚晴成婚三年，日子过得平稳。某夜他一夜未归，同一夜布庄东家的女儿林素筠也失去踪影，街坊于是纷纷议论，说沈砚舟与林素筠卷了钱私奔。\n\n沈砚舟销声匿迹两年后回到城中，推开自家院门，才知道苏晚晴早已以为他已死，带着他的衣物改嫁药铺掌柜陈敬堂；他这才明白自己被认定私奔的妻子，在众人的议论与臆测中背了另一重“不忠”的名声。\n\n沈砚舟神志恍惚地回到苏晚晴身边，对这两年去了何处、林素筠的下落、二人是否私奔，一句也解释不出。苏晚晴承认改嫁时确信他已死，却没有人知道那一夜到底发生了什么；唯一确定的是两人同时失踪、苏晚晴一度改嫁的事实，而沈砚舟失踪的真相终究无从证实。",
+            "stages": [
+              {
+                "P": "540",
+                "role": "前置情节"
+              },
+              {
+                "P": "550",
+                "role": "核心情节"
+              },
+              {
+                "P": "571",
+                "role": "后续情节"
+              }
+            ]
+          },
+          "C": {
+            "clause": 13,
+            "label": "最终面对无法解释的谜团",
+            "summary": "沈砚舟神志恍惚地回到苏晚晴身边，对这两年去了何处、林素筠的下落、二人是否私奔，一句也解释不出。苏晚晴承认改嫁时确信他已死，却没有人知道那一夜到底发生了什么；唯一确定的是两人同时失踪、苏晚晴一度改嫁的事实，而沈砚舟失踪的真相终究无从证实。"
+          }
+        },
+        "characters": [
+          {
+            "symbols": [
+              "A"
+            ],
+            "name": "沈砚舟",
+            "role": "苏晚晴的丈夫，与妻子成婚三年后神秘失踪，两年后神志恍惚地回到家中"
+          },
+          {
+            "symbols": [
+              "B"
+            ],
+            "name": "苏晚晴",
+            "role": "沈砚舟的妻子，在丈夫失踪期间以为其已死，改嫁陈敬堂"
+          },
+          {
+            "symbols": [
+              "B-3"
+            ],
+            "name": "林素筠",
+            "role": "布庄东家的女儿，与沈砚舟同夜失踪，被街坊传为私奔对象"
+          },
+          {
+            "symbols": [
+              "A-3"
+            ],
+            "name": "陈敬堂",
+            "role": "药铺掌柜，苏晚晴在沈砚舟失踪后改嫁的丈夫"
+          }
+        ],
+        "paragraphs": [
+          {
+            "function": "交代婚姻状况与失踪传闻",
+            "text": "沈砚舟与苏晚晴成婚三年，日子过得平稳。某夜他一夜未归，同一夜布庄东家的女儿林素筠也失去踪影，街坊于是纷纷议论，说沈砚舟与林素筠卷了钱私奔。",
+            "basis": [
+              "情节落实",
+              "衔接补写"
+            ],
+            "abc": [
+              "A2"
+            ],
+            "P": "540",
+            "paragraph_id": "R6163-D01"
+          },
+          {
+            "function": "归来撞破改嫁",
+            "text": "沈砚舟销声匿迹两年后回到城中，推开自家院门，才知道苏晚晴早已以为他已死，带着他的衣物改嫁药铺掌柜陈敬堂；他这才明白自己被认定私奔的妻子，在众人的议论与臆测中背了另一重“不忠”的名声。",
+            "basis": [
+              "情节落实",
+              "衔接补写"
+            ],
+            "abc": [
+              "B12"
+            ],
+            "P": "550",
+            "paragraph_id": "R6163-D02"
+          },
+          {
+            "function": "归来者对质，谜团悬置",
+            "text": "沈砚舟神志恍惚地回到苏晚晴身边，对这两年去了何处、林素筠的下落、二人是否私奔，一句也解释不出。苏晚晴承认改嫁时确信他已死，却没有人知道那一夜到底发生了什么；唯一确定的是两人同时失踪、苏晚晴一度改嫁的事实，而沈砚舟失踪的真相终究无从证实。",
+            "basis": [
+              "情节落实",
+              "C13结局补写"
+            ],
+            "abc": [
+              "C13"
+            ],
+            "P": "571",
+            "paragraph_id": "R6163-D03"
+          }
+        ]
+      }
+    }
+  ],
+  "generation": {
+    "model": "deepseek-flash",
+    "response_id": "0d562556-10e6-45b7-ad90-e2dc3990f2b5",
+    "status": "completed",
+    "usage": {
+      "input_tokens": 2277,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 1205,
+      "output_tokens_details": {
+        "reasoning_tokens": 699
+      },
+      "total_tokens": 3482
+    }
+  }
+}

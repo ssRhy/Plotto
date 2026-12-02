@@ -1,0 +1,173 @@
+{
+  "chain": [
+    "539a",
+    "391",
+    "449"
+  ],
+  "records": [
+    {
+      "row_number": 4486,
+      "B": 21,
+      "C": [
+        1,
+        4
+      ],
+      "stages": [
+        {
+          "P": "539a",
+          "source": 6394,
+          "ref": "539a",
+          "ref_group": "539a",
+          "ref_line": 5014,
+          "en": "A, husband of B, is the victim of egotistical self-deception and thinks himself a great man · A believes that he is prevented from becoming famous by the jealousy of his wife, B",
+          "zh": "B 的丈夫 A 自负而自欺，认为自己是个了不起的人 · A 认为自己未能成名，是因为妻子 B 的嫉妒。",
+          "reviewed": true
+        },
+        {
+          "P": "391",
+          "source": 5014,
+          "en": "A, through mistaken judgment, becomes estranged from his loving wife, B · A has a foolish escapade with B-3, whereby his eyes are opened to his error and folly · A, enlightened and transformed by the revelation of his error, returns humbly to his wife, B",
+          "zh": "A 因判断错误而与深爱他的妻子 B 疏远 · A 与 B-3 做了一桩荒唐事，由此看清了自己的错误和愚蠢 · A 恍然醒悟，因认清自己的错误而发生改变，谦恭地回到妻子 B 身边。",
+          "reviewed": true
+        },
+        {
+          "P": "449",
+          "source": 5540,
+          "ref": "449",
+          "ref_group": "449",
+          "ref_line": 5019,
+          "en": "B is happily married to A · B, wife of A, impelled by an innocent motive, clandestinely meets an old lover, A-3",
+          "zh": "B 与 A 的婚姻很幸福 · A 的妻子 B 出于并无不当的动机，私下见了旧情人 A-3。",
+          "reviewed": true
+        }
+      ],
+      "outline": {
+        "title": "一幅画的代价",
+        "target_C": 1,
+        "adaptation_constraints": [
+          "在前置或核心情节交代原书证据中的已婚人物、其配偶及婚姻状态。原书证据：A, husband of",
+          "写清谁基于什么线索误判了什么，及这个判断怎样推动了造成厄运的行动。",
+          "结尾写清因该行动而已经付出的具体、严重代价。",
+          "采用原书选段和换角关系；如需补足前因后果，以简短、明确的事件承接，注明依据。"
+        ],
+        "masterplot": {
+          "A": {
+            "clause": 2,
+            "label": "已婚的人",
+            "summary": "沈书言与苏婉清成婚五年，靠妻子典当嫁妆维持画室。他自负过人，把画作无人问津一概归咎于妻子嫉妒贤能、暗中阻断他的门路。"
+          },
+          "B": {
+            "clause": 21,
+            "label": "因判断错误而陷入厄运",
+            "summary": "沈书言与苏婉清成婚五年，靠妻子典当嫁妆维持画室。他自负过人，把画作无人问津一概归咎于妻子嫉妒贤能、暗中阻断他的门路。\n\n沈书言因一封被误读的画商来信，断定苏婉清嫉妒成性，负气离家，与酒会上结识的柳云裳厮混了一桩荒唐事。荒唐过后他看清自己的愚蠢和妻子的付出，羞愧地回到苏婉清身边。\n\n苏婉清原谅了他，婚姻复归平静；但那桩荒唐事已传遍画坛，画廊解约、赞助人撤资，沈书言彻底失去了成名的机会。苏婉清为替他筹钱保住画室，出于并无不当的动机，私下约见了旧情人何启川。",
+            "stages": [
+              {
+                "P": "539a",
+                "role": "前置情节"
+              },
+              {
+                "P": "391",
+                "role": "核心情节"
+              },
+              {
+                "P": "449",
+                "role": "后续情节"
+              }
+            ]
+          },
+          "C": {
+            "clause": 1,
+            "label": "在一项不幸的事业中付出惨重代价",
+            "summary": "苏婉清原谅了他，婚姻复归平静；但那桩荒唐事已传遍画坛，画廊解约、赞助人撤资，沈书言彻底失去了成名的机会。苏婉清为替他筹钱保住画室，出于并无不当的动机，私下约见了旧情人何启川。"
+          }
+        },
+        "characters": [
+          {
+            "symbols": [
+              "A"
+            ],
+            "name": "沈书言",
+            "role": "已婚男子，自命不凡却始终不得志的画家，苏婉清的丈夫"
+          },
+          {
+            "symbols": [
+              "B"
+            ],
+            "name": "苏婉清",
+            "role": "沈书言的妻子，深爱丈夫、默默支撑画室的持家人"
+          },
+          {
+            "symbols": [
+              "B-3"
+            ],
+            "name": "柳云裳",
+            "role": "画展酒会上结识的女招待，沈书言荒唐事的对象"
+          },
+          {
+            "symbols": [
+              "A-3"
+            ],
+            "name": "何启川",
+            "role": "苏婉清婚前的旧情人，如今经营一家小钱庄"
+          }
+        ],
+        "paragraphs": [
+          {
+            "function": "交代主人公处境与自欺",
+            "text": "沈书言与苏婉清成婚五年，靠妻子典当嫁妆维持画室。他自负过人，把画作无人问津一概归咎于妻子嫉妒贤能、暗中阻断他的门路。",
+            "basis": [
+              "情节落实"
+            ],
+            "abc": [
+              "A2"
+            ],
+            "P": "539a",
+            "paragraph_id": "R4486-D01"
+          },
+          {
+            "function": "误判酿成荒唐，醒悟归家",
+            "text": "沈书言因一封被误读的画商来信，断定苏婉清嫉妒成性，负气离家，与酒会上结识的柳云裳厮混了一桩荒唐事。荒唐过后他看清自己的愚蠢和妻子的付出，羞愧地回到苏婉清身边。",
+            "basis": [
+              "情节落实",
+              "衔接补写"
+            ],
+            "abc": [
+              "B21"
+            ],
+            "P": "391",
+            "paragraph_id": "R4486-D02"
+          },
+          {
+            "function": "夫妻和好与成名梦的破灭",
+            "text": "苏婉清原谅了他，婚姻复归平静；但那桩荒唐事已传遍画坛，画廊解约、赞助人撤资，沈书言彻底失去了成名的机会。苏婉清为替他筹钱保住画室，出于并无不当的动机，私下约见了旧情人何启川。",
+            "basis": [
+              "情节落实",
+              "C1代价补写"
+            ],
+            "abc": [
+              "C1"
+            ],
+            "P": "449",
+            "paragraph_id": "R4486-D03"
+          }
+        ]
+      }
+    }
+  ],
+  "generation": {
+    "model": "deepseek-flash",
+    "response_id": "c19177ad-15b2-4753-9168-8ab389c6934d",
+    "status": "completed",
+    "usage": {
+      "input_tokens": 2336,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 1688,
+      "output_tokens_details": {
+        "reasoning_tokens": 1238
+      },
+      "total_tokens": 4024
+    }
+  }
+}

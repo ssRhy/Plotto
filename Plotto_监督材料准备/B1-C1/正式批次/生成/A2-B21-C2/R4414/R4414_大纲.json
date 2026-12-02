@@ -1,0 +1,164 @@
+{
+  "chain": [
+    "8a",
+    "383",
+    "391"
+  ],
+  "records": [
+    {
+      "row_number": 4414,
+      "B": 21,
+      "C": [
+        1,
+        2
+      ],
+      "stages": [
+        {
+          "P": "8a",
+          "source": 1277,
+          "ref": "8a",
+          "ref_group": "8a",
+          "ref_line": 4935,
+          "en": "A has a repellant personality and, knowing it, he is timid in love · A is timid in love but, armed with a love charm, X, he becomes bold, and wins success",
+          "zh": "A 的性格令人反感。A 自知这一点，在追求爱情时很胆怯 · A 在爱情中胆怯，但有了爱情符 X，他变得大胆，并赢得了成功。",
+          "reviewed": true
+        },
+        {
+          "P": "383",
+          "source": 4935,
+          "en": "A’s wife, B, has a birthmark which mars her beauty · Influenced by the thought, A grows discontented, and his love begins to wane",
+          "zh": "A 的妻子 B 有胎记，有损美丽 · 这个念头使 A 越来越不满，爱意也开始消退。",
+          "reviewed": true
+        },
+        {
+          "P": "391",
+          "source": 5014,
+          "ref": "391",
+          "ref_group": "391",
+          "ref_line": 4938,
+          "en": "A, through mistaken judgment, becomes estranged from his loving wife, B · A has a foolish escapade with B-3, whereby his eyes are opened to his error and folly · A, enlightened and transformed by the revelation of his error, returns humbly to his wife, B",
+          "zh": "A 因判断错误而与深爱他的妻子 B 疏远 · A 与 B-3 做了一桩荒唐事，由此看清了自己的错误和愚蠢 · A 恍然醒悟，因认清自己的错误而发生改变，谦恭地回到妻子 B 身边。",
+          "reviewed": true
+        }
+      ],
+      "outline": {
+        "title": "胎记疑云",
+        "target_C": 2,
+        "adaptation_constraints": [
+          "在前置或核心情节交代原书证据中的已婚人物、其配偶及婚姻状态。原书证据：A’s wife",
+          "写清谁基于什么线索误判了什么，及这个判断怎样推动了造成厄运的行动。",
+          "结尾写清严重纠葛怎样实际化解，及当事人最后得到的结果。",
+          "采用原书选段和换角关系；如需补足前因后果，以简短、明确的事件承接，注明依据。"
+        ],
+        "masterplot": {
+          "A": {
+            "clause": 2,
+            "label": "已婚的人",
+            "summary": "陆文谦天生性格多疑善妒，自知不讨人喜欢，在追求爱情时十分胆怯；他与温柔贤淑的沈玉容成婚后，本应美满，但新婚不久他便因妻子颊上的一块胎记而心生芥蒂。"
+          },
+          "B": {
+            "clause": 21,
+            "label": "因判断错误而陷入厄运",
+            "summary": "陆文谦天生性格多疑善妒，自知不讨人喜欢，在追求爱情时十分胆怯；他与温柔贤淑的沈玉容成婚后，本应美满，但新婚不久他便因妻子颊上的一块胎记而心生芥蒂。\n\n沈玉容颊上的胎记本无大碍，但陆文谦受友人一句戏言影响，越看越觉得有损美貌，不满日增，对妻子的爱意开始消退，常在书房独宿。\n\n陆文谦因误判妻子不如他人，与柳如烟有了一段荒唐往来；事后他发觉柳如烟只图钱财，而沈玉容始终默默操持家务，这才看清自己的错误与愚蠢，幡然悔悟，谦恭地回到妻子身边，夫妻重归于好。",
+            "stages": [
+              {
+                "P": "8a",
+                "role": "前置情节"
+              },
+              {
+                "P": "383",
+                "role": "核心情节"
+              },
+              {
+                "P": "391",
+                "role": "后续情节"
+              }
+            ]
+          },
+          "C": {
+            "clause": 2,
+            "label": "从一场严重纠葛中取得圆满结果",
+            "summary": "陆文谦因误判妻子不如他人，与柳如烟有了一段荒唐往来；事后他发觉柳如烟只图钱财，而沈玉容始终默默操持家务，这才看清自己的错误与愚蠢，幡然悔悟，谦恭地回到妻子身边，夫妻重归于好。"
+          }
+        },
+        "characters": [
+          {
+            "symbols": [
+              "A"
+            ],
+            "name": "陆文谦",
+            "role": "丈夫，因妻子胎记而心生嫌隙，一度疏远妻子"
+          },
+          {
+            "symbols": [
+              "B"
+            ],
+            "name": "沈玉容",
+            "role": "陆文谦的妻子，颊有胎记，深爱丈夫"
+          },
+          {
+            "symbols": [
+              "B-3"
+            ],
+            "name": "柳如烟",
+            "role": "与陆文谦发生荒唐事的女子，使其看清错误"
+          }
+        ],
+        "paragraphs": [
+          {
+            "P": "8a",
+            "function": "交代主人公与婚姻状况",
+            "text": "陆文谦天生性格多疑善妒，自知不讨人喜欢，在追求爱情时十分胆怯；他与温柔贤淑的沈玉容成婚后，本应美满，但新婚不久他便因妻子颊上的一块胎记而心生芥蒂。",
+            "basis": [
+              "情节落实"
+            ],
+            "abc": [
+              "A2"
+            ],
+            "paragraph_id": "R4414-D01"
+          },
+          {
+            "P": "383",
+            "function": "核心冲突爆发",
+            "text": "沈玉容颊上的胎记本无大碍，但陆文谦受友人一句戏言影响，越看越觉得有损美貌，不满日增，对妻子的爱意开始消退，常在书房独宿。",
+            "basis": [
+              "情节落实"
+            ],
+            "abc": [
+              "B21"
+            ],
+            "paragraph_id": "R4414-D02"
+          },
+          {
+            "P": "391",
+            "function": "荒唐与醒悟",
+            "text": "陆文谦因误判妻子不如他人，与柳如烟有了一段荒唐往来；事后他发觉柳如烟只图钱财，而沈玉容始终默默操持家务，这才看清自己的错误与愚蠢，幡然悔悟，谦恭地回到妻子身边，夫妻重归于好。",
+            "basis": [
+              "情节落实"
+            ],
+            "abc": [
+              "C2"
+            ],
+            "paragraph_id": "R4414-D03"
+          }
+        ]
+      }
+    }
+  ],
+  "generation": {
+    "model": "deepseek-flash",
+    "response_id": "5a4d6c60-7e39-4d32-b5ee-63d930cd63fd",
+    "status": "completed",
+    "usage": {
+      "input_tokens": 2013,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 424,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 2437
+    }
+  }
+}

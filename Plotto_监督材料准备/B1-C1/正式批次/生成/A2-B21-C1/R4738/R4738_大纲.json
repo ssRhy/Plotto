@@ -1,0 +1,159 @@
+{
+  "chain": [
+    "761b",
+    "416",
+    "576a"
+  ],
+  "records": [
+    {
+      "row_number": 4738,
+      "B": 21,
+      "C": [
+        1
+      ],
+      "stages": [
+        {
+          "P": "761b",
+          "source": 8467,
+          "ref": "761b",
+          "ref_group": "761b",
+          "ref_line": 5222,
+          "en": "A removes a birthmark from the beautiful face of his wife, B, with chemicals · A, seeking to help B, falls into tragic error",
+          "zh": "A 用化学品去除了妻子 B 美丽脸上的胎记 · A 寻求帮助 B，却陷入了悲惨的错误。",
+          "reviewed": true
+        },
+        {
+          "P": "416",
+          "source": 5222,
+          "en": "B, wife of A, dies as the result of an enterprise undertaken for her supposed benefit",
+          "zh": "有人做了一件自以为对 A 的妻子 B 有益的事，B 却因此丧命。",
+          "reviewed": true
+        },
+        {
+          "P": "576a",
+          "source": 6782,
+          "ref": "576a",
+          "ref_group": "576a",
+          "ref_line": 5224,
+          "en": "A suffers overwhelming sorrow because of the death of his wife, B · A’s sorrow over the death of his wife, B, culminates in hallucination",
+          "zh": "A 因妻子 B 的去世而悲痛欲绝 · A 因妻子 B 的去世而悲痛至极，产生幻觉。",
+          "reviewed": true
+        }
+      ],
+      "outline": {
+        "title": "褪色",
+        "target_C": 1,
+        "adaptation_constraints": [
+          "在前置或核心情节交代原书证据中的已婚人物、其配偶及婚姻状态。原书证据：A removes a birthmark from the beautiful face of his wife",
+          "写清谁基于什么线索误判了什么，及这个判断怎样推动了造成厄运的行动。",
+          "结尾写清因该行动而已经付出的具体、严重代价。",
+          "采用原书选段和换角关系；如需补足前因后果，以简短、明确的事件承接，注明依据。"
+        ],
+        "masterplot": {
+          "A": {
+            "clause": 2,
+            "label": "已婚的人",
+            "summary": "化学教员沈砚清与苏婉卿成婚一年，妻子右颊一块朱红胎记使她闭门谢客。沈砚清从一本残缺的洋文药册和旧同窗的偏方里认定自配的褪色药水只蚀表皮、不伤真皮，先在自己手臂上试过一回，便瞒着岳家调好药水，为妻子敷上脸。"
+          },
+          "B": {
+            "clause": 21,
+            "label": "因判断错误而陷入厄运",
+            "summary": "化学教员沈砚清与苏婉卿成婚一年，妻子右颊一块朱红胎记使她闭门谢客。沈砚清从一本残缺的洋文药册和旧同窗的偏方里认定自配的褪色药水只蚀表皮、不伤真皮，先在自己手臂上试过一回，便瞒着岳家调好药水，为妻子敷上脸。\n\n为让妻子重拾自信，沈砚清每三日替她换药，还安慰她刺痛是见效之兆。第三周药水渗进破溃的创面，苏婉卿发起高热、脖颈红肿，送医途中死在他怀里。\n\n苏婉卿死后，沈砚清被学校停职，岳家告他私制药物伤人，执照与教职一并失去；他夜夜看见妻子涂药后对着镜子微笑的侧脸，终于神志昏乱。",
+            "stages": [
+              {
+                "P": "761b",
+                "role": "前置情节"
+              },
+              {
+                "P": "416",
+                "role": "核心情节"
+              },
+              {
+                "P": "576a",
+                "role": "后续情节"
+              }
+            ]
+          },
+          "C": {
+            "clause": 1,
+            "label": "在一项不幸的事业中付出惨重代价",
+            "summary": "苏婉卿死后，沈砚清被学校停职，岳家告他私制药物伤人，执照与教职一并失去；他夜夜看见妻子涂药后对着镜子微笑的侧脸，终于神志昏乱。"
+          }
+        },
+        "characters": [
+          {
+            "symbols": [
+              "A"
+            ],
+            "name": "沈砚清",
+            "role": "中学化学教员，苏婉卿的丈夫；自恃配方可靠，亲手为妻子施药"
+          },
+          {
+            "symbols": [
+              "B"
+            ],
+            "name": "苏婉卿",
+            "role": "沈砚清的妻子，右颊一块朱红胎记，婚后避客少出，盼能正常见人"
+          }
+        ],
+        "paragraphs": [
+          {
+            "function": "交代婚姻处境，埋下误判",
+            "text": "化学教员沈砚清与苏婉卿成婚一年，妻子右颊一块朱红胎记使她闭门谢客。沈砚清从一本残缺的洋文药册和旧同窗的偏方里认定自配的褪色药水只蚀表皮、不伤真皮，先在自己手臂上试过一回，便瞒着岳家调好药水，为妻子敷上脸。",
+            "basis": [
+              "情节落实",
+              "衔接补写"
+            ],
+            "abc": [
+              "A2"
+            ],
+            "P": "761b",
+            "paragraph_id": "R4738-D01"
+          },
+          {
+            "function": "自以为有益的行动招致死亡",
+            "text": "为让妻子重拾自信，沈砚清每三日替她换药，还安慰她刺痛是见效之兆。第三周药水渗进破溃的创面，苏婉卿发起高热、脖颈红肿，送医途中死在他怀里。",
+            "basis": [
+              "情节落实",
+              "衔接补写"
+            ],
+            "abc": [
+              "B21"
+            ],
+            "P": "416",
+            "paragraph_id": "R4738-D02"
+          },
+          {
+            "function": "悲痛成幻，代价落定",
+            "text": "苏婉卿死后，沈砚清被学校停职，岳家告他私制药物伤人，执照与教职一并失去；他夜夜看见妻子涂药后对着镜子微笑的侧脸，终于神志昏乱。",
+            "basis": [
+              "情节落实",
+              "C1代价补写"
+            ],
+            "abc": [
+              "C1"
+            ],
+            "P": "576a",
+            "paragraph_id": "R4738-D03"
+          }
+        ]
+      }
+    }
+  ],
+  "generation": {
+    "model": "deepseek-flash",
+    "response_id": "09e335c5-bedc-472f-9b2e-91434157bdfa",
+    "status": "completed",
+    "usage": {
+      "input_tokens": 2197,
+      "input_tokens_details": {
+        "cached_tokens": 384
+      },
+      "output_tokens": 1393,
+      "output_tokens_details": {
+        "reasoning_tokens": 977
+      },
+      "total_tokens": 3590
+    }
+  }
+}

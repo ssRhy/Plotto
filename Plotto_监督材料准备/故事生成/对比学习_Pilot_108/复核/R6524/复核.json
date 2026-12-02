@@ -1,0 +1,248 @@
+{
+  "reviews": [
+    {
+      "id": "R6524_古代",
+      "checks": [
+        {
+          "name": "A",
+          "verdict": "pass",
+          "paragraph_id": "D01",
+          "quote": "他娶陆婉娘七年",
+          "reason": "主人公沈怀瑾为已婚画师，开场即交代婚姻状态与双重生活动机，符合A2“已婚人物”。"
+        },
+        {
+          "name": "B",
+          "verdict": "pass",
+          "paragraph_id": "D03",
+          "quote": "尊夫人的脉象，是灯将尽而油未干，好生将养着吧，也就是今冬明春的事",
+          "reason": "全篇主冲突为察觉妻子将死并试图弥补，与原书575核心条件一致；B20“卷入不幸预兆的情境”由诊断句承担。"
+        },
+        {
+          "name": "C",
+          "verdict": "pass",
+          "paragraph_id": "D08",
+          "quote": "当夜，邻人见他家灯亮到天明，推门进去，沈怀瑾伏在画案上，已经没了气息",
+          "reason": "最终结果为死亡，归因于哀恸幻觉与自我惩罚，符合C1“在不幸事业中付出惨痛代价”。"
+        },
+        {
+          "name": "P:464",
+          "verdict": "pass",
+          "paragraph_id": "D01",
+          "quote": "沈怀瑾便在城西租了一间小院，说是作画静心之所，实则是安置了阿蘅",
+          "reason": "关键行动为受特殊动机驱使过双重生活，主体、机制、后果均对应464。"
+        },
+        {
+          "name": "P:575",
+          "verdict": "pass",
+          "paragraph_id": "D03",
+          "quote": "尊夫人的脉象，是灯将尽而油未干，好生将养着吧，也就是今冬明春的事",
+          "reason": "A通过大夫诊断得知妻子将死，主体与机制对应575。"
+        },
+        {
+          "name": "P:576a",
+          "verdict": "pass",
+          "paragraph_id": "D06",
+          "quote": "有一夜他搁笔抬头，见婉娘就坐在他对面",
+          "reason": "妻子死后A哀恸并出现幻觉，对应576a；D08进一步以死亡收束代价。"
+        },
+        {
+          "name": "因果",
+          "verdict": "pass",
+          "paragraph_id": "D08",
+          "quote": "他端起画案上那碗早已凉透的药，一饮而尽",
+          "reason": "诊断→停播陪伴→妻子死亡→幻觉→自尽，顺序与连接闭合，结局有明确归因。"
+        },
+        {
+          "name": "题材",
+          "verdict": "pass",
+          "paragraph_id": "D01",
+          "quote": "沈怀瑾是苏州城里小有名气的画师，专攻仕女图",
+          "reason": "古代背景通过画师、药铺、药炉、窗纸等实际参与叙事，非仅标签。"
+        },
+        {
+          "name": "人物",
+          "verdict": "pass",
+          "paragraph_id": "D01",
+          "quote": "阿蘅原是画坊里研墨的丫头",
+          "reason": "A沈怀瑾、B陆婉娘、C阿蘅身份连贯，C作为外室在D05、D07有收束行动。"
+        },
+        {
+          "name": "标注",
+          "verdict": "pass",
+          "paragraph_id": "D01",
+          "quote": "他娶陆婉娘七年",
+          "reason": "A2引文承担已婚语义；B20引文承担双重生活不幸预兆；C1引文在D05、D08承担死亡与代价；人物指代正确。"
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "R6524_现代",
+      "checks": [
+        {
+          "name": "A",
+          "verdict": "pass",
+          "paragraph_id": "D01",
+          "quote": "陈默在城南中学教物理，同事眼里他是个话少、顾家的男人。",
+          "reason": "主人公已婚且秘密经营直播，开场属性符合A2。"
+        },
+        {
+          "name": "B",
+          "verdict": "pass",
+          "paragraph_id": "D02",
+          "quote": "胰腺占位，考虑恶性，已经多处转移，时间不多了",
+          "reason": "主冲突为察觉妻子将死并试图弥补，与原书575核心条件一致。"
+        },
+        {
+          "name": "C",
+          "verdict": "fail",
+          "paragraph_id": "D06",
+          "quote": "他明白，那个双面生活的自己已经跟着林静一起死了，剩下的这个陈默，得替她好好活着。",
+          "reason": "原书C1要求主人公在不幸事业中付出惨痛代价；本稿最终结果是注销账号、继续生活，未出现死亡或等价惨痛代价，结局归因改变。"
+        },
+        {
+          "name": "P:464",
+          "verdict": "pass",
+          "paragraph_id": "D01",
+          "quote": "每晚十一点，等林静睡下，他就钻进书房，戴上耳机，和搭档赵小萌连麦讲“生活中的物理段子”。",
+          "reason": "受特殊动机驱使过双重生活，主体与机制对应464。"
+        },
+        {
+          "name": "P:575",
+          "verdict": "pass",
+          "paragraph_id": "D02",
+          "quote": "医生把陈默单独叫进办公室，指着屏幕上一片模糊的阴影说：“胰腺占位，考虑恶性，已经多处转移，时间不多了。”",
+          "reason": "A通过医生诊断得知妻子将死，对应575。"
+        },
+        {
+          "name": "P:576a",
+          "verdict": "pass",
+          "paragraph_id": "D05",
+          "quote": "他盯着屏幕，忽然听见身后有人叹气——是林静的声音。",
+          "reason": "妻子死后A哀恸并出现幻觉，对应576a。"
+        },
+        {
+          "name": "因果",
+          "verdict": "fail",
+          "paragraph_id": "D06",
+          "quote": "第二天，陈默注销了“暗夜物理”账号，把直播设备全塞进纸箱，搬到了楼下的垃圾站。",
+          "reason": "事件顺序基本连贯，但结局闭合于振作生活，未兑现C1惨痛代价，关键结局改变。"
+        },
+        {
+          "name": "题材",
+          "verdict": "pass",
+          "paragraph_id": "D01",
+          "quote": "陈默在城南中学教物理",
+          "reason": "现代背景通过中学教师、直播账号、医院CT等实际参与叙事。"
+        },
+        {
+          "name": "人物",
+          "verdict": "pass",
+          "paragraph_id": "D01",
+          "quote": "赵小萌在城东租了间公寓，两人配合默契",
+          "reason": "A陈默、B林静、C赵小萌身份连贯，C在D04被明确疏远。"
+        },
+        {
+          "name": "标注",
+          "verdict": "fail",
+          "paragraph_id": "D06",
+          "quote": "他明白，那个双面生活的自己已经跟着林静一起死了，剩下的这个陈默，得替她好好活着。",
+          "reason": "C1引文在D04、D05、D06均未承担“惨痛代价”语义，D06反而指向新生；标注与C1语义不符。"
+        }
+      ],
+      "pass": false
+    },
+    {
+      "id": "R6524_科幻",
+      "checks": [
+        {
+          "name": "A",
+          "verdict": "pass",
+          "paragraph_id": "D01",
+          "quote": "陈默在凌晨三点十七分准时醒来。",
+          "reason": "主人公已婚，开场即展示秘密双重生活，符合A2。"
+        },
+        {
+          "name": "B",
+          "verdict": "pass",
+          "paragraph_id": "D03",
+          "quote": "一种罕见的朊蛋白变异，潜伏期长，一旦发作，病程以周计。",
+          "reason": "主冲突为察觉妻子将死并试图弥补，与原书575核心条件一致。"
+        },
+        {
+          "name": "C",
+          "verdict": "uncertain",
+          "paragraph_id": "D07",
+          "quote": "他学会了和这个幻觉共存",
+          "reason": "原书C1要求惨痛代价；本稿有妻子死亡与长期幻觉，但主人公最终调岗、封存数据并继续生活，是否构成“惨痛代价”证据模糊。"
+        },
+        {
+          "name": "P:464",
+          "verdict": "pass",
+          "paragraph_id": "D01",
+          "quote": "他在那里有一个叫“阿遥”的虚拟化身",
+          "reason": "受特殊动机驱使过双重生活，主体与机制对应464。"
+        },
+        {
+          "name": "P:575",
+          "verdict": "pass",
+          "paragraph_id": "D03",
+          "quote": "一种罕见的朊蛋白变异，潜伏期长，一旦发作，病程以周计。",
+          "reason": "A通过老周得知妻子将死，对应575。"
+        },
+        {
+          "name": "P:576a",
+          "verdict": "pass",
+          "paragraph_id": "D06",
+          "quote": "陈默开始出现幻觉。",
+          "reason": "妻子死后A哀恸并出现幻觉，对应576a。"
+        },
+        {
+          "name": "因果",
+          "verdict": "uncertain",
+          "paragraph_id": "D07",
+          "quote": "他蹲下来，对着空荡荡的人行道说：“我知道你还在。但你得让我好好活着。”",
+          "reason": "诊断→陪伴→死亡→幻觉→共存，顺序连贯；但结局是否闭合为C1惨痛代价不明确。"
+        },
+        {
+          "name": "题材",
+          "verdict": "pass",
+          "paragraph_id": "D01",
+          "quote": "从抽屉最深处取出那枚指甲盖大小的神经贴片",
+          "reason": "科幻背景通过神经贴片、镜像湾、屏蔽舱等实际参与叙事。"
+        },
+        {
+          "name": "人物",
+          "verdict": "pass",
+          "paragraph_id": "D02",
+          "quote": "老周是他的项目主管",
+          "reason": "A陈默、B林溪、C老周身份连贯，C在D05、D06有实际作用。"
+        },
+        {
+          "name": "标注",
+          "verdict": "uncertain",
+          "paragraph_id": "D07",
+          "quote": "他学会了和这个幻觉共存",
+          "reason": "A2、B20引文基本承担语义；C1引文在D05、D06、D07均未明确承担惨痛代价，标注与C1语义存在缺口。"
+        }
+      ],
+      "pass": false
+    }
+  ],
+  "latest_generation": {
+    "model": "deepseek-flash",
+    "response_id": "888ed579-e773-4cde-ae12-aa32d22bfc24",
+    "status": "completed",
+    "usage": {
+      "input_tokens": 6871,
+      "input_tokens_details": {
+        "cached_tokens": 256
+      },
+      "output_tokens": 1903,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 8774
+    }
+  }
+}

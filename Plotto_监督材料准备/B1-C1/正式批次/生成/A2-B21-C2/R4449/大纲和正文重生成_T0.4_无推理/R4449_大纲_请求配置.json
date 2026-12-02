@@ -1,0 +1,204 @@
+{
+  "request": {
+    "model": "deepseek-flash",
+    "reasoning": {
+      "effort": "none"
+    },
+    "text": {
+      "format": {
+        "type": "json_schema",
+        "name": "plotto_outline",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "title": {
+              "type": "string"
+            },
+            "characters": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "symbol": {
+                    "type": "string",
+                    "enum": [
+                      "A",
+                      "B",
+                      "B-3"
+                    ]
+                  },
+                  "name": {
+                    "type": "string"
+                  },
+                  "role": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "symbol",
+                  "name",
+                  "role"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "paragraphs": {
+              "type": "object",
+              "properties": {
+                "D01": {
+                  "type": "object",
+                  "properties": {
+                    "function": {
+                      "type": "string"
+                    },
+                    "text": {
+                      "type": "string"
+                    },
+                    "basis": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "enum": [
+                          "情节落实",
+                          "衔接补写",
+                          "C2结局补写"
+                        ]
+                      }
+                    },
+                    "abc": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "enum": [
+                          "A2",
+                          "B21",
+                          "C2"
+                        ]
+                      }
+                    }
+                  },
+                  "required": [
+                    "function",
+                    "text",
+                    "basis",
+                    "abc"
+                  ],
+                  "additionalProperties": false
+                },
+                "D02": {
+                  "type": "object",
+                  "properties": {
+                    "function": {
+                      "type": "string"
+                    },
+                    "text": {
+                      "type": "string"
+                    },
+                    "basis": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "enum": [
+                          "情节落实",
+                          "衔接补写",
+                          "C2结局补写"
+                        ]
+                      }
+                    },
+                    "abc": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "enum": [
+                          "A2",
+                          "B21",
+                          "C2"
+                        ]
+                      }
+                    }
+                  },
+                  "required": [
+                    "function",
+                    "text",
+                    "basis",
+                    "abc"
+                  ],
+                  "additionalProperties": false
+                },
+                "D03": {
+                  "type": "object",
+                  "properties": {
+                    "function": {
+                      "type": "string"
+                    },
+                    "text": {
+                      "type": "string"
+                    },
+                    "basis": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "enum": [
+                          "情节落实",
+                          "衔接补写",
+                          "C2结局补写"
+                        ]
+                      }
+                    },
+                    "abc": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "enum": [
+                          "A2",
+                          "B21",
+                          "C2"
+                        ]
+                      }
+                    }
+                  },
+                  "required": [
+                    "function",
+                    "text",
+                    "basis",
+                    "abc"
+                  ],
+                  "additionalProperties": false
+                }
+              },
+              "required": [
+                "D01",
+                "D02",
+                "D03"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "title",
+            "characters",
+            "paragraphs"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "temperature": 0.4
+  },
+  "response": {
+    "model": "deepseek-flash",
+    "response_id": "dbbec0e0-2e8d-49af-a052-f460f0c5f827",
+    "status": "completed",
+    "usage": {
+      "input_tokens": 2322,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 395,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 2717
+    }
+  }
+}

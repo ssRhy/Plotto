@@ -1,0 +1,173 @@
+{
+  "chain": [
+    "421",
+    "525",
+    "556"
+  ],
+  "records": [
+    {
+      "row_number": 5921,
+      "B": 41,
+      "C": [
+        1,
+        4
+      ],
+      "stages": [
+        {
+          "P": "421",
+          "source": 5261,
+          "ref": "421",
+          "ref_group": "421",
+          "ref_line": 6260,
+          "en": "A marries B in order to emancipate himself from the evil influence of B-3 · B-3 is a heartless coquette whom A loves",
+          "zh": "A 为了摆脱 B-3 对自己的不良影响而娶了 B · A 爱着 B-3。她是个无情的人，喜欢引人爱慕。",
+          "reviewed": true
+        },
+        {
+          "P": "525",
+          "source": 6260,
+          "en": "A, married to B, attempts to carry out an infamous project in spite of family obligations",
+          "zh": "A，与 B 结婚，不顾家庭义务，试图实施一个臭名昭著的项目。",
+          "reviewed": true
+        },
+        {
+          "P": "556",
+          "source": 6554,
+          "ref": "556",
+          "ref_group": "556",
+          "ref_line": 6262,
+          "en": "A, married to B, pretends to be single in making love to B-8 · A, husband of B, is killed in an accident while on the way to elope with B-3",
+          "zh": "A 已和 B 结婚，却在向 B-8 求爱时假装自己是单身 · B 的丈夫 A 在去与 B-3 私奔的路上意外身亡。",
+          "reviewed": true
+        }
+      ],
+      "outline": {
+        "title": "假面新郎",
+        "target_C": 4,
+        "adaptation_constraints": [
+          "在前置或核心情节交代原书证据中的已婚人物、其配偶及婚姻状态。原书证据：A, married",
+          "写清谁负有什么义务，又有什么意愿或急迫需要，以及二者如何迫使其采取行动。",
+          "结尾写清源于该行动的灾难怎样实际发生，以及它落在谁身上。",
+          "采用原书选段和换角关系；如需补足前因后果，以简短、明确的事件承接，注明依据。"
+        ],
+        "masterplot": {
+          "A": {
+            "clause": 2,
+            "label": "已婚的人",
+            "summary": "银行襄理顾承岳迷恋交际花柳蔓卿，深知这段情正把自己拖向毁灭，于是娶了钱庄世家出身的沈静仪，把这桩婚事当作戒断手段而非归处；他心里爱的仍是柳蔓卿。"
+          },
+          "B": {
+            "clause": 41,
+            "label": "发现所负义务与抱负、意愿或现实需要冲突",
+            "summary": "银行襄理顾承岳迷恋交际花柳蔓卿，深知这段情正把自己拖向毁灭，于是娶了钱庄世家出身的沈静仪，把这桩婚事当作戒断手段而非归处；他心里爱的仍是柳蔓卿。\n\n婚后沈静仪有孕，沈家又替顾承岳的银行信用作保，他却打算挪用客户存银，投入柳蔓卿牵线的一桩地产投机以填补亏空——家庭义务与急迫的私欲迫使他铤而走险。\n\n顾承岳对外隐瞒已婚身份，以单身之姿向教会女校教员苏婉宁求爱；同时他筹备与柳蔓卿私奔，赴约途中车祸身亡，骗婚与私奔一同败露，灾难落在被抛下的沈静仪、被欺瞒的苏婉宁和他自己身上。",
+            "stages": [
+              {
+                "P": "421",
+                "role": "前置情节"
+              },
+              {
+                "P": "525",
+                "role": "核心情节"
+              },
+              {
+                "P": "556",
+                "role": "后续情节"
+              }
+            ]
+          },
+          "C": {
+            "clause": 4,
+            "label": "采取使自己或相关人物走向灾难的行动",
+            "summary": "顾承岳对外隐瞒已婚身份，以单身之姿向教会女校教员苏婉宁求爱；同时他筹备与柳蔓卿私奔，赴约途中车祸身亡，骗婚与私奔一同败露，灾难落在被抛下的沈静仪、被欺瞒的苏婉宁和他自己身上。"
+          }
+        },
+        "characters": [
+          {
+            "symbols": [
+              "A"
+            ],
+            "name": "顾承岳",
+            "role": "主人公，洋行出身、升任银行襄理的已婚男子；为摆脱柳蔓卿而娶沈静仪，后又冒充单身追求苏婉宁"
+          },
+          {
+            "symbols": [
+              "B"
+            ],
+            "name": "沈静仪",
+            "role": "顾承岳的妻子，钱庄世家之女；沈家为其信用担保，且已有身孕"
+          },
+          {
+            "symbols": [
+              "B-3"
+            ],
+            "name": "柳蔓卿",
+            "role": "交际花，顾承岳真正迷恋的人；冷漠而惯于引人爱慕，牵线地产投机并催其私奔"
+          },
+          {
+            "symbols": [
+              "B-8"
+            ],
+            "name": "苏婉宁",
+            "role": "教会女校教员，被顾承岳隐瞒婚史后求爱的女子，始终以为他未婚"
+          }
+        ],
+        "paragraphs": [
+          {
+            "function": "交代婚事与前情",
+            "text": "银行襄理顾承岳迷恋交际花柳蔓卿，深知这段情正把自己拖向毁灭，于是娶了钱庄世家出身的沈静仪，把这桩婚事当作戒断手段而非归处；他心里爱的仍是柳蔓卿。",
+            "basis": [
+              "情节落实"
+            ],
+            "abc": [
+              "A2"
+            ],
+            "P": "421",
+            "paragraph_id": "R5921-D01"
+          },
+          {
+            "function": "义务与私欲正面相撞",
+            "text": "婚后沈静仪有孕，沈家又替顾承岳的银行信用作保，他却打算挪用客户存银，投入柳蔓卿牵线的一桩地产投机以填补亏空——家庭义务与急迫的私欲迫使他铤而走险。",
+            "basis": [
+              "情节落实",
+              "衔接补写"
+            ],
+            "abc": [
+              "B41"
+            ],
+            "P": "525",
+            "paragraph_id": "R5921-D02"
+          },
+          {
+            "function": "假扮单身求爱与结局",
+            "text": "顾承岳对外隐瞒已婚身份，以单身之姿向教会女校教员苏婉宁求爱；同时他筹备与柳蔓卿私奔，赴约途中车祸身亡，骗婚与私奔一同败露，灾难落在被抛下的沈静仪、被欺瞒的苏婉宁和他自己身上。",
+            "basis": [
+              "情节落实",
+              "C4结局补写"
+            ],
+            "abc": [
+              "C4"
+            ],
+            "P": "556",
+            "paragraph_id": "R5921-D03"
+          }
+        ]
+      }
+    }
+  ],
+  "generation": {
+    "model": "deepseek-flash",
+    "response_id": "328fd13a-2831-4dad-ad1a-a06987fb3a66",
+    "status": "completed",
+    "usage": {
+      "input_tokens": 2285,
+      "input_tokens_details": {
+        "cached_tokens": 384
+      },
+      "output_tokens": 1493,
+      "output_tokens_details": {
+        "reasoning_tokens": 915
+      },
+      "total_tokens": 3778
+    }
+  }
+}

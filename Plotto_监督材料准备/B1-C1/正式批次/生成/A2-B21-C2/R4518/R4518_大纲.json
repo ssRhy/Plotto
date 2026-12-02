@@ -1,0 +1,173 @@
+{
+  "chain": [
+    "553",
+    "396",
+    "506b"
+  ],
+  "records": [
+    {
+      "row_number": 4518,
+      "B": 21,
+      "C": [
+        2
+      ],
+      "stages": [
+        {
+          "P": "553",
+          "source": 6528,
+          "ref": "553",
+          "ref_group": "553",
+          "ref_line": 5057,
+          "en": "A believes that his wife, B, is in love with A-3",
+          "zh": "A 相信他的妻子 B 爱上了 A-3。",
+          "reviewed": true
+        },
+        {
+          "P": "396",
+          "source": 5057,
+          "en": "A learns that his wife, B, has been true to him · A-3, the man with whom A thought B had eloped, A discovers, was married several days before the date of the supposed elopement",
+          "zh": "A 得知妻子 B 一直对自己忠诚 · A-3 是 A 当初以为带 B 私奔的男人。A 查明，A-3 早在传闻中的私奔日期前几天就已经结婚。",
+          "reviewed": true
+        },
+        {
+          "P": "506b",
+          "source": 6090,
+          "ref": "506b tr A & B",
+          "ref_group": "506b tr A & B",
+          "ref_line": 5061,
+          "operations": [
+            {
+              "type": "transpose",
+              "from": "A",
+              "to": "B"
+            }
+          ],
+          "en": "A, through false suspicion, is estranged from her husband, B · A becomes reconciled with her husband, B, when a suspicion is proved to be false",
+          "zh": "A 因无端的怀疑与丈夫 B 闹得疏远 · A 在怀疑被证明是虚假后与丈夫 B 和解。",
+          "reviewed": true
+        }
+      ],
+      "outline": {
+        "title": "妆匣里的当票",
+        "target_C": 2,
+        "adaptation_constraints": [
+          "在前置或核心情节交代原书证据中的已婚人物、其配偶及婚姻状态。原书证据：A believes that his wife；A learns that his wife",
+          "写清谁基于什么线索误判了什么，及这个判断怎样推动了造成厄运的行动。",
+          "结尾写清严重纠葛怎样实际化解，及当事人最后得到的结果。",
+          "采用原书选段和换角关系；如需补足前因后果，以简短、明确的事件承接，注明依据。"
+        ],
+        "masterplot": {
+          "A": {
+            "clause": 2,
+            "label": "已婚的人",
+            "summary": "绸缎庄账房沈砚秋在妻子苏曼卿的妆匣里翻出一张柳景澄琴馆的当票和半封未寄的信，又听邻妇说她常与那琴师同行，便断定妻子已变心爱上柳景澄。他当众写下休书、把曼卿赶回娘家，还带伙计砸了琴馆，闹得满城风雨，自己也丢了差事。"
+          },
+          "B": {
+            "clause": 21,
+            "label": "因判断错误而陷入厄运",
+            "summary": "绸缎庄账房沈砚秋在妻子苏曼卿的妆匣里翻出一张柳景澄琴馆的当票和半封未寄的信，又听邻妇说她常与那琴师同行，便断定妻子已变心爱上柳景澄。他当众写下休书、把曼卿赶回娘家，还带伙计砸了琴馆，闹得满城风雨，自己也丢了差事。\n\n沈砚秋追查柳景澄的行踪，从巡捕房的婚书备案与喜帖上查明：柳景澄早在流言所说“私奔”的前五日就已娶绸缎庄东家之女为妻，那几日曼卿则一直在医院侍奉病重的婆母。他这才知道妻子始终忠于自己，所谓私奔全出自自己的错判。\n\n曼卿被休后寄居姨母家，听说砚秋连日出入柳家，反疑心丈夫与柳景澄之妻有私、借休妻遮掩，便退回婚书不肯相见。柳景澄之妻登门说明当票与喜帖的原委，怀疑既被证伪，夫妻终于和好；砚秋赔还琴馆损失、接回妻子，一家人复得团圆。",
+            "stages": [
+              {
+                "P": "553",
+                "role": "前置情节"
+              },
+              {
+                "P": "396",
+                "role": "核心情节"
+              },
+              {
+                "P": "506b",
+                "role": "后续情节"
+              }
+            ]
+          },
+          "C": {
+            "clause": 2,
+            "label": "从一场严重纠葛中取得圆满结果",
+            "summary": "曼卿被休后寄居姨母家，听说砚秋连日出入柳家，反疑心丈夫与柳景澄之妻有私、借休妻遮掩，便退回婚书不肯相见。柳景澄之妻登门说明当票与喜帖的原委，怀疑既被证伪，夫妻终于和好；砚秋赔还琴馆损失、接回妻子，一家人复得团圆。"
+          }
+        },
+        "characters": [
+          {
+            "symbols": [
+              "A"
+            ],
+            "name": "沈砚秋",
+            "role": "绸缎庄账房，苏曼卿的丈夫，因一封当票与几句闲话误判妻子变心，一手酿成休妻风波"
+          },
+          {
+            "symbols": [
+              "B"
+            ],
+            "name": "苏曼卿",
+            "role": "沈砚秋的妻子，被休后寄居姨母家，因无端猜疑与丈夫再度疏远，最终误会冰释"
+          },
+          {
+            "symbols": [
+              "A-3"
+            ],
+            "name": "柳景澄",
+            "role": "琴馆琴师、苏曼卿的旧识，被沈砚秋认定是带妻子私奔的人，其实在流言所指日期前数日已娶东家之女"
+          }
+        ],
+        "paragraphs": [
+          {
+            "function": "误判成祸",
+            "text": "绸缎庄账房沈砚秋在妻子苏曼卿的妆匣里翻出一张柳景澄琴馆的当票和半封未寄的信，又听邻妇说她常与那琴师同行，便断定妻子已变心爱上柳景澄。他当众写下休书、把曼卿赶回娘家，还带伙计砸了琴馆，闹得满城风雨，自己也丢了差事。",
+            "basis": [
+              "情节落实",
+              "衔接补写"
+            ],
+            "abc": [
+              "A2",
+              "B21"
+            ],
+            "P": "553",
+            "paragraph_id": "R4518-D01"
+          },
+          {
+            "function": "查明真相",
+            "text": "沈砚秋追查柳景澄的行踪，从巡捕房的婚书备案与喜帖上查明：柳景澄早在流言所说“私奔”的前五日就已娶绸缎庄东家之女为妻，那几日曼卿则一直在医院侍奉病重的婆母。他这才知道妻子始终忠于自己，所谓私奔全出自自己的错判。",
+            "basis": [
+              "情节落实",
+              "衔接补写"
+            ],
+            "abc": [],
+            "P": "396",
+            "paragraph_id": "R4518-D02"
+          },
+          {
+            "function": "误会冰释，夫妻团圆",
+            "text": "曼卿被休后寄居姨母家，听说砚秋连日出入柳家，反疑心丈夫与柳景澄之妻有私、借休妻遮掩，便退回婚书不肯相见。柳景澄之妻登门说明当票与喜帖的原委，怀疑既被证伪，夫妻终于和好；砚秋赔还琴馆损失、接回妻子，一家人复得团圆。",
+            "basis": [
+              "情节落实",
+              "衔接补写",
+              "C2结局补写"
+            ],
+            "abc": [
+              "C2"
+            ],
+            "P": "506b",
+            "paragraph_id": "R4518-D03"
+          }
+        ]
+      }
+    }
+  ],
+  "generation": {
+    "model": "deepseek-flash",
+    "response_id": "2b45ad17-7932-4485-b386-d2e2bcd8716c",
+    "status": "completed",
+    "usage": {
+      "input_tokens": 2293,
+      "input_tokens_details": {
+        "cached_tokens": 384
+      },
+      "output_tokens": 3905,
+      "output_tokens_details": {
+        "reasoning_tokens": 3344
+      },
+      "total_tokens": 6198
+    }
+  }
+}

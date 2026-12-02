@@ -1,0 +1,172 @@
+{
+  "chain": [
+    "449",
+    "396",
+    "506b"
+  ],
+  "records": [
+    {
+      "row_number": 4516,
+      "B": 21,
+      "C": [
+        2
+      ],
+      "stages": [
+        {
+          "P": "449",
+          "source": 5540,
+          "ref": "449",
+          "ref_group": "449",
+          "ref_line": 5057,
+          "en": "B is happily married to A · B, wife of A, impelled by an innocent motive, clandestinely meets an old lover, A-3",
+          "zh": "B 与 A 的婚姻很幸福 · A 的妻子 B 出于并无不当的动机，私下见了旧情人 A-3。",
+          "reviewed": true
+        },
+        {
+          "P": "396",
+          "source": 5057,
+          "en": "A learns that his wife, B, has been true to him · A-3, the man with whom A thought B had eloped, A discovers, was married several days before the date of the supposed elopement",
+          "zh": "A 得知妻子 B 一直对自己忠诚 · A-3 是 A 当初以为带 B 私奔的男人。A 查明，A-3 早在传闻中的私奔日期前几天就已经结婚。",
+          "reviewed": true
+        },
+        {
+          "P": "506b",
+          "source": 6090,
+          "ref": "506b tr A & B",
+          "ref_group": "506b tr A & B",
+          "ref_line": 5061,
+          "operations": [
+            {
+              "type": "transpose",
+              "from": "A",
+              "to": "B"
+            }
+          ],
+          "en": "A, through false suspicion, is estranged from her husband, B · A becomes reconciled with her husband, B, when a suspicion is proved to be false",
+          "zh": "A 因无端的怀疑与丈夫 B 闹得疏远 · A 在怀疑被证明是虚假后与丈夫 B 和解。",
+          "reviewed": true
+        }
+      ],
+      "outline": {
+        "title": "两张船票",
+        "target_C": 2,
+        "adaptation_constraints": [
+          "在前置或核心情节交代原书证据中的已婚人物、其配偶及婚姻状态。原书证据：A learns that his wife",
+          "写清谁基于什么线索误判了什么，及这个判断怎样推动了造成厄运的行动。",
+          "结尾写清严重纠葛怎样实际化解，及当事人最后得到的结果。",
+          "采用原书选段和换角关系；如需补足前因后果，以简短、明确的事件承接，注明依据。"
+        ],
+        "masterplot": {
+          "A": {
+            "clause": 2,
+            "label": "已婚的人",
+            "summary": "沈砚舟与苏静漪成婚三年，夫妻和顺，他逢人便夸妻子贤淑。静漪为退还旧信物、并借一笔盘缠给病妻卧床的旧恋人顾长庚，瞒着丈夫在城南茶馆与顾长庚见了一面，言谈举止并无逾矩。"
+          },
+          "B": {
+            "clause": 21,
+            "label": "因判断错误而陷入厄运",
+            "summary": "沈砚舟与苏静漪成婚三年，夫妻和顺，他逢人便夸妻子贤淑。静漪为退还旧信物、并借一笔盘缠给病妻卧床的旧恋人顾长庚，瞒着丈夫在城南茶馆与顾长庚见了一面，言谈举止并无逾矩。\n\n静漪那一夜迟迟未归，沈砚舟又从码头脚夫口中听说她替一名男子买了两张赴沪的船票，便断定她与顾长庚私奔，愤而收拾行李搬去局里宿舍，一月不归。他循票根追到码头查问，才知顾长庚早在所谓私奔之日的几天前就与病妻补立了婚书、同船而行，静漪从未负他，这一个月她只是独自守着他那个家。\n\n沈砚舟带着票根与顾家婚书回家，向静漪当面认错，静漪说出退信物、借盘缠的原委，两人解开嫌隙、重归于好。此后他照旧一屋三餐，只是再不敢凭一句闲话断定妻子。",
+            "stages": [
+              {
+                "P": "449",
+                "role": "前置情节"
+              },
+              {
+                "P": "396",
+                "role": "核心情节"
+              },
+              {
+                "P": "506b",
+                "role": "后续情节"
+              }
+            ]
+          },
+          "C": {
+            "clause": 2,
+            "label": "从一场严重纠葛中取得圆满结果",
+            "summary": "沈砚舟带着票根与顾家婚书回家，向静漪当面认错，静漪说出退信物、借盘缠的原委，两人解开嫌隙、重归于好。此后他照旧一屋三餐，只是再不敢凭一句闲话断定妻子。"
+          }
+        },
+        "characters": [
+          {
+            "symbols": [
+              "A"
+            ],
+            "name": "沈砚舟",
+            "role": "主人公，苏静漪的丈夫，铁路局的绘图师，因误判而离家的一方"
+          },
+          {
+            "symbols": [
+              "B"
+            ],
+            "name": "苏静漪",
+            "role": "沈砚舟的妻子，为退还旧信物、接济旧恋人而私下见面，始终对丈夫忠诚"
+          },
+          {
+            "symbols": [
+              "A-3"
+            ],
+            "name": "顾长庚",
+            "role": "苏静漪的旧恋人，被沈砚舟误认作携妻私奔的男子，实已在所谓私奔之日前与病妻成婚"
+          }
+        ],
+        "paragraphs": [
+          {
+            "function": "交代婚姻状态与私下会面",
+            "text": "沈砚舟与苏静漪成婚三年，夫妻和顺，他逢人便夸妻子贤淑。静漪为退还旧信物、并借一笔盘缠给病妻卧床的旧恋人顾长庚，瞒着丈夫在城南茶馆与顾长庚见了一面，言谈举止并无逾矩。",
+            "basis": [
+              "情节落实"
+            ],
+            "abc": [
+              "A2"
+            ],
+            "P": "449",
+            "paragraph_id": "R4516-D01"
+          },
+          {
+            "function": "误判成祸与查清真相",
+            "text": "静漪那一夜迟迟未归，沈砚舟又从码头脚夫口中听说她替一名男子买了两张赴沪的船票，便断定她与顾长庚私奔，愤而收拾行李搬去局里宿舍，一月不归。他循票根追到码头查问，才知顾长庚早在所谓私奔之日的几天前就与病妻补立了婚书、同船而行，静漪从未负他，这一个月她只是独自守着他那个家。",
+            "basis": [
+              "情节落实",
+              "衔接补写"
+            ],
+            "abc": [
+              "B21"
+            ],
+            "P": "396",
+            "paragraph_id": "R4516-D02"
+          },
+          {
+            "function": "认错和解",
+            "text": "沈砚舟带着票根与顾家婚书回家，向静漪当面认错，静漪说出退信物、借盘缠的原委，两人解开嫌隙、重归于好。此后他照旧一屋三餐，只是再不敢凭一句闲话断定妻子。",
+            "basis": [
+              "情节落实",
+              "C2结局补写"
+            ],
+            "abc": [
+              "C2"
+            ],
+            "P": "506b",
+            "paragraph_id": "R4516-D03"
+          }
+        ]
+      }
+    }
+  ],
+  "generation": {
+    "model": "deepseek-flash",
+    "response_id": "3603385d-6a02-40c5-95ff-4a9cd3a0c30c",
+    "status": "completed",
+    "usage": {
+      "input_tokens": 2320,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 3081,
+      "output_tokens_details": {
+        "reasoning_tokens": 2499
+      },
+      "total_tokens": 5401
+    }
+  }
+}
